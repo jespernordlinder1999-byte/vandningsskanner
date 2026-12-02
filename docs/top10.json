@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 12:59 UTC",
+ "generated": "2026-12-02 13:14 UTC",
  "demo": false,
  "setups": [
   {
@@ -11,7 +11,7 @@
    "type": "Studs i nedtrend",
    "stage": "Bildas",
    "quality": 73.0,
-   "expR": -0.01,
+   "expR": -0.02,
    "close": 62.54,
    "chg1d": 5.64,
    "entry": 62.540000915527344,
@@ -40,8 +40,8 @@
    ],
    "social_24h": {
     "n": 125,
-    "bull_pct": 57,
-    "bear_pct": 18,
+    "bull_pct": 56,
+    "bear_pct": 19,
     "change_pct": 558
    }
   },
@@ -82,10 +82,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 120,
-    "bull_pct": 44,
+    "n": 121,
+    "bull_pct": 41,
     "bear_pct": 22,
-    "change_pct": 422
+    "change_pct": 426
    }
   },
   {
@@ -97,12 +97,12 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 61.0,
-   "expR": 0.01,
+   "expR": -0.0,
    "close": 271.8,
    "chg1d": -4.56,
    "entry": 271.79998779296875,
    "entry_mode": "close",
-   "invalid": 265.3745323016724,
+   "invalid": 265.37453230167415,
    "t1": 292.5,
    "t2": 306.582442,
    "rr": 3.22,
@@ -140,14 +140,14 @@
    "type": "Studs i nedtrend",
    "stage": "Bildas",
    "quality": 60.0,
-   "expR": -0.06,
+   "expR": -0.07,
    "close": 590.01,
    "chg1d": 3.1,
    "entry": 590.010009765625,
    "entry_mode": "close",
-   "invalid": 607.1073165003836,
+   "invalid": 607.1073165012815,
    "t1": 508.1099853515625,
-   "t2": 452.12066075627797,
+   "t2": 452.1206607526866,
    "rr": 4.79,
    "better_entry": null,
    "earn_days": 45,
@@ -168,10 +168,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 100,
-    "bull_pct": 38,
-    "bear_pct": 18,
-    "change_pct": 1329
+    "n": 97,
+    "bull_pct": 49,
+    "bear_pct": 15,
+    "change_pct": 1286
    }
   },
   {
@@ -231,7 +231,7 @@
    "chg1d": -2.06,
    "entry": 127.3499984741211,
    "entry_mode": "close",
-   "invalid": 125.30050201868764,
+   "invalid": 125.30050201868681,
    "t1": 133.19000244140625,
    "t2": 134.8372,
    "rr": 2.85,
@@ -254,10 +254,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 55,
-    "bull_pct": 47,
+    "n": 54,
+    "bull_pct": 46,
     "bear_pct": 22,
-    "change_pct": -21
+    "change_pct": -24
    }
   },
   {
@@ -274,9 +274,9 @@
    "chg1d": 4.2,
    "entry": 345.55999755859375,
    "entry_mode": "close",
-   "invalid": 359.07684533111984,
+   "invalid": 359.0768453311324,
    "t1": 289.4700012207031,
-   "t2": 250.170149,
+   "t2": 250.170156,
    "rr": 4.15,
    "better_entry": null,
    "earn_days": 52,
@@ -300,7 +300,7 @@
     "n": 29,
     "bull_pct": 34,
     "bear_pct": 24,
-    "change_pct": -9
+    "change_pct": -6
    }
   },
   {
@@ -355,7 +355,7 @@
    "type": "Studs i nedtrend",
    "stage": "Bildas",
    "quality": 46.0,
-   "expR": -0.04,
+   "expR": -0.05,
    "close": 173.57,
    "chg1d": 1.49,
    "entry": 173.57000732421875,
@@ -383,10 +383,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 133,
-    "bull_pct": 29,
+    "n": 134,
+    "bull_pct": 31,
     "bear_pct": 17,
-    "change_pct": 189
+    "change_pct": 191
    }
   },
   {
@@ -398,7 +398,7 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 42.0,
-   "expR": -0.02,
+   "expR": -0.01,
    "close": 217.6,
    "chg1d": 1.78,
    "entry": 217.60000610351562,
@@ -443,7 +443,7 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 64.0,
-   "expR": 0.01,
+   "expR": 0.02,
    "close": 281.7,
    "chg1d": 0.39,
    "entry": 281.70001220703125,
@@ -486,7 +486,7 @@
    "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
    "quality": 63.0,
-   "expR": -0.1,
+   "expR": -0.09,
    "close": 61.02,
    "chg1d": -0.91,
    "entry": 61.02000045776367,
@@ -514,10 +514,10 @@
     "sector"
    ],
    "social_24h": {
-    "n": 87,
+    "n": 88,
     "bull_pct": 38,
     "bear_pct": 32,
-    "change_pct": 112
+    "change_pct": 115
    }
   },
   {
@@ -529,7 +529,7 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 61.0,
-   "expR": -0.04,
+   "expR": -0.05,
    "close": 129.8,
    "chg1d": 0.7,
    "entry": 129.8000030517578,
@@ -577,11 +577,11 @@
    "chg1d": 0.12,
    "entry": 48.70000076293945,
    "entry_mode": "close",
-   "invalid": 52.081154890331206,
+   "invalid": 52.08115489033064,
    "t1": 46.880001068115234,
    "t2": 45.648705,
    "rr": 0.54,
-   "better_entry": 50.34743694959255,
+   "better_entry": 50.34743694959217,
    "earn_days": 33,
    "filtered": [],
    "ok": [
@@ -600,10 +600,10 @@
     "candle"
    ],
    "social_24h": {
-    "n": 112,
-    "bull_pct": 30,
-    "bear_pct": 16,
-    "change_pct": 647
+    "n": 113,
+    "bull_pct": 32,
+    "bear_pct": 15,
+    "change_pct": 653
    }
   },
   {
