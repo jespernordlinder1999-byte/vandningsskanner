@@ -1,0 +1,47 @@
+name: Daglig skanning
+
+on:
+  schedule:
+    # 00:30 UTC = 01:30 svensk vintertid. USA och Stockholm har stängt, kryptodygnet är avslutat.
+    - cron: "30 0 * * *"
+  workflow_dispatch: {}   # gör att du kan köra manuellt via Actions-fliken
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installera
+        run: pip install -r requirements.txt
+
+      - name: Kör skanningen
+        run: python run.py
+        env:
+          # Valfria nycklar för sociala medier (Settings → Secrets and variables → Actions)
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+
+      - name: Spara resultatet
+        run: |
+          git config user.name "skanner-bot"
+          git config user.email "skanner-bot@users.noreply.github.com"
+          git add docs
+          git commit -m "Skanning $(date -u +%Y-%m-%d)" || exit 0
+          git pull --rebase
+          git push

@@ -1,0 +1,46 @@
+name: Bevakning under börstid
+
+on:
+  schedule:
+    # Var 30:e minut vardagar 07:00–21:30 UTC (08–22:30 svensk vintertid): Stockholm och USA
+    - cron: "*/30 7-21 * * 1-5"
+    # Var tredje timme på helger (bara krypto handlas)
+    - cron: "15 */3 * * 0,6"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installera
+        run: pip install numpy==2.5.3 pandas==3.0.5 yfinance==1.8.0 requests==2.34.2
+
+      - name: Kolla setups och skicka larm
+        run: python watch.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PAGE_URL: ${{ vars.PAGE_URL }}
+
+      - name: Spara larmhistorik
+        run: |
+          git config user.name "skanner-bot"
+          git config user.email "skanner-bot@users.noreply.github.com"
+          git add docs/alerts_state.json docs/alerts_log.json 2>/dev/null || true
+          git commit -m "Larm $(date -u +%Y-%m-%dT%H:%M)" || exit 0
+          git pull --rebase
+          git push

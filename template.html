@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vändningsskanner</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2330;--line:#2a3240;--txt:#e6edf3;--mut:#8b949e;--g:#26a69a;--r:#ef5350;--y:#e3b341;--b:#58a6ff;--n:#6e7681}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+header{position:sticky;top:0;z-index:5;background:rgba(13,17,23,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 16px 0}
+h1{font-size:18px;margin:0}
+h2{font-size:15px;margin:18px 2px 8px;color:var(--mut);font-weight:600}
+.sub{color:var(--mut);font-size:12.5px;margin-top:2px}
+.demo{background:#3d2e00;color:var(--y);border:1px solid #6b5100;border-radius:8px;padding:8px 10px;margin:10px 0 0;font-size:13px}
+nav{display:flex;gap:4px;margin-top:10px}
+nav button{flex:1;background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);padding:10px 0;font:inherit;font-weight:600;cursor:pointer}
+nav button.on{color:var(--txt);border-color:var(--b)}
+main{padding:12px 12px 60px;max-width:1100px;margin:0 auto}
+.intro{color:var(--mut);font-size:13.5px;margin:2px 2px 12px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chip{flex:none;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;cursor:pointer}
+.chip.on{background:var(--b);border-color:var(--b);color:#0d1117;font-weight:600}
+.summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.stat b{display:block;font-size:20px}
+.stat span{color:var(--mut);font-size:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px;cursor:pointer}
+.card:hover{border-color:#3d4757}
+.row{display:flex;align-items:center;gap:10px}
+.tk{font-weight:700}
+.nm{color:var(--mut);font-size:13px}
+.px{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.px small{display:block;font-size:12.5px}
+.badge{font-size:11.5px;font-weight:700;border-radius:6px;padding:3px 7px;white-space:nowrap}
+.bot{background:rgba(38,166,154,.18);color:var(--g)}
+.top{background:rgba(239,83,80,.18);color:var(--r)}
+.stg{background:rgba(88,166,255,.15);color:var(--b)}
+.stg.bild{background:rgba(227,179,65,.15);color:var(--y)}
+.up{color:var(--g)}.dn{color:var(--r)}.yl{color:var(--y)}
+.q{display:flex;align-items:center;gap:8px;margin:10px 0 8px;font-size:12.5px;color:var(--mut)}
+.q .bar{flex:1;height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.q .bar i{display:block;height:100%;border-radius:3px}
+.checks{display:flex;flex-wrap:wrap;gap:5px}
+.ck{font-size:12px;border-radius:6px;padding:2px 7px;background:var(--panel2);color:var(--n)}
+.ck.ok{color:var(--txt);background:rgba(38,166,154,.16)}
+.lvls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px;text-align:center;font-variant-numeric:tabular-nums}
+.lvls div{background:var(--panel2);border-radius:8px;padding:6px 2px}
+.lvls span{display:block;font-size:11px;color:var(--mut)}
+.lvls b{font-size:13.5px}
+.ctx{font-size:12.5px;color:var(--mut);margin-top:8px}
+.mini{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:6px;cursor:pointer;font-size:14px}
+.rest{display:flex;flex-wrap:wrap;gap:6px}
+.rest button{background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+/* detalj */
+#detail{position:fixed;inset:0;z-index:10;background:var(--bg);overflow-y:auto;display:none}
+#detail.open{display:block}
+.dhead{position:sticky;top:0;z-index:3;background:rgba(13,17,23,.97);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:10px}
+.back{white-space:nowrap;background:var(--panel);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+.dbody{padding:12px;max-width:1100px;margin:0 auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.panel h3{font-size:13px;margin:0 0 8px;color:var(--mut);font-weight:600}
+.hero{display:flex;align-items:center;gap:14px}
+.hero .big{font-size:36px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.hero p{margin:4px 0 0;font-size:14px}
+#chart{height:400px}
+#rchart{height:140px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--mut);margin-top:8px}
+.legend i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:5px}
+.cl{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.cl:last-child{border:0}
+.cl .ic{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700}
+.cl .ic.ok{background:rgba(38,166,154,.2);color:var(--g)}
+.cl .ic.no{background:var(--panel2);color:var(--n)}
+.cl .pt{margin-left:auto;color:var(--mut);font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cl b{display:block;font-size:13px}
+.ladder .lv{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-variant-numeric:tabular-nums;font-size:14px}
+.ladder .lv:last-child{border:0}
+.ladder .lv span:last-child{text-align:right}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.grp{margin-bottom:12px}
+.gh{display:flex;justify-content:space-between;font-weight:600;font-size:14px}
+.stack{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:6px 0;background:var(--panel2)}
+.stack i{display:block}
+.votes{display:none;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 12px;font-size:13px;margin-top:6px}
+.votes.open{display:grid}
+.vt{display:flex;align-items:center;gap:7px;padding:2px 0}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.toggle{background:none;border:0;color:var(--b);font:inherit;font-size:13px;padding:4px 0;cursor:pointer}
+.note{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}
+td.r,th.r{text-align:right;white-space:nowrap}
+th{color:var(--mut);font-weight:600}
+.scroll{overflow-x:auto}
+.verdict{border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:14px}
+.soc{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mut);margin-top:8px}
+.soc .stack{flex:1;margin:0;height:6px}
+.post{border-left:3px solid var(--n);padding:6px 10px;margin:8px 0;font-size:13.5px}
+.post.bull{border-color:var(--g)}.post.bear{border-color:var(--r)}
+.post a{color:var(--b);text-decoration:none}
+footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
+@media (max-width:640px){
+  .summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #chart{height:330px}
+  .two{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Vändningsskanner</h1>
+  <div class="sub" id="sub"></div>
+  <div id="demo"></div>
+  <nav><button data-tab="list" class="on">Bevaka</button><button data-tab="bt">Fungerar det?</button><button data-tab="log">Loggbok</button></nav>
+</header>
+<main>
+  <section id="tab-list"></section>
+  <section id="tab-bt" hidden></section>
+  <section id="tab-log" hidden></section>
+</main>
+<div id="detail"></div>
+<footer>Teknisk analys på dagsdata, inga köp- eller säljråd. Nivåerna är underlag för din egen bedömning.</footer>
+
+<script>/*__LIB__*/</script>
+<script>
+{
+const DATA = /*__DATA__*/null;
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const fmt = (x, d) => x == null ? "–" : Number(x).toLocaleString("sv-SE", {maximumFractionDigits: d ?? (Math.abs(x) >= 1000 ? 0 : Math.abs(x) >= 10 ? 2 : 4)});
+const pct = (x, d = 1) => x == null ? "–" : (x > 0 ? "+" : "") + Number(x).toLocaleString("sv-SE", {minimumFractionDigits: d, maximumFractionDigits: d}) + " %";
+const rr = x => x == null ? "–" : Number(x).toLocaleString("sv-SE", {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const cls = x => x > 0 ? "up" : x < 0 ? "dn" : "";
+const C = {g: "#26a69a", r: "#ef5350", n: "#6e7681", y: "#e3b341", b: "#58a6ff"};
+const CK = {move: "Rörelse in", level: "Nivå", osc: "Extremläge", div: "Divergens", candle: "Candle", vol: "Volym", trigger: "Vändning",
+  trap: "Falskt brott", test: "Volymtorka", rs: "Rel. styrka", ptrend: "Stark trend", ma: "Medelvärde", rsi2: "RSI 2", dryup: "Volymtorka",
+  market: "Marknad", weekly: "Vecka", sector: "Bransch"};
+const CKL = {move: "Utsträckt rörelse in i området", level: "Träffar en känd nivå", osc: "Oscillatorer i extremläge", div: "Divergens", candle: "Candlemönster", vol: "Volymtopp", trigger: "Vändningstecken",
+  trap: "Falskt utbrott (fälla)", test: "Volymen torkar ut efteråt", rs: "Relativ styrka", ptrend: "Stark trend", ma: "Stöd vid glidande medelvärde", rsi2: "RSI 2 i extremläge", dryup: "Volymtorka i rekylen",
+  market: "Marknaden", weekly: "Veckografen", sector: "Branschen"};
+const FAM = {reversal: "Vändning", pullback: "Rekyl i trend"};
+const expR = s => s.expR == null ? "" : `<span class="badge ${s.expR > 0.15 ? "bot" : s.expR < 0 ? "top" : "stg bild"}" title="Historiskt förväntat utfall för setups med samma kontroller">${s.expR > 0 ? "+" : ""}${rr(s.expR)} R hist.</span>`;
+const GN = {trend: "Trend", osc: "Oscillatorer", vol: "Volym"};
+const S = DATA.settings;
+let fSide = "Alla", fMkt = "Alla", showAll = false;
+
+const typeBadge = s => `<span class="badge ${s.side > 0 ? "bot" : "top"}">${s.type}</span>`;
+const stageBadge = s => `<span class="badge stg${s.stage === "Bildas" ? " bild" : ""}">${s.stage === "Bildas" ? "Bildas" : "Bekräftas"}</span>`;
+const qBar = q => `<div class="q"><span>Kvalitet <b style="color:var(--txt)">${fmt(q, 0)}</b>/100</span><div class="bar"><i style="width:${q}%;background:${q >= 60 ? C.g : q >= 40 ? C.y : C.n}"></i></div></div>`;
+
+const socStack = c => c && c.n ? `<div class="stack"><i style="width:${100*c.bull/c.n}%;background:${C.g}"></i><i style="width:${100*c.neutral/c.n}%;background:${C.n}"></i><i style="width:${100*c.bear/c.n}%;background:${C.r}"></i></div>` : `<div class="stack"></div>`;
+const socLine = r => { const x = r.social; if (!x) return "";
+  const c = x.h24.n ? x.h24 : x.h48, lab = x.h24.n ? "24 h" : "48 h";
+  if (!c.n) return `<div class="soc">Allmänheten: inga inlägg senaste 48 h.</div>`;
+  return `<div class="soc"><span style="white-space:nowrap">Allmänheten ${lab}</span>${socStack(c)}<span style="white-space:nowrap"><span class="up">${c.bull_pct} %</span> / <span class="dn">${c.bear_pct} %</span> · ${c.n} st${x.change_pct != null && x.h24.n ? ` (${x.change_pct > 0 ? "+" : ""}${x.change_pct} %)` : ""}</span></div>`; };
+const trigMode = s => s.entry_mode === "trigger" && s.plan.trigger != null;
+const rrNow = s => trigMode(s) ? s.plan.rr_trig : s.plan.rr1;
+function setupCard(r) {
+  const s = r.setup, p = s.plan;
+  return `<div class="card" data-t="${esc(r.ticker)}">
+    <div class="row" style="flex-wrap:wrap">${typeBadge(s)}${stageBadge(s)}${expR(s)}
+      <div style="min-width:0;flex:1 1 140px"><div class="tk">${esc(r.name)}</div><div class="nm">${esc(r.ticker)} · ${esc(r.market)}</div></div>
+      <div class="px">${fmt(r.close)}<small class="${cls(r.chg1d)}">${pct(r.chg1d)}</small></div></div>
+    ${qBar(s.quality)}
+    <div class="checks">${s.checks.map(c => `<span class="ck${c.ok ? " ok" : ""}">${c.ok ? "✓" : "·"} ${CK[c.key] || esc(c.key)}</span>`).join("")}</div>
+    <div class="lvls">
+      ${trigMode(s) ? `<div><span>${s.side > 0 ? "Köp över" : "Sälj under"}</span><b style="color:var(--b)">${fmt(p.trigger)}</b></div>` : `<div><span>${s.side > 0 ? "Botten" : "Topp"}</span><b>${fmt(s.ext_price)}</b></div>`}
+      <div><span>Ogiltig ${s.side > 0 ? "under" : "över"}</span><b class="dn">${fmt(p.invalid)}</b></div>
+      <div><span>Mål 1</span><b class="up">${fmt(p.t1)}</b></div>
+      <div><span>Vinst/risk</span><b class="${rrNow(s) >= S.min_rr ? "up" : "yl"}">${rr(rrNow(s))}</b></div></div>
+    ${s.filtered && s.filtered.length ? `<div class="ctx dn">Filtrerad: ${esc(s.filtered.join(", "))}.</div>` : ""}
+    ${s.earn_days != null && s.earn_days <= 10 ? `<div class="ctx yl">Rapport om ${s.earn_days} handelsdagar.</div>` : ""}
+    ${p.better_entry ? `<div class="ctx yl">Har redan dragit iväg ${fmt(s.escape_atr, 1)} ATR. Vinst/risk ${rr(S.min_rr)} först vid rekyl till ca ${fmt(p.better_entry)}.</div>` : ""}
+    <div class="ctx">${esc(s.context)}${r.sector ? ` · ${esc(r.sector)}` : ""}</div>
+    ${socLine(r)}</div>`;
+}
+
+function renderList() {
+  const ins = DATA.instruments.filter(r => fMkt === "Alla" || r.market === fMkt);
+  const side = r => r.setup ? r.setup.side : r.approach ? r.approach.side : 0;
+  const okSide = r => fSide === "Alla" || (fSide === "Bottnar" ? side(r) > 0 : side(r) < 0);
+  const by = st => ins.filter(r => r.status === st && okSide(r));
+  const setups = by("SETUP"), weak = by("SVAG_RR"), near = by("NARMAR"), filt = by("FILTRERAD");
+  const F = DATA.filters || {};
+  const active = Object.values(F).filter(f => f.on);
+  const rest = ins.filter(r => r.status === "INGEN" || r.status === "SVAG_Q");
+  const mkts = ["Alla", ...new Set(DATA.instruments.map(r => r.market))];
+  $("#tab-list").innerHTML = `
+    <p class="intro">Bottnar och toppar som håller på att bildas just nu, med nivåerna att bevaka. Inga köp- eller säljråd: det är du som bedömer och går in manuellt.</p>
+    <div class="summary">
+      <div class="stat"><b class="up">${setups.length}</b><span>Setups</span></div>
+      <div class="stat"><b class="yl">${weak.length}</b><span>Bra, men vänta på bättre pris</span></div>
+      <div class="stat"><b>${near.length}</b><span>Närmar sig en nivå</span></div>
+      <div class="stat"><b>${rest.length}</b><span>Inget just nu</span></div></div>
+    <div class="chips">${["Alla", "Bottnar", "Toppar"].map(s => `<button class="chip${s === fSide ? " on" : ""}" data-side="${s}">${s}</button>`).join("")}</div>
+    <div class="chips">${mkts.map(m => `<button class="chip${m === fMkt ? " on" : ""}" data-m="${esc(m)}">${m === "Alla" ? "Alla marknader" : esc(m)}</button>`).join("")}</div>
+    ${Object.keys(F).length ? `<div class="panel" style="padding:10px 12px"><div class="note"><b style="color:var(--txt)">Aktiva filter (valda av backtestet):</b> ${active.length ? active.map(f => esc(f.label)).join(", ") : "inga, inget filter förbättrade utfallet"}.${F.trigger && F.trigger.on ? " Entry sker på trigger." : " Entry räknas på stängningen."}</div></div>` : ""}
+    ${(() => { const hot = DATA.instruments.filter(r => r.social && r.social.h24.n).sort((a, b) => b.social.h24.n - a.social.h24.n).slice(0, 5);
+      return hot.length ? `<h2>Mest omtalade senaste 24 h</h2>${hot.map(r => `<div class="mini" data-t="${esc(r.ticker)}" style="display:block"><div class="row"><b>${esc(r.name)}</b><span class="nm">${esc(r.ticker)}</span>${r.setup ? `<span class="px">${typeBadge(r.setup)}</span>` : ""}</div>${socLine(r)}</div>`).join("")}` : ""; })()}
+    <h2>Setups att bevaka (${setups.length})</h2>
+    ${setups.slice(0, showAll ? 999 : S.top_n).map(setupCard).join("") || `<p class="note">Inga setups med kvalitet ≥ ${S.min_quality} och vinst/risk ≥ ${rr(S.min_rr)} just nu.</p>`}
+    ${setups.length > S.top_n && !showAll ? `<button class="chip" data-more="1" style="width:100%;margin-bottom:8px">Visa alla ${setups.length}</button>` : ""}
+    ${weak.length ? `<h2>Bra setup, men priset har dragit iväg (${weak.length})</h2><p class="intro">Vinst/risk under ${rr(S.min_rr)} från dagens pris. Intressanta om priset rekylerar.</p>${weak.map(setupCard).join("")}` : ""}
+    ${filt.length ? `<h2>Bortfiltrerade (${filt.length})</h2><p class="intro">Setupen finns men ett filter som historiskt förbättrat utfallet säger nej.</p>${filt.map(setupCard).join("")}` : ""}
+    ${near.length ? `<h2>Närmar sig en stark nivå (${near.length})</h2><p class="intro">Ingen setup än. Priset är på väg mot en nivå som vänt flera gånger. Kolla igen när den nås.</p>
+      ${near.map(r => { const a = r.approach; return `<div class="mini" data-t="${esc(r.ticker)}"><span><b>${esc(r.name)}</b> <span class="nm">${esc(r.ticker)}</span></span><span class="${a.side > 0 ? "up" : "dn"}" style="white-space:nowrap">${a.side > 0 ? "Stöd" : "Motstånd"} ${fmt(a.price)} <span class="nm">(${pct(a.dist_pct)}, ${a.touches}×)</span></span></div>`; }).join("")}` : ""}
+    <h2>Inget just nu (${rest.length})</h2>
+    <div class="rest">${rest.map(r => `<button data-t="${esc(r.ticker)}">${esc(r.name)}</button>`).join("")}</div>`;
+}
+
+let charts = [], ro = null;
+function openDetail(tk) {
+  const r = DATA.instruments.find(x => x.ticker === tk);
+  if (!r) return;
+  try { history.replaceState(null, "", "#" + encodeURIComponent(tk)); } catch (e) {}
+  const s = r.setup, p = s && s.plan, bt = r.bt;
+  const d = $("#detail");
+  const ladder = s ? [
+      [`Mål 2`, p.t2, `<span class="up">${pct(p.t2_pct)}</span> · ${rr(p.rr2)} R`],
+      [`Mål 1`, p.t1, `<span class="up">${pct(p.t1_pct)}</span> · ${rr(p.rr1)} R`],
+      ...(p.ema20 ? [[`<span class="nm">EMA 20 (delmål)</span>`, p.ema20, `<span class="nm">${pct(100 * (p.ema20 / p.price - 1))}</span>`]] : []),
+      [`<b>Kurs nu</b>`, p.price, ""],
+      ...(p.trigger != null ? [[`<span style="color:var(--b)">${s.side > 0 ? "Köp över (trigger)" : "Sälj under (trigger)"}</span>`, p.trigger, `${pct(p.trig_pct)} · ${rr(p.rr_trig)} R`]] : []),
+      ...(p.better_entry ? [[`<span class="yl">Bättre läge (vinst/risk ${rr(S.min_rr)})</span>`, p.better_entry, `<span class="yl">${pct(100 * (p.better_entry / p.price - 1))}</span>`]] : []),
+      [s.side > 0 ? "Botten" : "Topp", s.ext_price, `<span class="nm">${s.ext_date}</span>`],
+      [`<span class="dn">Ogiltig ${s.side > 0 ? "under" : "över"}</span>`, p.invalid, `<span class="dn">${pct(s.side > 0 ? -p.risk_pct : p.risk_pct)}</span>`]]
+    : [...(r.resistances || []).slice().reverse().map(x => [`<span class="dn">Motstånd</span>`, x.price, `${pct(100 * (x.price / r.close - 1))} · ${x.touches}×`]),
+       [`<b>Kurs nu</b>`, r.close, ""],
+       ...(r.supports || []).map(x => [`<span class="up">Stöd</span>`, x.price, `${pct(100 * (x.price / r.close - 1))} · ${x.touches}×`])];
+  ladder.sort((x, y) => y[1] - x[1]);
+  d.innerHTML = `
+  <div class="dhead"><button class="back" id="back">← Tillbaka</button><div style="min-width:0"><b>${esc(r.name)}</b> <span class="nm">${esc(r.ticker)} · ${r.date}</span></div></div>
+  <div class="dbody">
+    <div class="panel">${s ? `
+      <div class="row" style="gap:6px;margin-bottom:10px;flex-wrap:wrap">${typeBadge(s)}${stageBadge(s)}${expR(s)}</div>
+      <div class="hero"><div class="big">${fmt(s.quality, 0)}</div><div style="flex:1">${qBar(s.quality)}
+        ${s.expR != null ? `<p><b>Historiskt förväntat: ${s.expR > 0 ? "+" : ""}${rr(s.expR)} R</b> <span class="nm">för setups med samma kombination av uppfyllda kontroller (modell tränad på ${esc(S.history)} historik).</span></p>` : ""}
+        <p>${s.stage === "Bildas" ? "Setupen bildas men priset har inte börjat vända. Vänta på ett vändningstecken." : "Vändningstecken finns. Setupen är bekräftad så långt det går på dagsdata."}</p></div></div>
+      <p class="ctx">${esc(s.context)}</p>
+      ${s.filtered && s.filtered.length ? `<p class="ctx dn">Bortfiltrerad: ${esc(s.filtered.join(", "))}. Filtret har historiskt förbättrat utfallet.</p>` : ""}
+      ${s.earn_days != null && s.earn_days <= 10 ? `<p class="ctx yl">Rapport om ${s.earn_days} handelsdagar. Ett gap på rapporten kan hoppa förbi både ogiltignivå och mål.</p>` : ""}
+      ${trigMode(s) ? `<p class="ctx" style="color:var(--b)">Entry på trigger: gå in först om priset ${s.side > 0 ? "går över" : "går under"} ${fmt(s.plan.trigger)} inom 3 dagar. Det har historiskt gett bättre utfall än att gå in direkt.</p>` : ""}` : `
+      <div class="tk">Ingen vändningssetup just nu</div>
+      <p class="note" style="margin:6px 0 0">${r.approach ? `Närmar sig ${r.approach.side > 0 ? "stöd" : "motstånd"} ${fmt(r.approach.price)} (${pct(r.approach.dist_pct)}), som vänt ${r.approach.touches} gånger tidigare. Kolla igen när nivån nås.` : "Priset ligger inte vid en färsk botten eller topp efter en utsträckt rörelse."}</p>`}
+      <div class="ctx">Kurs ${fmt(r.close)} <span class="${cls(r.chg1d)}">${pct(r.chg1d)}</span> · 20 d <span class="${cls(r.chg20d)}">${pct(r.chg20d)}</span> · RSI ${fmt(r.rsi, 0)} · ATR ${fmt(r.atr_pct, 1)} %/dag · ADX ${fmt(r.adx, 0)} (${esc(r.regime)})${r.rs_rank != null ? ` · RS-rank ${fmt(r.rs_rank, 0)}` : ""}${r.rel20 != null ? ` · ${r.rel20 > 0 ? "+" : ""}${fmt(r.rel20, 1)} p.e. mot index 20 d` : ""}</div>
+    </div>
+    ${r.bars ? `<div class="panel"><h3>Grafen</h3><div id="chart"></div>
+      <div class="legend"><span><i style="background:${C.g}"></i>Stöd</span><span><i style="background:${C.r}"></i>Motstånd</span>${s ? `<span><i style="background:${C.b}"></i>Mål</span><span><i style="background:${C.y}"></i>Ogiltig</span><span><i style="background:#d2a8ff;height:3px"></i>Divergens</span>` : ""}<span><i style="background:#c9d1d9"></i>EMA 20</span><span><i style="background:#a371f7"></i>SMA 50</span><span><i style="background:#f78166"></i>SMA 200</span></div>
+      <h3 style="margin-top:12px">RSI 14</h3><div id="rchart"></div>
+      ${s && s.div_info && s.divergence && s.divergence.length ? `<p class="note" style="margin:6px 0 0">Lila linje: priset gick från ${fmt(s.div_info.prev_price)} till ${fmt(s.ext_price)}${s.div_info.rsi_div ? `, medan RSI gick från ${fmt(s.div_info.prev_rsi, 0)} till ${fmt(s.div_info.now_rsi, 0)}` : ""}. Divergens i ${esc(s.divergence.join(", "))}.</p>` : ""}
+    </div>` : ""}
+    ${r.social ? socialPanel(r) : ""}
+    ${s ? `<div class="panel"><h3>Varför den är intressant (eller inte)</h3>
+      ${s.checks.map(c => `<div class="cl"><span class="ic ${c.ok ? "ok" : "no"}">${c.ok ? "✓" : "–"}</span><div><b>${CKL[c.key] || esc(c.key)}</b>${esc(c.text)}${c.src ? `<div class="nm" style="font-size:12px;margin-top:2px">Källa: ${esc(c.src)}</div>` : ""}</div><span class="pt">${c.ok ? "+" + fmt(c.pts, 0) : ""}</span></div>`).join("")}
+      <div class="cl"><span class="ic ${s.with_trend ? "ok" : "no"}">${s.with_trend ? "✓" : "!"}</span><div><b>Lång trend</b>${esc(s.context)}</div><span class="pt">${s.with_trend ? "+5" : "−5"}</span></div></div>` : ""}
+    <div class="two">
+      <div class="panel ladder"><h3>${s ? "Nivåer att bevaka" : "Stöd och motstånd"}</h3>
+        ${ladder.map(([a, b, c]) => `<div class="lv"><span>${a}</span><span><b>${fmt(b)}</b> <span class="nm">${c}</span></span></div>`).join("")}
+        ${s ? `<p class="note" style="margin:8px 0 0">Ogiltig = en halv ATR bortom ${s.family === "pullback" ? "rekylens botten eller 50-dagars" : s.side > 0 ? "botten" : "toppen"}: går priset dit var vändningen fel. Mål = nästa nivå där priset vänt tidigare, eller 50-dagars. EMA 20 är ett vanligt delmål på vägen. R = gånger risken.</p>` : ""}</div>
+      <div class="panel"><h3>Historik för ${esc(r.ticker)} (${esc(S.history)})</h3>
+        ${bt && bt.all && bt.all.n ? `<div class="note">Liknande setups (kvalitet ≥ ${S.min_quality}): <b style="color:var(--txt)">${bt.all.n}</b> st<br>Nådde mål 1 före ogiltig: <b style="color:var(--txt)">${fmt(bt.all.win, 0)} %</b><br>Snitt per setup: <b class="${cls(bt.all.avgR)}">${bt.all.avgR > 0 ? "+" : ""}${rr(bt.all.avgR)} R</b></div>` : `<p class="note">För få liknande setups i historiken för att säga något.</p>`}
+        ${r.votes ? `<h3 style="margin-top:14px">Indikatorerna just nu</h3>
+        ${["trend", "osc", "vol"].map(g => { const x = r.groups[g]; const vs = r.votes.filter(v => v.group === g).sort((a, b) => b.vote - a.vote);
+          return `<div class="grp"><div class="gh"><span>${GN[g]}</span><span class="nm"><span class="up">${x.bull} upp</span> · ${x.neutral} · <span class="dn">${x.bear} ner</span></span></div>
+          <div class="stack"><i style="width:${100*x.bull/x.n}%;background:${C.g}"></i><i style="width:${100*x.neutral/x.n}%;background:${C.n}"></i><i style="width:${100*x.bear/x.n}%;background:${C.r}"></i></div>
+          <button class="toggle" data-g="${g}">Visa alla ${x.n}</button>
+          <div class="votes" id="v-${g}">${vs.map(v => `<div class="vt"><span class="dot" style="background:${v.vote > 0 ? C.g : v.vote < 0 ? C.r : C.n}"></span>${esc(v.name)}</div>`).join("")}</div></div>`; }).join("")}
+        <p class="note" style="margin:0">Vid en botten pekar trendindikatorerna nästan alltid fortfarande ner. De släpar och vänder först efteråt, så de används här som kontext, inte som signal.</p>` : ""}</div>
+    </div>
+  </div>`;
+  d.classList.add("open"); document.body.style.overflow = "hidden"; d.scrollTop = 0;
+  $("#back").onclick = closeDetail;
+  d.querySelectorAll(".toggle").forEach(b => b.onclick = () => { const v = $("#v-" + b.dataset.g); v.classList.toggle("open"); b.textContent = v.classList.contains("open") ? "Dölj" : `Visa alla ${r.groups[b.dataset.g].n}`; });
+  if (r.bars) drawCharts(r);
+}
+function socialPanel(r) {
+  const x = r.social, s = r.setup;
+  const row = (lab, c) => `<div class="grp"><div class="gh"><span>${lab}</span><span class="nm">${c.n ? `<span class="up">${c.bull} positiva</span> · ${c.neutral} · <span class="dn">${c.bear} negativa</span>` : "inga inlägg"}</span></div>${socStack(c)}${c.n ? `<div class="note">${c.bull_pct} % positiva, ${c.bear_pct} % negativa av ${c.n} inlägg.</div>` : ""}</div>`;
+  let contra = "";
+  if (s && x.h48.n >= 10) {
+    if (s.side > 0 && x.h48.bear_pct >= 55) contra = "Massan är mest negativ vid en möjlig botten. Det brukar beskrivas som ett kontrariskt tecken, alltså att de flesta redan sålt. Det är inte backtestat här än.";
+    if (s.side > 0 && x.h48.bull_pct >= 70) contra = "Massan är redan mycket positiv. Vid en botten kan det betyda att få säljare är kvar, men också att uppsidan redan är omtalad.";
+    if (s.side < 0 && x.h48.bull_pct >= 65) contra = "Massan är mest positiv vid en möjlig topp. Det brukar beskrivas som ett kontrariskt tecken. Det är inte backtestat här än.";
+  }
+  return `<div class="panel"><h3>Vad allmänheten tycker</h3>
+    ${row("Senaste 24 h", x.h24)}${row("Senaste 48 h", x.h48)}
+    ${x.change_pct != null ? `<p class="note">Antal inlägg senaste dygnet jämfört med dygnet innan: <b class="${cls(x.change_pct)}">${x.change_pct > 0 ? "+" : ""}${x.change_pct} %</b>${x.change_pct >= 100 ? " (ovanligt mycket uppmärksamhet)" : ""}.</p>` : ""}
+    ${contra ? `<p class="ctx yl">${contra}</p>` : ""}
+    ${Object.keys(x.by_source).length ? `<table><tr><th>Källa</th><th class="r">Inlägg</th><th class="r">Positiva</th><th class="r">Negativa</th></tr>${Object.entries(x.by_source).map(([k, c]) => `<tr><td>${esc(k)}</td><td class="r">${c.n}</td><td class="r up">${c.bull_pct ?? "–"} %</td><td class="r dn">${c.bear_pct ?? "–"} %</td></tr>`).join("")}</table>` : ""}
+    ${x.samples.length ? `<h3 style="margin-top:12px">Exempel på inlägg</h3>${x.samples.map(p => `<div class="post ${p.label}"><div class="nm" style="font-size:12px">${esc(p.src)} · ${esc(p.time)} UTC · ${p.label === "bull" ? "positiv" : p.label === "bear" ? "negativ" : "neutral"}${p.own ? " (egen märkning)" : ""}</div>${esc(p.text)}${p.url && p.url !== "#" ? ` <a href="${esc(p.url)}" target="_blank" rel="noopener">Öppna</a>` : ""}</div>`).join("")}` : ""}
+    <p class="note" style="margin-bottom:0">Källor: ${esc((DATA.social_sources || []).join(", "))}. ${x.own_label_share != null ? `${x.own_label_share} % av inläggen är märkta av skribenten själv (StockTwits), resten är klassade automatiskt och kan ta fel på ironi och slang. ` : ""}X/Twitter och svenska forum ingår inte. Visas bara som information och påverkar inte poängen, eftersom det inte finns historik att backtesta mot än. Historiken sparas varje natt.</p></div>`;
+}
+function closeDetail() { if (ro) { ro.disconnect(); ro = null; } charts.forEach(c => c.remove()); charts = []; $("#detail").classList.remove("open"); document.body.style.overflow = ""; try { history.replaceState(null, "", location.pathname); } catch (e) {} }
+
+function drawCharts(r) {
+  const LC = window.LightweightCharts; if (!LC) return;
+  const el = $("#chart"), re = $("#rchart"), b = r.bars, s = r.setup;
+  const base = {layout: {background: {color: "#161b22"}, textColor: "#8b949e"}, grid: {vertLines: {color: "#1f2630"}, horzLines: {color: "#1f2630"}},
+    rightPriceScale: {borderColor: "#2a3240", minimumWidth: 64}, timeScale: {borderColor: "#2a3240"}, crosshair: {mode: 0}};
+  const ch = LC.createChart(el, {...base, width: el.clientWidth, height: el.clientHeight});
+  const rc = LC.createChart(re, {...base, width: re.clientWidth, height: re.clientHeight});
+  charts.push(ch, rc);
+  const cs = ch.addCandlestickSeries({upColor: C.g, downColor: C.r, borderVisible: false, wickUpColor: C.g, wickDownColor: C.r});
+  cs.setData(b.t.map((t, i) => ({time: t, open: b.o[i], high: b.h[i], low: b.l[i], close: b.c[i]})));
+  const vs = ch.addHistogramSeries({priceFormat: {type: "volume"}, priceScaleId: "vol", lastValueVisible: false, priceLineVisible: false});
+  ch.priceScale("vol").applyOptions({scaleMargins: {top: .85, bottom: 0}});
+  vs.setData(b.t.map((t, i) => ({time: t, value: b.v[i] || 0, color: b.c[i] >= b.o[i] ? "rgba(38,166,154,.3)" : "rgba(239,83,80,.3)"})));
+  const ln = (chart, arr, color, w = 1) => { const x = chart.addLineSeries({color, lineWidth: w, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false});
+    x.setData(b.t.map((t, i) => ({time: t, value: arr[i]})).filter(p => p.value != null)); return x; };
+  ln(ch, r.ema20, "#c9d1d9"); ln(ch, r.sma50, "#a371f7"); ln(ch, r.sma200, "#f78166", 2);
+  const pl = (price, color, title, style = 0, w = 1) => cs.createPriceLine({price, color, lineWidth: w, lineStyle: style, axisLabelVisible: true, title});
+  const taken = s ? [s.plan.invalid, s.plan.t1, s.plan.t2] : [];
+  const free = x => !taken.some(v => Math.abs(v - x.price) < 0.25 * r.atr);
+  r.supports.slice(0, 2).filter(free).forEach(x => pl(x.price, C.g, `Stöd ${x.touches}×`, 0, x.touches >= 3 ? 2 : 1));
+  r.resistances.slice(0, 2).filter(free).forEach(x => pl(x.price, C.r, `Motst ${x.touches}×`, 0, x.touches >= 3 ? 2 : 1));
+  const markers = [];
+  if (s) {
+    pl(s.plan.invalid, C.y, "Ogiltig", 2, 2); pl(s.plan.t1, C.b, "Mål 1", 2, 2); pl(s.plan.t2, C.b, "Mål 2", 2);
+    if (s.plan.better_entry) pl(s.plan.better_entry, C.y, "Bättre läge", 1);
+    if (s.entry_mode === "trigger" && s.plan.trigger != null) pl(s.plan.trigger, C.b, s.side > 0 ? "Köp över" : "Sälj under", 0, 2);
+    markers.push({time: s.ext_date, position: s.side > 0 ? "belowBar" : "aboveBar", color: C.y, shape: s.side > 0 ? "arrowUp" : "arrowDown", text: s.side > 0 ? "Botten" : "Topp"});
+    s.patterns.forEach(p => { if (p.date !== s.ext_date) markers.push({time: p.date, position: s.side > 0 ? "belowBar" : "aboveBar", color: s.side > 0 ? C.g : C.r, shape: "circle", text: p.name}); });
+    if (s.div_info && s.divergence.length) {
+      const dv = ch.addLineSeries({color: "#d2a8ff", lineWidth: 3, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false});
+      dv.setData([{time: s.div_info.prev_date, value: s.div_info.prev_price}, {time: s.ext_date, value: s.ext_price}]);
+      if (s.div_info.rsi_div) {
+        const rv = rc.addLineSeries({color: "#d2a8ff", lineWidth: 3, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false});
+        rv.setData([{time: s.div_info.prev_date, value: s.div_info.prev_rsi}, {time: s.ext_date, value: s.div_info.now_rsi}]);
+      }
+    }
+  }
+  markers.sort((a, z) => a.time < z.time ? -1 : a.time > z.time ? 1 : 0);
+  cs.setMarkers(markers);
+  const rs = ln(rc, r.rsi_hist, "#c9d1d9", 2);
+  [[70, C.r], [30, C.g]].forEach(([v, c]) => rs.createPriceLine({price: v, color: c, lineStyle: 2, lineWidth: 1, axisLabelVisible: true, title: ""}));
+  const show = el.clientWidth < 600 ? 75 : 120;
+  const range = {from: b.t.length - show, to: b.t.length + 2};
+  ch.timeScale().setVisibleLogicalRange(range); rc.timeScale().setVisibleLogicalRange(range);
+  // Synka tidsaxlarna mellan pris och RSI
+  let lock = false;
+  const sync = (src, dst) => src.timeScale().subscribeVisibleLogicalRangeChange(x => { if (lock || !x) return; lock = true; dst.timeScale().setVisibleLogicalRange(x); lock = false; });
+  sync(ch, rc); sync(rc, ch);
+  ro = new ResizeObserver(() => { if (charts.length) { ch.applyOptions({width: el.clientWidth}); rc.applyOptions({width: re.clientWidth}); } });
+  ro.observe(el);
+}
+
+function statRow(label, x) {
+  return `<tr><td style="white-space:nowrap">${label}</td><td class="r">${x && x.n ? fmt(x.n, 0) : 0}</td><td class="r">${x && x.n ? fmt(x.win, 0) + " %" : "–"}</td><td class="r ${x && x.n ? cls(x.avgR) : ""}">${x && x.n ? (x.avgR > 0 ? "+" : "") + rr(x.avgR) + " R" : "–"}</td><td class="r">${x && x.n ? rr(x.medRR) : "–"}</td></tr>`;
+}
+function renderBT() {
+  const bt = DATA.backtest;
+  if (!bt || !bt.all || !bt.all.n) { $("#tab-bt").innerHTML = `<p class="note">Ingen backtestdata än.</p>`; return; }
+  const a = bt.all, good = a.avgR >= 0.2, bad = a.avgR <= 0;
+  const head = `<tr><th></th><th class="r">Antal</th><th class="r">Nådde mål 1</th><th class="r">Snitt</th><th class="r">Median R:R</th></tr>`;
+  $("#tab-bt").innerHTML = `
+    <div class="verdict" style="background:${good ? "rgba(38,166,154,.12)" : bad ? "rgba(239,83,80,.12)" : "rgba(227,179,65,.12)"}">
+      <b>${good ? "Setupen har haft en fördel historiskt." : bad ? "Setupen har inte gett någon fördel historiskt." : "Svag fördel, inom felmarginalen."}</b>${DATA.demo ? " (Påhittad data, så siffrorna säger ingenting än.)" : ""}<br>
+      ${fmt(a.n, 0)} setups på ${esc(S.history)} historik. ${fmt(a.win, 0)} % nådde mål 1 innan ogiltignivån, i snitt <b>${a.avgR > 0 ? "+" : ""}${rr(a.avgR)} R</b> per setup.</div>
+    <div class="panel"><h3>Så läser du det</h3><p class="note" style="margin:0">Varje setup testas som om du gått in på stängningen samma dag, med stop på ogiltignivån och mål på mål 1. 1 R = det du riskerar. +0,5 R i snitt betyder att du över tid tjänat en halv insatsrisk per setup. Med vinst/risk ${rr(S.min_rr)} eller mer räcker det att en av tre lyckas för att gå plus. Avgörs inget inom ${S.max_bars} dagar stängs den till dagens kurs. Avgifter och spread ingår inte.</p></div>
+    <div class="panel scroll"><h3>Spelar kvaliteten roll?</h3><table>${head.replace("<th></th>", "<th>Kvalitet</th>")}${bt.quality.map(q => statRow(q.label, q)).join("")}</table>
+      <p class="note">Om poängen fungerar ska högre kvalitet ge högre träffprocent och snitt-R.</p></div>
+    ${bt.checks && bt.checks.length ? `<div class="panel scroll"><h3>Vilka kontroller har faktiskt fungerat?</h3><table><tr><th>Kontroll</th><th class="r">Nådde mål med / utan</th><th class="r">Skillnad</th></tr>
+      ${bt.checks.map(c => `<tr><td>${esc(c.name)}</td><td class="r">${fmt(c.win_yes, 0)} % / ${fmt(c.win_no, 0)} %</td><td class="r ${cls(c.edge)}">${c.edge > 0 ? "+" : ""}${rr(c.edge)} R</td></tr>`).join("")}</table>
+      <p class="note">Snitt-R när kontrollen var uppfylld minus när den inte var det. Positiv = kontrollen har ökat vinstchansen. De här siffrorna styr modellen som räknar fram förväntat R för varje ny setup.</p></div>` : ""}
+    ${DATA.filters && Object.keys(DATA.filters).length ? `<div class="panel scroll"><h3>Filter och entry: vilka hjälper?</h3><table><tr><th>Filter</th><th class="r">Utan</th><th class="r">Med</th><th class="r">Kvar</th><th>Används</th></tr>
+      ${Object.values(DATA.filters).map(f => `<tr><td>${esc(f.label)}<div class="nm" style="font-size:12px">${esc(f.desc)}</div></td><td class="r">${rr(f.base)} R</td><td class="r ${cls(f.gain)}">${f.with == null ? "–" : rr(f.with) + " R"}</td><td class="r">${fmt(f.n_with, 0)}/${fmt(f.n_all, 0)}</td><td>${f.on ? '<span class="up">Ja</span>' : '<span class="nm">Nej</span>'}</td></tr>`).join("")}</table>
+      <p class="note">Mätt på den senaste tredjedelen av historiken. Ett filter slås bara på om det höjde snitt-R per setup med minst 0,05 R och lämnade minst 30 setups. ${DATA.filters.trigger ? `Med trigger löste ${fmt(DATA.filters.trigger.trig_rate, 0)} % av setupsen ut. De som inte löste ut räknas som 0 R.` : ""}</p></div>` : ""}
+    ${bt.models && Object.keys(bt.models).length ? `<div class="panel scroll"><h3>Håller modellen på data den aldrig sett?</h3><table><tr><th>Setup</th><th class="r">Bästa tredjedelen</th><th class="r">Övriga</th><th class="r">Alla</th></tr>
+      ${Object.entries(bt.models).map(([f, m]) => m.oos ? `<tr><td>${FAM[f] || esc(f)}</td><td class="r ${cls(m.oos.top_avgR)}">${rr(m.oos.top_avgR)} R</td><td class="r ${cls(m.oos.rest_avgR)}">${rr(m.oos.rest_avgR)} R</td><td class="r">${rr(m.oos.all_avgR)} R</td></tr>` : "").join("")}</table>
+      <p class="note">Walk-forward: för vart och ett av de senaste tre åren tränas modellen bara på åren innan och testas på det året. Om den bästa tredjedelen (enligt modellen) gav högre R än övriga även på okänd data, är rangordningen värd att lita på. Om inte: lita mer på din egen bedömning.</p></div>` : ""}
+    <div class="panel scroll"><h3>Vad gör skillnad?</h3><table>${head}
+      ${statRow("Alla (vid första tecken)", a)}${statRow("Väntat på vändningstecken", bt.conf)}
+      ${Object.entries(bt.families || {}).map(([f, x]) => statRow(FAM[f] || esc(f), x)).join("")}
+      ${statRow("Bottnar", bt.bottom)}${statRow("Toppar", bt.top)}
+      ${statRow("Med långa trenden", bt.with_trend)}${statRow("Mot långa trenden", bt.against)}
+      ${Object.entries(bt.markets).map(([m, x]) => statRow(esc(m), x)).join("")}</table></div>`;
+}
+
+function alertsHtml() {
+  const A = (DATA.alerts || []).slice().reverse();
+  return `<div class="panel"><h3>Larm under börstid</h3>${A.length ? A.slice(0, 30).map(x => `<div class="post ${x.kind === "TRIGGER" || x.kind === "BÄTTRE LÄGE" ? "bull" : x.kind === "OGILTIG" ? "bear" : ""}"><div class="nm" style="font-size:12px">${esc(x.time)} UTC · ${esc(x.kind)}</div>${esc(x.msg)}</div>`).join("")
+    : `<p class="note" style="margin:0">Inga larm än. Under börstid kollas setups var 30:e minut och du får en push-notis när en trigger passeras, en setup blir ogiltig, en rekyl ger bättre vinst/risk eller ett instrument når en stark nivå.</p>`}</div>`;
+}
+function renderLog() {
+  const L = DATA.log || [];
+  if (!L.length) { $("#tab-log").innerHTML = alertsHtml() + `<div class="panel"><p class="note" style="margin:0">Varje setup sparas automatiskt första dagen den dyker upp och följs sedan upp: nådde den mål 1 eller ogiltignivån först? Efter några veckor ser du hur skannern presterar på riktigt.${DATA.demo ? " Tom i demon." : ""}</p></div>`; return; }
+  const done = L.filter(x => x.res !== "Pågår"), hit = done.filter(x => x.res === "Mål 1").length;
+  $("#tab-log").innerHTML = alertsHtml() + `<div class="summary"><div class="stat"><b>${L.length}</b><span>Setups</span></div><div class="stat"><b>${done.length}</b><span>Avgjorda</span></div><div class="stat"><b class="up">${done.length ? Math.round(100 * hit / done.length) + " %" : "–"}</b><span>Nådde mål 1</span></div><div class="stat"><b>${done.length ? rr(done.reduce((s, x) => s + (x.R || 0), 0) / done.length) + " R" : "–"}</b><span>Snitt</span></div></div>
+  <div class="panel scroll"><table><tr><th>Datum</th><th>Instrument</th><th>Typ</th><th class="r">Kval.</th><th class="r">Kurs</th><th class="r">Ogiltig</th><th class="r">Mål 1</th><th>Utfall</th></tr>
+  ${L.map(x => `<tr><td>${esc(x.date)}</td><td>${esc(x.name)}</td><td>${esc(x.type)}</td><td class="r">${fmt(x.quality, 0)}</td><td class="r">${fmt(x.price)}</td><td class="r">${fmt(x.invalid)}</td><td class="r">${fmt(x.t1)}</td><td class="${cls(x.R)}">${esc(x.res)}${x.R != null ? " " + rr(x.R) + " R" : ""}</td></tr>`).join("")}</table></div>`;
+}
+
+$("#sub").textContent = `Uppdaterad ${DATA.generated} · ${DATA.instruments.length} instrument · dagsdata`;
+if (DATA.demo) $("#demo").innerHTML = `<div class="demo"><b>DEMO med påhittad data.</b> Namnen är riktiga men kurserna är slumpade. Riktig data kommer när skannern körs på GitHub.</div>`;
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-t]"); if (t && !e.target.closest("#detail")) return openDetail(t.dataset.t);
+  if (e.target.closest("[data-more]")) { showAll = true; return renderList(); }
+  const sd = e.target.closest("[data-side]"); if (sd) { fSide = sd.dataset.side; return renderList(); }
+  const m = e.target.closest("[data-m]"); if (m) { fMkt = m.dataset.m; return renderList(); }
+  const n = e.target.closest("nav button");
+  if (n) { document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === n)); ["list", "bt", "log"].forEach(k => $("#tab-" + k).hidden = k !== n.dataset.tab); window.scrollTo(0, 0); }
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDetail(); });
+renderList(); renderBT(); renderLog();
+if (location.hash) openDetail(decodeURIComponent(location.hash.slice(1)));
+}
+</script>
+</body>
+</html>
