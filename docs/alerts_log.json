@@ -376,5 +376,131 @@
 "name": "IBM",
 "kind": "NIVÅ NÅDD",
 "msg": "IBM: nådde motståndet 252,70 (4 tidigare vändningar), nu 271,71. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "BALD-B.ST",
+"name": "Balder B",
+"kind": "OGILTIG",
+"msg": "Balder B: möjlig topp ogiltig, priset nådde 55,50 (nu 55,30)."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "FABG.ST",
+"name": "Fabege",
+"kind": "OGILTIG",
+"msg": "Fabege: möjlig topp ogiltig, priset nådde 72,06 (nu 72,35)."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "ARJO-B.ST",
+"name": "Arjo B",
+"kind": "TRIGGER",
+"msg": "Arjo B: sälj-trigger 37,43 passerad (nu 37,68). Ogiltig över 38,25, mål 1 32,56, vinst/risk 5,94."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "EMBRAC-B.ST",
+"name": "Embracer B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Embracer B: rekyl till 99,79 (nu 100,65). Vinst/risk är nu cirka 2 mot mål 1 106,55, ogiltig 96,42."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "BILL.ST",
+"name": "Billerud",
+"kind": "BÄTTRE LÄGE",
+"msg": "Billerud: rekyl till 87,29 (nu 86,75). Vinst/risk är nu cirka 2 mot mål 1 92,25, ogiltig 84,81."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "TREL-B.ST",
+"name": "Trelleborg B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Trelleborg B: rekyl till 480,38 (nu 480,80). Vinst/risk är nu cirka 2 mot mål 1 459,75, ogiltig 490,70."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "WIHL.ST",
+"name": "Wihlborgs",
+"kind": "BÄTTRE LÄGE",
+"msg": "Wihlborgs: rekyl till 77,28 (nu 78,30). Vinst/risk är nu cirka 2 mot mål 1 75,23, ogiltig 78,31."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "ADDT-B.ST",
+"name": "Addtech B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Addtech B: rekyl till 342,85 (nu 335,00). Vinst/risk är nu cirka 2 mot mål 1 333,37, ogiltig 347,59."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "VOLV-B.ST",
+"name": "Volvo B",
+"kind": "OGILTIG",
+"msg": "Volvo B: möjlig topp ogiltig, priset nådde 346,31 (nu 343,40)."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "ERIC-B.ST",
+"name": "Ericsson B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Ericsson B: rekyl till 106,81 (nu 106,70). Vinst/risk är nu cirka 2 mot mål 1 101,98, ogiltig 109,22."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "SSAB-A.ST",
+"name": "SSAB A",
+"kind": "NIVÅ NÅDD",
+"msg": "SSAB A: nådde motståndet 92,67 (4 tidigare vändningar), nu 92,92. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "SAAB-B.ST",
+"name": "Saab B",
+"kind": "NIVÅ NÅDD",
+"msg": "Saab B: nådde motståndet 663,57 (4 tidigare vändningar), nu 690,70. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "AZA.ST",
+"name": "Avanza",
+"kind": "NIVÅ NÅDD",
+"msg": "Avanza: nådde motståndet 390,95 (3 tidigare vändningar), nu 380,60. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "LAGR-B.ST",
+"name": "Lagercrantz B",
+"kind": "NIVÅ NÅDD",
+"msg": "Lagercrantz B: nådde motståndet 237,31 (5 tidigare vändningar), nu 232,60. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "TEL2-B.ST",
+"name": "Tele2 B",
+"kind": "NIVÅ NÅDD",
+"msg": "Tele2 B: nådde motståndet 163,07 (3 tidigare vändningar), nu 161,35. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "BTC-USD",
+"name": "Bitcoin",
+"kind": "NIVÅ NÅDD",
+"msg": "Bitcoin: nådde stödet 58 311 (3 tidigare vändningar), nu 50 631. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "ATCO-A.ST",
+"name": "Atlas Copco A",
+"kind": "NIVÅ NÅDD",
+"msg": "Atlas Copco A: nådde motståndet 195,91 (5 tidigare vändningar), nu 193,80. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-04 08:54",
+"ticker": "DOM.ST",
+"name": "Dometic",
+"kind": "NIVÅ NÅDD",
+"msg": "Dometic: nådde motståndet 24,98 (5 tidigare vändningar), nu 24,82. Kolla om en vändning bildas."
 }
 ]
