@@ -740,5 +740,12 @@
 "name": "Lockheed Martin",
 "kind": "NIVÅ NÅDD",
 "msg": "Lockheed Martin: nådde motståndet 620,37 (3 tidigare vändningar), nu 620,75. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-05 17:55",
+"ticker": "ETH-USD",
+"name": "Ethereum",
+"kind": "OGILTIG",
+"msg": "Ethereum: möjlig botten ogiltig, priset nådde 1 276 (nu 1 357)."
 }
 ]
