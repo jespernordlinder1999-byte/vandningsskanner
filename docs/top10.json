@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 08:09 UTC",
+ "generated": "2026-12-07 08:54 UTC",
  "demo": false,
  "setups": [
   {
@@ -11,14 +11,14 @@
    "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
    "quality": 53.0,
-   "expR": -0.05,
+   "expR": -0.06,
    "close": 586.44,
    "chg1d": -1.62,
    "entry": 586.4400024414062,
    "entry_mode": "close",
    "invalid": 617.521043805382,
    "t1": 508.1099853515625,
-   "t2": 456.70574177065987,
+   "t2": 456.7057417706595,
    "rr": 2.52,
    "better_entry": null,
    "earn_days": 42,
@@ -39,10 +39,10 @@
     "sector"
    ],
    "social_24h": {
-    "n": 96,
-    "bull_pct": 50,
-    "bear_pct": 14,
-    "change_pct": 4700
+    "n": 97,
+    "bull_pct": 48,
+    "bear_pct": 19,
+    "change_pct": 9600
    }
   },
   {
@@ -54,7 +54,7 @@
    "type": "Möjlig botten",
    "stage": "Bekräftelse",
    "quality": 72.0,
-   "expR": 0.15,
+   "expR": 0.16,
    "close": 111.2,
    "chg1d": 0.59,
    "entry": 111.19999694824219,
@@ -88,6 +88,51 @@
     "bull_pct": null,
     "bear_pct": null,
     "change_pct": null
+   }
+  },
+  {
+   "ticker": "RBLX",
+   "name": "Roblox",
+   "market": "USA",
+   "sector": "Communication Services",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bildas",
+   "quality": 43.0,
+   "expR": 0.14,
+   "close": 59.74,
+   "chg1d": 4.62,
+   "entry": 59.7400016784668,
+   "entry_mode": "close",
+   "invalid": 61.51408375124203,
+   "t1": 55.145,
+   "t2": 52.2325,
+   "rr": 2.59,
+   "better_entry": null,
+   "earn_days": 44,
+   "filtered": [],
+   "ok": [
+    "move",
+    "level",
+    "osc",
+    "div",
+    "market"
+   ],
+   "missing": [
+    "candle",
+    "vol",
+    "trap",
+    "test",
+    "rs",
+    "weekly",
+    "sector",
+    "trigger"
+   ],
+   "social_24h": {
+    "n": 11,
+    "bull_pct": 64,
+    "bear_pct": 0,
+    "change_pct": 450
    }
   },
   {
@@ -149,7 +194,7 @@
    "chg1d": 1.7,
    "entry": 71.6500015258789,
    "entry_mode": "close",
-   "invalid": 73.64089540360462,
+   "invalid": 73.64089540360806,
    "t1": 65.85716827392578,
    "t2": 62.933333,
    "rr": 2.91,
@@ -226,51 +271,6 @@
    }
   },
   {
-   "ticker": "RBLX",
-   "name": "Roblox",
-   "market": "USA",
-   "sector": "Communication Services",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bildas",
-   "quality": 43.0,
-   "expR": 0.13,
-   "close": 59.74,
-   "chg1d": 4.62,
-   "entry": 59.7400016784668,
-   "entry_mode": "close",
-   "invalid": 61.51408375124203,
-   "t1": 55.145,
-   "t2": 52.2325,
-   "rr": 2.59,
-   "better_entry": null,
-   "earn_days": 44,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "market"
-   ],
-   "missing": [
-    "candle",
-    "vol",
-    "trap",
-    "test",
-    "rs",
-    "weekly",
-    "sector",
-    "trigger"
-   ],
-   "social_24h": {
-    "n": 4,
-    "bull_pct": 50,
-    "bear_pct": 50,
-    "change_pct": -64
-   }
-  },
-  {
    "ticker": "LIFCO-B.ST",
    "name": "Lifco B",
    "market": "Sverige",
@@ -316,6 +316,51 @@
    }
   },
   {
+   "ticker": "GETI-B.ST",
+   "name": "Getinge B",
+   "market": "Sverige",
+   "sector": "Healthcare",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bildas",
+   "quality": 47.0,
+   "expR": 0.11,
+   "close": 285.3,
+   "chg1d": 1.35,
+   "entry": 285.29998779296875,
+   "entry_mode": "close",
+   "invalid": 288.16341605127514,
+   "t1": 268.5039984130859,
+   "t2": 247.600001,
+   "rr": 5.87,
+   "better_entry": null,
+   "earn_days": 37,
+   "filtered": [],
+   "ok": [
+    "move",
+    "level",
+    "osc",
+    "div",
+    "market",
+    "weekly"
+   ],
+   "missing": [
+    "candle",
+    "vol",
+    "trap",
+    "test",
+    "rs",
+    "sector",
+    "trigger"
+   ],
+   "social_24h": {
+    "n": 1,
+    "bull_pct": 0,
+    "bear_pct": 0,
+    "change_pct": null
+   }
+  },
+  {
    "ticker": "SAGA-B.ST",
    "name": "Sagax B",
    "market": "Sverige",
@@ -324,7 +369,7 @@
    "type": "Möjlig topp",
    "stage": "Bildas",
    "quality": 60.0,
-   "expR": 0.11,
+   "expR": 0.1,
    "close": 195.3,
    "chg1d": 1.14,
    "entry": 195.3000030517578,
@@ -369,12 +414,12 @@
    "type": "Möjlig topp",
    "stage": "Bildas",
    "quality": 54.0,
-   "expR": 0.11,
+   "expR": 0.1,
    "close": 485.35,
    "chg1d": 1.64,
    "entry": 485.3500061035156,
    "entry_mode": "close",
-   "invalid": 494.81328541256823,
+   "invalid": 494.81328541256795,
    "t1": 444.06515,
    "t2": 443.03436889648435,
    "rr": 4.36,
@@ -399,55 +444,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 2,
-    "bull_pct": 100,
-    "bear_pct": 0,
-    "change_pct": -78
-   }
-  },
-  {
-   "ticker": "GETI-B.ST",
-   "name": "Getinge B",
-   "market": "Sverige",
-   "sector": "Healthcare",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bildas",
-   "quality": 47.0,
-   "expR": 0.11,
-   "close": 285.3,
-   "chg1d": 1.35,
-   "entry": 285.29998779296875,
-   "entry_mode": "close",
-   "invalid": 288.16341605127514,
-   "t1": 268.5039984130859,
-   "t2": 247.600001,
-   "rr": 5.87,
-   "better_entry": null,
-   "earn_days": 37,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "market",
-    "weekly"
-   ],
-   "missing": [
-    "candle",
-    "vol",
-    "trap",
-    "test",
-    "rs",
-    "sector",
-    "trigger"
-   ],
-   "social_24h": {
-    "n": 0,
-    "bull_pct": null,
-    "bear_pct": null,
-    "change_pct": null
+    "n": 5,
+    "bull_pct": 0,
+    "bear_pct": 20,
+    "change_pct": 150
    }
   }
  ],
@@ -461,7 +461,7 @@
    "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
    "quality": 78.0,
-   "expR": -0.08,
+   "expR": -0.09,
    "close": 69.06,
    "chg1d": -5.66,
    "entry": 69.05999755859375,
@@ -490,9 +490,9 @@
    ],
    "social_24h": {
     "n": 154,
-    "bull_pct": 27,
-    "bear_pct": 47,
-    "change_pct": 191
+    "bull_pct": 42,
+    "bear_pct": 23,
+    "change_pct": 221
    }
   },
   {
@@ -504,16 +504,16 @@
    "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
    "quality": 76.0,
-   "expR": -0.01,
+   "expR": -0.02,
    "close": 169.9,
    "chg1d": -2.2,
    "entry": 169.89999389648438,
    "entry_mode": "close",
-   "invalid": 185.62415614896472,
+   "invalid": 185.62415614961083,
    "t1": 162.5800018310547,
-   "t2": 150.236318,
+   "t2": 150.236333,
    "rr": 0.47,
-   "better_entry": 177.94277137632807,
+   "better_entry": 177.94277137675877,
    "earn_days": 29,
    "filtered": [],
    "ok": [
@@ -532,10 +532,10 @@
     "rsi2"
    ],
    "social_24h": {
-    "n": 90,
-    "bull_pct": 24,
-    "bear_pct": 39,
-    "change_pct": 1025
+    "n": 103,
+    "bull_pct": 27,
+    "bear_pct": 17,
+    "change_pct": null
    }
   },
   {
@@ -547,16 +547,16 @@
    "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
    "quality": 73.0,
-   "expR": -0.03,
+   "expR": -0.04,
    "close": 196.5,
    "chg1d": -6.85,
    "entry": 196.5,
    "entry_mode": "close",
-   "invalid": 222.5132663118403,
+   "invalid": 222.51326637374942,
    "t1": 171.25673494340157,
-   "t2": 152.901524,
+   "t2": 152.901539,
    "rr": 0.97,
-   "better_entry": 205.42775585569407,
+   "better_entry": 205.4277558969668,
    "earn_days": 38,
    "filtered": [],
    "ok": [
@@ -575,10 +575,10 @@
     "candle"
    ],
    "social_24h": {
-    "n": 16,
-    "bull_pct": 25,
-    "bear_pct": 69,
-    "change_pct": -38
+    "n": 12,
+    "bull_pct": 33,
+    "bear_pct": 17,
+    "change_pct": 100
    }
   },
   {
@@ -618,10 +618,10 @@
     "level"
    ],
    "social_24h": {
-    "n": 63,
-    "bull_pct": 32,
-    "bear_pct": 44,
-    "change_pct": -28
+    "n": 77,
+    "bull_pct": 58,
+    "bear_pct": 18,
+    "change_pct": 126
    }
   },
   {
@@ -633,16 +633,16 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 67.0,
-   "expR": -0.0,
+   "expR": -0.01,
    "close": 278.0,
    "chg1d": 0.94,
    "entry": 278.0,
    "entry_mode": "close",
-   "invalid": 269.2267174822666,
+   "invalid": 269.2267174822681,
    "t1": 292.5,
    "t2": 306.582442,
    "rr": 1.65,
-   "better_entry": 276.98447832151106,
+   "better_entry": 276.9844783215121,
    "earn_days": 39,
    "filtered": [],
    "ok": [
