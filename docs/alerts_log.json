@@ -747,5 +747,159 @@
 "name": "Ethereum",
 "kind": "OGILTIG",
 "msg": "Ethereum: möjlig botten ogiltig, priset nådde 1 276 (nu 1 357)."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "CAT",
+"name": "Caterpillar",
+"kind": "TRIGGER",
+"msg": "Caterpillar: sälj-trigger 580,56 passerad (nu 562,39). Ogiltig över 617,52, mål 1 508,11, vinst/risk 1,96."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "RBLX",
+"name": "Roblox",
+"kind": "OGILTIG",
+"msg": "Roblox: möjlig topp ogiltig, priset nådde 61,51 (nu 63,10)."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "AMGN",
+"name": "Amgen",
+"kind": "TRIGGER",
+"msg": "Amgen: sälj-trigger 481,76 passerad (nu 481,04). Ogiltig över 494,81, mål 1 444,07, vinst/risk 2,89."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "ORCL",
+"name": "Oracle",
+"kind": "OGILTIG",
+"msg": "Oracle: möjlig botten ogiltig, priset nådde 92,86 (nu 93,67)."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "DDOG",
+"name": "Datadog",
+"kind": "TRIGGER",
+"msg": "Datadog: sälj-trigger 177,75 passerad (nu 174,66). Ogiltig över 205,16, mål 1 146,38, vinst/risk 1,14."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "ZS",
+"name": "Zscaler",
+"kind": "TRIGGER",
+"msg": "Zscaler: sälj-trigger 291,08 passerad (nu 272,05). Ogiltig över 318,28, mål 1 225,92, vinst/risk 2,4."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "SBUX",
+"name": "Starbucks",
+"kind": "BÄTTRE LÄGE",
+"msg": "Starbucks: rekyl till 109,59 (nu 109,71). Vinst/risk är nu cirka 2 mot mål 1 101,78, ogiltig 113,49."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "T",
+"name": "AT&T",
+"kind": "BÄTTRE LÄGE",
+"msg": "AT&T: rekyl till 23,24 (nu 23,15). Vinst/risk är nu cirka 2 mot mål 1 22,20, ogiltig 23,75."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "VZ",
+"name": "Verizon",
+"kind": "BÄTTRE LÄGE",
+"msg": "Verizon: rekyl till 48,91 (nu 48,90). Vinst/risk är nu cirka 2 mot mål 1 46,96, ogiltig 49,89."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "LIN",
+"name": "Linde",
+"kind": "BÄTTRE LÄGE",
+"msg": "Linde: rekyl till 531,17 (nu 521,54). Vinst/risk är nu cirka 2 mot mål 1 518,47, ogiltig 537,53."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "ADBE",
+"name": "Adobe",
+"kind": "BÄTTRE LÄGE",
+"msg": "Adobe: rekyl till 217,49 (nu 215,79). Vinst/risk är nu cirka 2 mot mål 1 233,98, ogiltig 209,25."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "MDB",
+"name": "MongoDB",
+"kind": "BÄTTRE LÄGE",
+"msg": "MongoDB: rekyl till 258,67 (nu 257,14). Vinst/risk är nu cirka 2 mot mål 1 289,00, ogiltig 243,50."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "NOW",
+"name": "ServiceNow",
+"kind": "BÄTTRE LÄGE",
+"msg": "ServiceNow: rekyl till 84,42 (nu 83,29). Vinst/risk är nu cirka 2 mot mål 1 90,46, ogiltig 81,40."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "LULU",
+"name": "Lululemon",
+"kind": "OGILTIG",
+"msg": "Lululemon: möjlig botten ogiltig, priset nådde 97,86 (nu 97,55)."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "CSCO",
+"name": "Cisco",
+"kind": "OGILTIG",
+"msg": "Cisco: möjlig topp ogiltig, priset nådde 113,71 (nu 110,62)."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "IBM",
+"name": "IBM",
+"kind": "BÄTTRE LÄGE",
+"msg": "IBM: rekyl till 273,89 (nu 267,35). Vinst/risk är nu cirka 2 mot mål 1 252,70, ogiltig 284,48."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "PLTR",
+"name": "Palantir",
+"kind": "BÄTTRE LÄGE",
+"msg": "Palantir: rekyl till 180,37 (nu 176,41). Vinst/risk är nu cirka 2 mot mål 1 162,45, ogiltig 189,33."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "AAPL",
+"name": "Apple",
+"kind": "NIVÅ NÅDD",
+"msg": "Apple: nådde stödet 345,66 (3 tidigare vändningar), nu 348,38. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "AMD",
+"name": "AMD",
+"kind": "NIVÅ NÅDD",
+"msg": "AMD: nådde stödet 449,34 (7 tidigare vändningar), nu 426,83. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "AVGO",
+"name": "Broadcom",
+"kind": "NIVÅ NÅDD",
+"msg": "Broadcom: nådde stödet 310,94 (4 tidigare vändningar), nu 308,96. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "TSM",
+"name": "TSMC",
+"kind": "NIVÅ NÅDD",
+"msg": "TSMC: nådde stödet 351,81 (4 tidigare vändningar), nu 340,30. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-07 20:26",
+"ticker": "JPM",
+"name": "JPMorgan",
+"kind": "NIVÅ NÅDD",
+"msg": "JPMorgan: nådde stödet 315,07 (3 tidigare vändningar), nu 314,61. Kolla om en vändning bildas."
 }
 ]
