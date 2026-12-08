@@ -901,5 +901,124 @@
 "name": "JPMorgan",
 "kind": "NIVÅ NÅDD",
 "msg": "JPMorgan: nådde stödet 315,07 (3 tidigare vändningar), nu 314,61. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "MA",
+"name": "Mastercard",
+"kind": "TRIGGER",
+"msg": "Mastercard: sälj-trigger 673,49 passerad (nu 675,83). Ogiltig över 689,06, mål 1 625,98, vinst/risk 3,05."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "ASML",
+"name": "ASML",
+"kind": "BÄTTRE LÄGE",
+"msg": "ASML: rekyl till 1 352 (nu 1 338). Vinst/risk är nu cirka 2 mot mål 1 1 235, ogiltig 1 411."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "NFLX",
+"name": "Netflix",
+"kind": "BÄTTRE LÄGE",
+"msg": "Netflix: rekyl till 59,77 (nu 59,46). Vinst/risk är nu cirka 2 mot mål 1 56,56, ogiltig 61,37."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "BRK-B",
+"name": "Berkshire Hathaway",
+"kind": "BÄTTRE LÄGE",
+"msg": "Berkshire Hathaway: rekyl till 574,88 (nu 576,08). Vinst/risk är nu cirka 2 mot mål 1 596,92, ogiltig 563,86."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "VZ",
+"name": "Verizon",
+"kind": "BÄTTRE LÄGE",
+"msg": "Verizon: rekyl till 49,05 (nu 49,06). Vinst/risk är nu cirka 2 mot mål 1 46,96, ogiltig 50,10."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "META",
+"name": "Meta",
+"kind": "BÄTTRE LÄGE",
+"msg": "Meta: rekyl till 656,21 (nu 664,37). Vinst/risk är nu cirka 2 mot mål 1 625,22, ogiltig 671,71."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "SHOP",
+"name": "Shopify",
+"kind": "BÄTTRE LÄGE",
+"msg": "Shopify: rekyl till 152,44 (nu 150,61). Vinst/risk är nu cirka 2 mot mål 1 136,40, ogiltig 160,46."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "LMT",
+"name": "Lockheed Martin",
+"kind": "BÄTTRE LÄGE",
+"msg": "Lockheed Martin: rekyl till 618,97 (nu 619,91). Vinst/risk är nu cirka 2 mot mål 1 583,52, ogiltig 636,69."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "CSCO",
+"name": "Cisco",
+"kind": "OGILTIG",
+"msg": "Cisco: möjlig topp ogiltig, priset nådde 116,11 (nu 117,00)."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "IBM",
+"name": "IBM",
+"kind": "OGILTIG",
+"msg": "IBM: möjlig topp ogiltig, priset nådde 285,39 (nu 282,93)."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "JNJ",
+"name": "Johnson & Johnson",
+"kind": "BÄTTRE LÄGE",
+"msg": "Johnson & Johnson: rekyl till 266,36 (nu 269,28). Vinst/risk är nu cirka 2 mot mål 1 280,06, ogiltig 259,51."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "SPGI",
+"name": "S&P Global",
+"kind": "BÄTTRE LÄGE",
+"msg": "S&P Global: rekyl till 477,20 (nu 476,85). Vinst/risk är nu cirka 2 mot mål 1 459,56, ogiltig 486,03."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "MRK",
+"name": "Merck",
+"kind": "NIVÅ NÅDD",
+"msg": "Merck: nådde motståndet 143,34 (3 tidigare vändningar), nu 143,77. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "TSLA",
+"name": "Tesla",
+"kind": "NIVÅ NÅDD",
+"msg": "Tesla: nådde stödet 366,37 (3 tidigare vändningar), nu 361,12. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "CAT",
+"name": "Caterpillar",
+"kind": "NIVÅ NÅDD",
+"msg": "Caterpillar: nådde stödet 556,93 (3 tidigare vändningar), nu 564,36. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "PEP",
+"name": "PepsiCo",
+"kind": "NIVÅ NÅDD",
+"msg": "PepsiCo: nådde stödet 136,77 (4 tidigare vändningar), nu 137,02. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-08 19:14",
+"ticker": "SCHW",
+"name": "Charles Schwab",
+"kind": "NIVÅ NÅDD",
+"msg": "Charles Schwab: nådde stödet 89,71 (4 tidigare vändningar), nu 93,64. Kolla om en vändning bildas."
 }
 ]
