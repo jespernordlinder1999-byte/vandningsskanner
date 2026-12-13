@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 15:14 UTC",
+ "generated": "2026-12-13 13:59 UTC",
  "demo": false,
  "setups": [
   {
@@ -11,14 +11,14 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 70.0,
-   "expR": -0.02,
+   "expR": -0.03,
    "close": 50.38,
    "chg1d": -0.2,
    "entry": 50.380001068115234,
    "entry_mode": "close",
-   "invalid": 49.730098370952184,
+   "invalid": 49.73009837087424,
    "t1": 51.86000061035156,
-   "t2": 53.419602854081894,
+   "t2": 53.41960285439369,
    "rr": 2.28,
    "better_entry": null,
    "earn_days": 33,
@@ -54,14 +54,14 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 62.0,
-   "expR": -0.0,
+   "expR": -0.01,
    "close": 173.06,
    "chg1d": -0.39,
    "entry": 173.05999755859375,
    "entry_mode": "close",
    "invalid": 171.63868809667804,
    "t1": 178.24000549316406,
-   "t2": 183.60523601660813,
+   "t2": 183.6052360166082,
    "rr": 3.64,
    "better_entry": null,
    "earn_days": 30,
@@ -82,10 +82,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 95,
-    "bull_pct": 43,
-    "bear_pct": 20,
-    "change_pct": 1800
+    "n": 88,
+    "bull_pct": 44,
+    "bear_pct": 18,
+    "change_pct": 4300
    }
   },
   {
@@ -97,14 +97,14 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 52.0,
-   "expR": -0.05,
+   "expR": -0.04,
    "close": 109.63,
    "chg1d": 0.37,
    "entry": 109.62999725341797,
    "entry_mode": "close",
-   "invalid": 103.98434403595256,
+   "invalid": 103.98434403524075,
    "t1": 121.30000305175781,
-   "t2": 127.01905513060383,
+   "t2": 127.01905513345108,
    "rr": 2.07,
    "better_entry": null,
    "earn_days": 32,
@@ -125,10 +125,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 101,
-    "bull_pct": 35,
-    "bear_pct": 16,
-    "change_pct": 3267
+    "n": 97,
+    "bull_pct": 30,
+    "bear_pct": 20,
+    "change_pct": 4750
    }
   },
   {
@@ -177,51 +177,6 @@
    }
   },
   {
-   "ticker": "META",
-   "name": "Meta",
-   "market": "USA",
-   "sector": "Communication Services",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bekräftelse",
-   "quality": 51.0,
-   "expR": 0.13,
-   "close": 687.34,
-   "chg1d": 5.85,
-   "entry": 687.3400268554688,
-   "entry_mode": "close",
-   "invalid": 700.953360472176,
-   "t1": 654.50080078125,
-   "t2": 645.174027,
-   "rr": 2.41,
-   "better_entry": null,
-   "earn_days": 33,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "market",
-    "weekly",
-    "trigger"
-   ],
-   "missing": [
-    "candle",
-    "vol",
-    "trap",
-    "test",
-    "rs",
-    "sector"
-   ],
-   "social_24h": {
-    "n": 216,
-    "bull_pct": 50,
-    "bear_pct": 25,
-    "change_pct": null
-   }
-  },
-  {
    "ticker": "SEB-A.ST",
    "name": "SEB A",
    "market": "Sverige",
@@ -260,10 +215,55 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 1,
-    "bull_pct": 0,
-    "bear_pct": 0,
-    "change_pct": null
+    "n": 0,
+    "bull_pct": null,
+    "bear_pct": null,
+    "change_pct": -100
+   }
+  },
+  {
+   "ticker": "META",
+   "name": "Meta",
+   "market": "USA",
+   "sector": "Communication Services",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bekräftelse",
+   "quality": 51.0,
+   "expR": 0.12,
+   "close": 687.34,
+   "chg1d": 5.85,
+   "entry": 687.3400268554688,
+   "entry_mode": "close",
+   "invalid": 700.9533604727101,
+   "t1": 654.50080078125,
+   "t2": 645.174027,
+   "rr": 2.41,
+   "better_entry": null,
+   "earn_days": 33,
+   "filtered": [],
+   "ok": [
+    "move",
+    "level",
+    "osc",
+    "div",
+    "market",
+    "weekly",
+    "trigger"
+   ],
+   "missing": [
+    "candle",
+    "vol",
+    "trap",
+    "test",
+    "rs",
+    "sector"
+   ],
+   "social_24h": {
+    "n": 131,
+    "bull_pct": 43,
+    "bear_pct": 20,
+    "change_pct": 66
    }
   },
   {
@@ -395,10 +395,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 143,
-    "bull_pct": 36,
-    "bear_pct": 29,
-    "change_pct": 113
+    "n": 105,
+    "bull_pct": 34,
+    "bear_pct": 31,
+    "change_pct": 78
    }
   },
   {
@@ -500,7 +500,7 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 72.0,
-   "expR": -0.03,
+   "expR": -0.04,
    "close": 281.4,
    "chg1d": 0.97,
    "entry": 281.3999938964844,
@@ -543,16 +543,16 @@
    "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
    "quality": 68.0,
-   "expR": -0.03,
+   "expR": -0.04,
    "close": 309.87,
    "chg1d": 4.37,
    "entry": 309.8699951171875,
    "entry_mode": "close",
-   "invalid": 337.6492815647613,
+   "invalid": 337.6492815740031,
    "t1": 289.4700012207031,
    "t2": 245.672986,
    "rr": 0.73,
-   "better_entry": 321.5895214500752,
+   "better_entry": 321.58952145623647,
    "earn_days": 44,
    "filtered": [],
    "ok": [
@@ -571,10 +571,10 @@
     "candle"
    ],
    "social_24h": {
-    "n": 25,
-    "bull_pct": 36,
-    "bear_pct": 16,
-    "change_pct": -43
+    "n": 16,
+    "bull_pct": 31,
+    "bear_pct": 19,
+    "change_pct": -47
    }
   },
   {
@@ -586,16 +586,16 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 63.0,
-   "expR": -0.0,
+   "expR": -0.01,
    "close": 472.32,
    "chg1d": 0.14,
    "entry": 472.32000732421875,
    "entry_mode": "close",
-   "invalid": 443.4974663596979,
+   "invalid": 443.49746635552856,
    "t1": 488.5299987792969,
-   "t2": 511.88596341863007,
+   "t2": 511.8859634353076,
    "rr": 0.56,
-   "better_entry": 458.50831049956423,
+   "better_entry": 458.50831049678465,
    "earn_days": 37,
    "filtered": [],
    "ok": [
@@ -614,10 +614,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 4,
-    "bull_pct": 50,
-    "bear_pct": 25,
-    "change_pct": -43
+    "n": 3,
+    "bull_pct": 67,
+    "bear_pct": 0,
+    "change_pct": -50
    }
   },
   {
@@ -629,16 +629,16 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 62.0,
-   "expR": -0.01,
+   "expR": -0.02,
    "close": 1048.88,
    "chg1d": -1.64,
    "entry": 1048.8800048828125,
    "entry_mode": "close",
-   "invalid": 1006.2770625358322,
+   "invalid": 1006.277058082735,
    "t1": 1118.449951171875,
-   "t2": 1155.7632147004213,
+   "t2": 1155.7632129815597,
    "rr": 1.63,
-   "better_entry": 1043.668025414513,
+   "better_entry": 1043.6680224457816,
    "earn_days": 59,
    "filtered": [],
    "ok": [
@@ -657,10 +657,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 135,
-    "bull_pct": 53,
-    "bear_pct": 22,
-    "change_pct": 71
+    "n": 97,
+    "bull_pct": 44,
+    "bear_pct": 30,
+    "change_pct": 111
    }
   }
  ]
