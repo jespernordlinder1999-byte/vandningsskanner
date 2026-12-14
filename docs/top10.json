@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 13:59 UTC",
+ "generated": "2026-12-14 14:54 UTC",
  "demo": false,
  "setups": [
   {
@@ -16,9 +16,9 @@
    "chg1d": -0.2,
    "entry": 50.380001068115234,
    "entry_mode": "close",
-   "invalid": 49.73009837087424,
+   "invalid": 49.73009837095222,
    "t1": 51.86000061035156,
-   "t2": 53.41960285439369,
+   "t2": 53.41960285408175,
    "rr": 2.28,
    "better_entry": null,
    "earn_days": 33,
@@ -54,14 +54,14 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 62.0,
-   "expR": -0.01,
+   "expR": -0.0,
    "close": 173.06,
    "chg1d": -0.39,
    "entry": 173.05999755859375,
    "entry_mode": "close",
-   "invalid": 171.63868809667804,
+   "invalid": 171.63868809625404,
    "t1": 178.24000549316406,
-   "t2": 183.6052360166082,
+   "t2": 183.60523601830408,
    "rr": 3.64,
    "better_entry": null,
    "earn_days": 30,
@@ -82,10 +82,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 88,
-    "bull_pct": 44,
-    "bear_pct": 18,
-    "change_pct": 4300
+    "n": 92,
+    "bull_pct": 26,
+    "bear_pct": 24,
+    "change_pct": 9100
    }
   },
   {
@@ -97,14 +97,14 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 52.0,
-   "expR": -0.04,
+   "expR": -0.05,
    "close": 109.63,
    "chg1d": 0.37,
    "entry": 109.62999725341797,
    "entry_mode": "close",
-   "invalid": 103.98434403524075,
+   "invalid": 103.98434403524807,
    "t1": 121.30000305175781,
-   "t2": 127.01905513345108,
+   "t2": 127.01905513342176,
    "rr": 2.07,
    "better_entry": null,
    "earn_days": 32,
@@ -125,10 +125,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 97,
-    "bull_pct": 30,
-    "bear_pct": 20,
-    "change_pct": 4750
+    "n": 103,
+    "bull_pct": 51,
+    "bear_pct": 17,
+    "change_pct": 10200
    }
   },
   {
@@ -177,6 +177,51 @@
    }
   },
   {
+   "ticker": "META",
+   "name": "Meta",
+   "market": "USA",
+   "sector": "Communication Services",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bekräftelse",
+   "quality": 51.0,
+   "expR": 0.13,
+   "close": 687.34,
+   "chg1d": 5.85,
+   "entry": 687.3400268554688,
+   "entry_mode": "close",
+   "invalid": 700.9533604727101,
+   "t1": 654.50080078125,
+   "t2": 645.174027,
+   "rr": 2.41,
+   "better_entry": null,
+   "earn_days": 33,
+   "filtered": [],
+   "ok": [
+    "move",
+    "level",
+    "osc",
+    "div",
+    "market",
+    "weekly",
+    "trigger"
+   ],
+   "missing": [
+    "candle",
+    "vol",
+    "trap",
+    "test",
+    "rs",
+    "sector"
+   ],
+   "social_24h": {
+    "n": 209,
+    "bull_pct": 41,
+    "bear_pct": 23,
+    "change_pct": null
+   }
+  },
+  {
    "ticker": "SEB-A.ST",
    "name": "SEB A",
    "market": "Sverige",
@@ -218,52 +263,7 @@
     "n": 0,
     "bull_pct": null,
     "bear_pct": null,
-    "change_pct": -100
-   }
-  },
-  {
-   "ticker": "META",
-   "name": "Meta",
-   "market": "USA",
-   "sector": "Communication Services",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bekräftelse",
-   "quality": 51.0,
-   "expR": 0.12,
-   "close": 687.34,
-   "chg1d": 5.85,
-   "entry": 687.3400268554688,
-   "entry_mode": "close",
-   "invalid": 700.9533604727101,
-   "t1": 654.50080078125,
-   "t2": 645.174027,
-   "rr": 2.41,
-   "better_entry": null,
-   "earn_days": 33,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "market",
-    "weekly",
-    "trigger"
-   ],
-   "missing": [
-    "candle",
-    "vol",
-    "trap",
-    "test",
-    "rs",
-    "sector"
-   ],
-   "social_24h": {
-    "n": 131,
-    "bull_pct": 43,
-    "bear_pct": 20,
-    "change_pct": 66
+    "change_pct": null
    }
   },
   {
@@ -357,51 +357,6 @@
    }
   },
   {
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "market": "USA",
-   "sector": "Financial Services",
-   "status": "SETUP",
-   "type": "Möjlig botten",
-   "stage": "Bildas",
-   "quality": 60.0,
-   "expR": 0.08,
-   "close": 97.53,
-   "chg1d": -3.04,
-   "entry": 97.52999877929688,
-   "entry_mode": "close",
-   "invalid": 86.1998491410799,
-   "t1": 139.216665,
-   "t2": 139.52419998168946,
-   "rr": 3.68,
-   "better_entry": null,
-   "earn_days": 44,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "candle",
-    "trap",
-    "test",
-    "weekly"
-   ],
-   "missing": [
-    "vol",
-    "rs",
-    "market",
-    "sector",
-    "trigger"
-   ],
-   "social_24h": {
-    "n": 105,
-    "bull_pct": 34,
-    "bear_pct": 31,
-    "change_pct": 78
-   }
-  },
-  {
    "ticker": "SAGA-B.ST",
    "name": "Sagax B",
    "market": "Sverige",
@@ -445,6 +400,51 @@
     "bear_pct": null,
     "change_pct": null
    }
+  },
+  {
+   "ticker": "CAMX.ST",
+   "name": "Camurus",
+   "market": "Sverige",
+   "sector": "Healthcare",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bekräftelse",
+   "quality": 48.0,
+   "expR": 0.08,
+   "close": 826.0,
+   "chg1d": 0.79,
+   "entry": 826.0,
+   "entry_mode": "close",
+   "invalid": 856.0710610220062,
+   "t1": 720.99,
+   "t2": 701.625,
+   "rr": 3.49,
+   "better_entry": null,
+   "earn_days": 44,
+   "filtered": [],
+   "ok": [
+    "move",
+    "osc",
+    "div",
+    "candle",
+    "test",
+    "weekly",
+    "trigger"
+   ],
+   "missing": [
+    "level",
+    "vol",
+    "trap",
+    "rs",
+    "market",
+    "sector"
+   ],
+   "social_24h": {
+    "n": 0,
+    "bull_pct": null,
+    "bear_pct": null,
+    "change_pct": null
+   }
   }
  ],
  "watch": [
@@ -457,7 +457,7 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 77.0,
-   "expR": -0.03,
+   "expR": -0.04,
    "close": 37.44,
    "chg1d": 0.38,
    "entry": 37.439998626708984,
@@ -500,16 +500,16 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 72.0,
-   "expR": -0.04,
+   "expR": -0.03,
    "close": 281.4,
    "chg1d": 0.97,
    "entry": 281.3999938964844,
    "entry_mode": "close",
-   "invalid": 272.79936070272515,
+   "invalid": 272.7993607027261,
    "t1": 292.5,
    "t2": 306.582442,
    "rr": 1.29,
-   "better_entry": 279.36624046848345,
+   "better_entry": 279.3662404684841,
    "earn_days": 34,
    "filtered": [],
    "ok": [
@@ -543,16 +543,16 @@
    "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
    "quality": 68.0,
-   "expR": -0.04,
+   "expR": -0.03,
    "close": 309.87,
    "chg1d": 4.37,
    "entry": 309.8699951171875,
    "entry_mode": "close",
-   "invalid": 337.6492815740031,
+   "invalid": 337.6492815647246,
    "t1": 289.4700012207031,
    "t2": 245.672986,
    "rr": 0.73,
-   "better_entry": 321.58952145623647,
+   "better_entry": 321.58952145005077,
    "earn_days": 44,
    "filtered": [],
    "ok": [
@@ -571,10 +571,10 @@
     "candle"
    ],
    "social_24h": {
-    "n": 16,
-    "bull_pct": 31,
-    "bear_pct": 19,
-    "change_pct": -47
+    "n": 20,
+    "bull_pct": 30,
+    "bear_pct": 10,
+    "change_pct": 33
    }
   },
   {
@@ -586,16 +586,16 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 63.0,
-   "expR": -0.01,
+   "expR": -0.0,
    "close": 472.32,
    "chg1d": 0.14,
    "entry": 472.32000732421875,
    "entry_mode": "close",
-   "invalid": 443.49746635552856,
+   "invalid": 443.4974663596865,
    "t1": 488.5299987792969,
-   "t2": 511.8859634353076,
+   "t2": 511.8859634186758,
    "rr": 0.56,
-   "better_entry": 458.50831049678465,
+   "better_entry": 458.50831049955667,
    "earn_days": 37,
    "filtered": [],
    "ok": [
@@ -614,10 +614,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 3,
-    "bull_pct": 67,
-    "bear_pct": 0,
-    "change_pct": -50
+    "n": 5,
+    "bull_pct": 40,
+    "bear_pct": 40,
+    "change_pct": 67
    }
   },
   {
@@ -629,16 +629,16 @@
    "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 62.0,
-   "expR": -0.02,
+   "expR": -0.01,
    "close": 1048.88,
    "chg1d": -1.64,
    "entry": 1048.8800048828125,
    "entry_mode": "close",
-   "invalid": 1006.277058082735,
+   "invalid": 1006.2770580859215,
    "t1": 1118.449951171875,
-   "t2": 1155.7632129815597,
+   "t2": 1155.763212968814,
    "rr": 1.63,
-   "better_entry": 1043.6680224457816,
+   "better_entry": 1043.668022447906,
    "earn_days": 59,
    "filtered": [],
    "ok": [
@@ -657,10 +657,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 97,
-    "bull_pct": 44,
-    "bear_pct": 30,
-    "change_pct": 111
+    "n": 111,
+    "bull_pct": 45,
+    "bear_pct": 25,
+    "change_pct": 1288
    }
   }
  ]
