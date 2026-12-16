@@ -1020,5 +1020,264 @@
 "name": "Charles Schwab",
 "kind": "NIVÅ NÅDD",
 "msg": "Charles Schwab: nådde stödet 89,71 (4 tidigare vändningar), nu 93,64. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "SPGI",
+"name": "S&P Global",
+"kind": "OGILTIG",
+"msg": "S&P Global: rekyl i upptrend ogiltig, priset nådde 439,81 (nu 449,71)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "PG",
+"name": "Procter & Gamble",
+"kind": "OGILTIG",
+"msg": "Procter & Gamble: rekyl i upptrend ogiltig, priset nådde 171,03 (nu 174,90)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "COST",
+"name": "Costco",
+"kind": "OGILTIG",
+"msg": "Costco: rekyl i upptrend ogiltig, priset nådde 1 009 (nu 1 018)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "AAPL",
+"name": "Apple",
+"kind": "OGILTIG",
+"msg": "Apple: möjlig botten ogiltig, priset nådde 327,54 (nu 325,54)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "SMCI",
+"name": "Super Micro",
+"kind": "TRIGGER",
+"msg": "Super Micro: köp-trigger 22,37 passerad (nu 22,31). Ogiltig under 19,76, mål 1 25,93, vinst/risk 1,36."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "CRM",
+"name": "Salesforce",
+"kind": "OGILTIG",
+"msg": "Salesforce: möjlig botten ogiltig, priset nådde 159,52 (nu 156,37)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "JPM",
+"name": "JPMorgan",
+"kind": "OGILTIG",
+"msg": "JPMorgan: möjlig botten ogiltig, priset nådde 288,93 (nu 290,11)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "WFC",
+"name": "Wells Fargo",
+"kind": "OGILTIG",
+"msg": "Wells Fargo: möjlig botten ogiltig, priset nådde 72,83 (nu 73,21)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "CVX",
+"name": "Chevron",
+"kind": "OGILTIG",
+"msg": "Chevron: möjlig botten ogiltig, priset nådde 194,19 (nu 191,95)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "BLK",
+"name": "BlackRock",
+"kind": "OGILTIG",
+"msg": "BlackRock: möjlig botten ogiltig, priset nådde 1 056 (nu 1 071)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "MSFT",
+"name": "Microsoft",
+"kind": "OGILTIG",
+"msg": "Microsoft: möjlig botten ogiltig, priset nådde 420,02 (nu 425,25)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "AXP",
+"name": "American Express",
+"kind": "OGILTIG",
+"msg": "American Express: möjlig botten ogiltig, priset nådde 296,35 (nu 289,56)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "TMO",
+"name": "Thermo Fisher",
+"kind": "OGILTIG",
+"msg": "Thermo Fisher: möjlig botten ogiltig, priset nådde 656,18 (nu 690,26)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "NVDA",
+"name": "Nvidia",
+"kind": "OGILTIG",
+"msg": "Nvidia: möjlig botten ogiltig, priset nådde 118,65 (nu 119,97)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "KO",
+"name": "Coca-Cola",
+"kind": "OGILTIG",
+"msg": "Coca-Cola: möjlig botten ogiltig, priset nådde 92,05 (nu 93,36)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "DIS",
+"name": "Disney",
+"kind": "TRIGGER",
+"msg": "Disney: sälj-trigger 131,60 passerad (nu 125,95). Ogiltig över 135,15, mål 1 117,97, vinst/risk 3,84."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "AMAT",
+"name": "Applied Materials",
+"kind": "BÄTTRE LÄGE",
+"msg": "Applied Materials: rekyl till 304,98 (nu 301,58). Vinst/risk är nu cirka 2 mot mål 1 245,67, ogiltig 334,63."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "AMGN",
+"name": "Amgen",
+"kind": "BÄTTRE LÄGE",
+"msg": "Amgen: rekyl till 459,55 (nu 470,55). Vinst/risk är nu cirka 2 mot mål 1 488,53, ogiltig 445,06."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "MA",
+"name": "Mastercard",
+"kind": "BÄTTRE LÄGE",
+"msg": "Mastercard: rekyl till 647,87 (nu 646,39). Vinst/risk är nu cirka 2 mot mål 1 682,16, ogiltig 630,72."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "META",
+"name": "Meta",
+"kind": "BÄTTRE LÄGE",
+"msg": "Meta: rekyl till 676,11 (nu 667,70). Vinst/risk är nu cirka 2 mot mål 1 616,46, ogiltig 705,94."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "MU",
+"name": "Micron",
+"kind": "BÄTTRE LÄGE",
+"msg": "Micron: rekyl till 775,87 (nu 784,74). Vinst/risk är nu cirka 2 mot mål 1 651,96, ogiltig 837,82."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "MCD",
+"name": "McDonald's",
+"kind": "BÄTTRE LÄGE",
+"msg": "McDonald's: rekyl till 288,12 (nu 282,07). Vinst/risk är nu cirka 2 mot mål 1 281,37, ogiltig 291,49."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "MDB",
+"name": "MongoDB",
+"kind": "BÄTTRE LÄGE",
+"msg": "MongoDB: rekyl till 256,76 (nu 257,57). Vinst/risk är nu cirka 2 mot mål 1 287,43, ogiltig 241,43."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "SBUX",
+"name": "Starbucks",
+"kind": "OGILTIG",
+"msg": "Starbucks: möjlig botten ogiltig, priset nådde 101,15 (nu 102,01)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "ISRG",
+"name": "Intuitive Surgical",
+"kind": "BÄTTRE LÄGE",
+"msg": "Intuitive Surgical: rekyl till 401,68 (nu 409,41). Vinst/risk är nu cirka 2 mot mål 1 430,12, ogiltig 387,46."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "RBLX",
+"name": "Roblox",
+"kind": "BÄTTRE LÄGE",
+"msg": "Roblox: rekyl till 70,70 (nu 69,21). Vinst/risk är nu cirka 2 mot mål 1 59,72, ogiltig 76,19."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "WMT",
+"name": "Walmart",
+"kind": "OGILTIG",
+"msg": "Walmart: möjlig botten ogiltig, priset nådde 120,67 (nu 120,43)."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "CMCSA",
+"name": "Comcast",
+"kind": "NIVÅ NÅDD",
+"msg": "Comcast: nådde motståndet 26,11 (5 tidigare vändningar), nu 25,22. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "LOW",
+"name": "Lowe's",
+"kind": "NIVÅ NÅDD",
+"msg": "Lowe's: nådde stödet 224,73 (4 tidigare vändningar), nu 217,12. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "DE",
+"name": "Deere",
+"kind": "NIVÅ NÅDD",
+"msg": "Deere: nådde stödet 621,45 (4 tidigare vändningar), nu 609,57. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "ABT",
+"name": "Abbott",
+"kind": "NIVÅ NÅDD",
+"msg": "Abbott: nådde stödet 102,74 (4 tidigare vändningar), nu 104,10. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "TSM",
+"name": "TSMC",
+"kind": "NIVÅ NÅDD",
+"msg": "TSMC: nådde stödet 316,73 (4 tidigare vändningar), nu 328,83. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "SCHW",
+"name": "Charles Schwab",
+"kind": "NIVÅ NÅDD",
+"msg": "Charles Schwab: nådde stödet 89,71 (4 tidigare vändningar), nu 89,65. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "LIN",
+"name": "Linde",
+"kind": "NIVÅ NÅDD",
+"msg": "Linde: nådde stödet 495,32 (6 tidigare vändningar), nu 492,65. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "T",
+"name": "AT&T",
+"kind": "NIVÅ NÅDD",
+"msg": "AT&T: nådde stödet 22,20 (4 tidigare vändningar), nu 22,08. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "AMZN",
+"name": "Amazon",
+"kind": "NIVÅ NÅDD",
+"msg": "Amazon: nådde stödet 247,09 (5 tidigare vändningar), nu 248,91. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-16 17:42",
+"ticker": "AVGO",
+"name": "Broadcom",
+"kind": "NIVÅ NÅDD",
+"msg": "Broadcom: nådde motståndet 362,93 (8 tidigare vändningar), nu 358,10. Kolla om en vändning bildas."
 }
 ]
