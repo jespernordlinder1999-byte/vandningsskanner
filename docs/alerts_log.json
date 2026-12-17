@@ -1279,5 +1279,201 @@
 "name": "Broadcom",
 "kind": "NIVÅ NÅDD",
 "msg": "Broadcom: nådde motståndet 362,93 (8 tidigare vändningar), nu 358,10. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "CAMX.ST",
+"name": "Camurus",
+"kind": "TRIGGER",
+"msg": "Camurus: sälj-trigger 826,61 passerad (nu 812,00). Ogiltig över 861,79, mål 1 729,02, vinst/risk 2,77."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "ESSITY-B.ST",
+"name": "Essity B",
+"kind": "TRIGGER",
+"msg": "Essity B: sälj-trigger 292,82 passerad (nu 291,10). Ogiltig över 299,61, mål 1 285,90, vinst/risk 1,02."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "SYSR.ST",
+"name": "Systemair",
+"kind": "TRIGGER",
+"msg": "Systemair: köp-trigger 79,95 passerad (nu 79,00). Ogiltig under 76,97, mål 1 82,41, vinst/risk 0,83."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "SAAB-B.ST",
+"name": "Saab B",
+"kind": "TRIGGER",
+"msg": "Saab B: sälj-trigger 714,81 passerad (nu 701,10). Ogiltig över 743,65, mål 1 703,33, vinst/risk 0,4."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "LIFCO-B.ST",
+"name": "Lifco B",
+"kind": "OGILTIG",
+"msg": "Lifco B: möjlig topp ogiltig, priset nådde 299,76 (nu 299,20)."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "AAK.ST",
+"name": "AAK",
+"kind": "TRIGGER",
+"msg": "AAK: sälj-trigger 179,54 passerad (nu 184,60). Ogiltig över 183,99, mål 1 167,90, vinst/risk 2,61."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "AFRY.ST",
+"name": "AFRY",
+"kind": "BÄTTRE LÄGE",
+"msg": "AFRY: rekyl till 132,12 (nu 131,90). Vinst/risk är nu cirka 2 mot mål 1 135,80, ogiltig 130,28."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "SKA-B.ST",
+"name": "Skanska B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Skanska B: rekyl till 313,94 (nu 316,70). Vinst/risk är nu cirka 2 mot mål 1 325,40, ogiltig 308,21."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "WIHL.ST",
+"name": "Wihlborgs",
+"kind": "BÄTTRE LÄGE",
+"msg": "Wihlborgs: rekyl till 83,89 (nu 82,85). Vinst/risk är nu cirka 2 mot mål 1 81,63, ogiltig 85,02."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "FABG.ST",
+"name": "Fabege",
+"kind": "BÄTTRE LÄGE",
+"msg": "Fabege: rekyl till 73,52 (nu 72,40). Vinst/risk är nu cirka 2 mot mål 1 70,73, ogiltig 74,91."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "SAGA-B.ST",
+"name": "Sagax B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Sagax B: rekyl till 200,21 (nu 198,80). Vinst/risk är nu cirka 2 mot mål 1 191,99, ogiltig 204,32."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "INVE-B.ST",
+"name": "Investor B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Investor B: rekyl till 403,25 (nu 409,80). Vinst/risk är nu cirka 2 mot mål 1 416,09, ogiltig 396,83."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "SCA-B.ST",
+"name": "SCA B",
+"kind": "OGILTIG",
+"msg": "SCA B: möjlig botten ogiltig, priset nådde 105,89 (nu 104,20)."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "LATO-B.ST",
+"name": "Latour B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Latour B: rekyl till 212,57 (nu 212,90). Vinst/risk är nu cirka 2 mot mål 1 218,07, ogiltig 209,83."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "LUND-B.ST",
+"name": "Lundbergföretagen B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Lundbergföretagen B: rekyl till 564,41 (nu 568,00). Vinst/risk är nu cirka 2 mot mål 1 582,25, ogiltig 555,50."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "NIBE-B.ST",
+"name": "Nibe B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Nibe B: rekyl till 42,50 (nu 42,06). Vinst/risk är nu cirka 2 mot mål 1 43,90, ogiltig 41,80."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "PEAB-B.ST",
+"name": "Peab B",
+"kind": "OGILTIG",
+"msg": "Peab B: möjlig topp ogiltig, priset nådde 102,50 (nu 103,20)."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "STOR-B.ST",
+"name": "Storskogen B",
+"kind": "NIVÅ NÅDD",
+"msg": "Storskogen B: nådde stödet 11,10 (5 tidigare vändningar), nu 11,12. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "ALFA.ST",
+"name": "Alfa Laval",
+"kind": "NIVÅ NÅDD",
+"msg": "Alfa Laval: nådde stödet 527,08 (8 tidigare vändningar), nu 528,40. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "SSAB-A.ST",
+"name": "SSAB A",
+"kind": "NIVÅ NÅDD",
+"msg": "SSAB A: nådde stödet 84,57 (3 tidigare vändningar), nu 86,42. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "ADDT-B.ST",
+"name": "Addtech B",
+"kind": "NIVÅ NÅDD",
+"msg": "Addtech B: nådde stödet 328,02 (4 tidigare vändningar), nu 337,20. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "LAGR-B.ST",
+"name": "Lagercrantz B",
+"kind": "NIVÅ NÅDD",
+"msg": "Lagercrantz B: nådde stödet 229,43 (4 tidigare vändningar), nu 236,60. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "ALIV-SDB.ST",
+"name": "Autoliv SDB",
+"kind": "NIVÅ NÅDD",
+"msg": "Autoliv SDB: nådde stödet 1 221 (5 tidigare vändningar), nu 1 185. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "EPI-A.ST",
+"name": "Epiroc A",
+"kind": "NIVÅ NÅDD",
+"msg": "Epiroc A: nådde stödet 228,80 (3 tidigare vändningar), nu 231,80. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "BETS-B.ST",
+"name": "Betsson B",
+"kind": "NIVÅ NÅDD",
+"msg": "Betsson B: nådde motståndet 100,36 (3 tidigare vändningar), nu 99,85. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "HEXA-B.ST",
+"name": "Hexagon B",
+"kind": "NIVÅ NÅDD",
+"msg": "Hexagon B: nådde stödet 105,42 (4 tidigare vändningar), nu 107,05. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "SKF-B.ST",
+"name": "SKF B",
+"kind": "NIVÅ NÅDD",
+"msg": "SKF B: nådde stödet 257,09 (8 tidigare vändningar), nu 261,10. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 13:55",
+"ticker": "NCC-B.ST",
+"name": "NCC B",
+"kind": "NIVÅ NÅDD",
+"msg": "NCC B: nådde motståndet 194,00 (5 tidigare vändningar), nu 195,40. Kolla om en vändning bildas."
 }
 ]
