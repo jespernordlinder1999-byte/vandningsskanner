@@ -1475,5 +1475,215 @@
 "name": "NCC B",
 "kind": "NIVÅ NÅDD",
 "msg": "NCC B: nådde motståndet 194,00 (5 tidigare vändningar), nu 195,40. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "UPS",
+"name": "UPS",
+"kind": "TRIGGER",
+"msg": "UPS: köp-trigger 108,70 passerad (nu 109,59). Ogiltig under 104,97, mål 1 121,30, vinst/risk 3,37."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "ASML",
+"name": "ASML",
+"kind": "OGILTIG",
+"msg": "ASML: studs i nedtrend ogiltig, priset nådde 1 371 (nu 1 397)."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "JPM",
+"name": "JPMorgan",
+"kind": "TRIGGER",
+"msg": "JPMorgan: köp-trigger 292,44 passerad (nu 300,55). Ogiltig under 284,39, mål 1 308,09, vinst/risk 1,95."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "NVDA",
+"name": "Nvidia",
+"kind": "TRIGGER",
+"msg": "Nvidia: köp-trigger 124,62 passerad (nu 137,62). Ogiltig under 113,66, mål 1 174,19, vinst/risk 4,52."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "MS",
+"name": "Morgan Stanley",
+"kind": "TRIGGER",
+"msg": "Morgan Stanley: köp-trigger 162,04 passerad (nu 167,27). Ogiltig under 155,54, mål 1 174,48, vinst/risk 1,91."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "MU",
+"name": "Micron",
+"kind": "OGILTIG",
+"msg": "Micron: möjlig topp ogiltig, priset nådde 841,90 (nu 836,02)."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "MSFT",
+"name": "Microsoft",
+"kind": "TRIGGER",
+"msg": "Microsoft: köp-trigger 426,60 passerad (nu 440,51). Ogiltig under 411,06, mål 1 465,09, vinst/risk 2,48."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "SBUX",
+"name": "Starbucks",
+"kind": "TRIGGER",
+"msg": "Starbucks: köp-trigger 102,40 passerad (nu 101,90). Ogiltig under 99,24, mål 1 103,49, vinst/risk 0,34."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "MSTR",
+"name": "Strategy",
+"kind": "TRIGGER",
+"msg": "Strategy: köp-trigger 55,74 passerad (nu 58,98). Ogiltig under 48,26, mål 1 90,30, vinst/risk 4,63."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "SOFI",
+"name": "SoFi",
+"kind": "TRIGGER",
+"msg": "SoFi: köp-trigger 12,13 passerad (nu 12,73). Ogiltig under 11,37, mål 1 13,97, vinst/risk 2,43."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "BRK-B",
+"name": "Berkshire Hathaway",
+"kind": "TRIGGER",
+"msg": "Berkshire Hathaway: köp-trigger 558,94 passerad (nu 562,99). Ogiltig under 545,31, mål 1 596,92, vinst/risk 2,79."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "GOOGL",
+"name": "Alphabet",
+"kind": "TRIGGER",
+"msg": "Alphabet: köp-trigger 266,96 passerad (nu 279,88). Ogiltig under 254,04, mål 1 294,47, vinst/risk 2,13."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "PG",
+"name": "Procter & Gamble",
+"kind": "BÄTTRE LÄGE",
+"msg": "Procter & Gamble: rekyl till 171,61 (nu 171,60). Vinst/risk är nu cirka 2 mot mål 1 178,24, ogiltig 168,30."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "DIS",
+"name": "Disney",
+"kind": "BÄTTRE LÄGE",
+"msg": "Disney: rekyl till 125,90 (nu 126,07). Vinst/risk är nu cirka 2 mot mål 1 133,35, ogiltig 122,17."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "META",
+"name": "Meta",
+"kind": "OGILTIG",
+"msg": "Meta: möjlig topp ogiltig, priset nådde 705,63 (nu 709,00)."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "ACN",
+"name": "Accenture",
+"kind": "BÄTTRE LÄGE",
+"msg": "Accenture: rekyl till 218,06 (nu 212,91). Vinst/risk är nu cirka 2 mot mål 1 238,75, ogiltig 207,71."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "ABBV",
+"name": "AbbVie",
+"kind": "BÄTTRE LÄGE",
+"msg": "AbbVie: rekyl till 282,39 (nu 283,38). Vinst/risk är nu cirka 2 mot mål 1 302,37, ogiltig 272,40."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "ANET",
+"name": "Arista Networks",
+"kind": "OGILTIG",
+"msg": "Arista Networks: möjlig topp ogiltig, priset nådde 212,09 (nu 216,36)."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "AAPL",
+"name": "Apple",
+"kind": "BÄTTRE LÄGE",
+"msg": "Apple: rekyl till 325,67 (nu 328,74). Vinst/risk är nu cirka 2 mot mål 1 337,82, ogiltig 319,60."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "PEP",
+"name": "PepsiCo",
+"kind": "BÄTTRE LÄGE",
+"msg": "PepsiCo: rekyl till 135,19 (nu 136,32). Vinst/risk är nu cirka 2 mot mål 1 143,66, ogiltig 130,95."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "JNJ",
+"name": "Johnson & Johnson",
+"kind": "BÄTTRE LÄGE",
+"msg": "Johnson & Johnson: rekyl till 252,84 (nu 251,85). Vinst/risk är nu cirka 2 mot mål 1 262,09, ogiltig 248,21."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "WMT",
+"name": "Walmart",
+"kind": "BÄTTRE LÄGE",
+"msg": "Walmart: rekyl till 119,36 (nu 119,29). Vinst/risk är nu cirka 2 mot mål 1 122,71, ogiltig 117,68."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "PLTR",
+"name": "Palantir",
+"kind": "BÄTTRE LÄGE",
+"msg": "Palantir: rekyl till 185,53 (nu 193,55). Vinst/risk är nu cirka 2 mot mål 1 163,69, ogiltig 196,45."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "IONQ",
+"name": "IonQ",
+"kind": "NIVÅ NÅDD",
+"msg": "IonQ: nådde motståndet 30,06 (3 tidigare vändningar), nu 32,23. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "AVGO",
+"name": "Broadcom",
+"kind": "NIVÅ NÅDD",
+"msg": "Broadcom: nådde motståndet 362,93 (8 tidigare vändningar), nu 384,62. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "MRVL",
+"name": "Marvell",
+"kind": "NIVÅ NÅDD",
+"msg": "Marvell: nådde motståndet 162,17 (3 tidigare vändningar), nu 174,49. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "T",
+"name": "AT&T",
+"kind": "NIVÅ NÅDD",
+"msg": "AT&T: nådde stödet 22,28 (3 tidigare vändningar), nu 22,56. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "AMD",
+"name": "AMD",
+"kind": "NIVÅ NÅDD",
+"msg": "AMD: nådde motståndet 464,21 (3 tidigare vändningar), nu 501,30. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "VZ",
+"name": "Verizon",
+"kind": "NIVÅ NÅDD",
+"msg": "Verizon: nådde motståndet 48,16 (5 tidigare vändningar), nu 48,06. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-17 18:47",
+"ticker": "ABT",
+"name": "Abbott",
+"kind": "NIVÅ NÅDD",
+"msg": "Abbott: nådde stödet 102,74 (4 tidigare vändningar), nu 103,54. Kolla om en vändning bildas."
 }
 ]
