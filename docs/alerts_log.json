@@ -1685,5 +1685,110 @@
 "name": "Abbott",
 "kind": "NIVÅ NÅDD",
 "msg": "Abbott: nådde stödet 102,74 (4 tidigare vändningar), nu 103,54. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "SKA-B.ST",
+"name": "Skanska B",
+"kind": "TRIGGER",
+"msg": "Skanska B: köp-trigger 315,70 passerad (nu 317,40). Ogiltig under 309,88, mål 1 325,40, vinst/risk 1,67."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "CAMX.ST",
+"name": "Camurus",
+"kind": "TRIGGER",
+"msg": "Camurus: sälj-trigger 835,11 passerad (nu 823,50). Ogiltig över 864,27, mål 1 733,02, vinst/risk 3,5."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "NCC-B.ST",
+"name": "NCC B",
+"kind": "OGILTIG",
+"msg": "NCC B: möjlig topp ogiltig, priset nådde 198,59 (nu 193,80)."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "CAST.ST",
+"name": "Castellum",
+"kind": "TRIGGER",
+"msg": "Castellum: sälj-trigger 140,21 passerad (nu 139,15). Ogiltig över 142,83, mål 1 137,40, vinst/risk 1,07."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "VITR.ST",
+"name": "Vitrolife",
+"kind": "OGILTIG",
+"msg": "Vitrolife: möjlig topp ogiltig, priset nådde 131,70 (nu 129,90)."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "LATO-B.ST",
+"name": "Latour B",
+"kind": "TRIGGER",
+"msg": "Latour B: köp-trigger 213,08 passerad (nu 214,10). Ogiltig under 208,87, mål 1 218,26, vinst/risk 1,23."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "SYSR.ST",
+"name": "Systemair",
+"kind": "TRIGGER",
+"msg": "Systemair: köp-trigger 79,95 passerad (nu 79,30). Ogiltig under 76,57, mål 1 82,41, vinst/risk 0,73."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "AAK.ST",
+"name": "AAK",
+"kind": "OGILTIG",
+"msg": "AAK: möjlig topp ogiltig, priset nådde 184,19 (nu 186,90)."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "ETH-USD",
+"name": "Ethereum",
+"kind": "BÄTTRE LÄGE",
+"msg": "Ethereum: rekyl till 1 440 (nu 1 427). Vinst/risk är nu cirka 2 mot mål 1 1 246, ogiltig 1 538."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "TELIA.ST",
+"name": "Telia",
+"kind": "BÄTTRE LÄGE",
+"msg": "Telia: rekyl till 51,81 (nu 51,86). Vinst/risk är nu cirka 2 mot mål 1 50,39, ogiltig 52,52."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "INWI.ST",
+"name": "Inwido",
+"kind": "BÄTTRE LÄGE",
+"msg": "Inwido: rekyl till 179,05 (nu 178,00). Vinst/risk är nu cirka 2 mot mål 1 186,60, ogiltig 175,27."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "TEL2-B.ST",
+"name": "Tele2 B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Tele2 B: rekyl till 166,56 (nu 167,20). Vinst/risk är nu cirka 2 mot mål 1 160,78, ogiltig 169,45."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "ALIV-SDB.ST",
+"name": "Autoliv SDB",
+"kind": "BÄTTRE LÄGE",
+"msg": "Autoliv SDB: rekyl till 1 182 (nu 1 194). Vinst/risk är nu cirka 2 mot mål 1 1 221, ogiltig 1 163."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "STOR-B.ST",
+"name": "Storskogen B",
+"kind": "NIVÅ NÅDD",
+"msg": "Storskogen B: nådde stödet 11,10 (5 tidigare vändningar), nu 11,15. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 13:33",
+"ticker": "BETS-B.ST",
+"name": "Betsson B",
+"kind": "NIVÅ NÅDD",
+"msg": "Betsson B: nådde motståndet 102,34 (4 tidigare vändningar), nu 101,60. Kolla om en vändning bildas."
 }
 ]
