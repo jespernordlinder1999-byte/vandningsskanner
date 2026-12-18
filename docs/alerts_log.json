@@ -1790,5 +1790,152 @@
 "name": "Betsson B",
 "kind": "NIVÅ NÅDD",
 "msg": "Betsson B: nådde motståndet 102,34 (4 tidigare vändningar), nu 101,60. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "COST",
+"name": "Costco",
+"kind": "TRIGGER",
+"msg": "Costco: köp-trigger 1 021 passerad (nu 1 039). Ogiltig under 987,55, mål 1 1 118, vinst/risk 2,9."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "KO",
+"name": "Coca-Cola",
+"kind": "TRIGGER",
+"msg": "Coca-Cola: köp-trigger 93,14 passerad (nu 93,33). Ogiltig under 90,87, mål 1 100,00, vinst/risk 3,03."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "BA",
+"name": "Boeing",
+"kind": "TRIGGER",
+"msg": "Boeing: köp-trigger 153,43 passerad (nu 155,95). Ogiltig under 145,45, mål 1 172,21, vinst/risk 2,35."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "ACN",
+"name": "Accenture",
+"kind": "TRIGGER",
+"msg": "Accenture: köp-trigger 227,33 passerad (nu 223,78). Ogiltig under 205,06, mål 1 239,13, vinst/risk 0,53."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "LLY",
+"name": "Eli Lilly",
+"kind": "OGILTIG",
+"msg": "Eli Lilly: möjlig botten ogiltig, priset nådde 1 298 (nu 1 314)."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "ASML",
+"name": "ASML",
+"kind": "BÄTTRE LÄGE",
+"msg": "ASML: rekyl till 1 414 (nu 1 427). Vinst/risk är nu cirka 2 mot mål 1 1 235, ogiltig 1 503."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "ADBE",
+"name": "Adobe",
+"kind": "BÄTTRE LÄGE",
+"msg": "Adobe: rekyl till 202,17 (nu 202,47). Vinst/risk är nu cirka 2 mot mål 1 225,27, ogiltig 190,63."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "LULU",
+"name": "Lululemon",
+"kind": "BÄTTRE LÄGE",
+"msg": "Lululemon: rekyl till 91,04 (nu 91,40). Vinst/risk är nu cirka 2 mot mål 1 102,04, ogiltig 85,53."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "NFLX",
+"name": "Netflix",
+"kind": "BÄTTRE LÄGE",
+"msg": "Netflix: rekyl till 61,33 (nu 61,81). Vinst/risk är nu cirka 2 mot mål 1 56,56, ogiltig 63,71."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "CRM",
+"name": "Salesforce",
+"kind": "BÄTTRE LÄGE",
+"msg": "Salesforce: rekyl till 156,72 (nu 156,74). Vinst/risk är nu cirka 2 mot mål 1 171,85, ogiltig 149,15."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "PFE",
+"name": "Pfizer",
+"kind": "BÄTTRE LÄGE",
+"msg": "Pfizer: rekyl till 25,82 (nu 25,87). Vinst/risk är nu cirka 2 mot mål 1 27,32, ogiltig 25,07."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "JNJ",
+"name": "Johnson & Johnson",
+"kind": "BÄTTRE LÄGE",
+"msg": "Johnson & Johnson: rekyl till 251,95 (nu 254,57). Vinst/risk är nu cirka 2 mot mål 1 262,09, ogiltig 246,88."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "PLTR",
+"name": "Palantir",
+"kind": "OGILTIG",
+"msg": "Palantir: möjlig topp ogiltig, priset nådde 196,45 (nu 203,90)."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "GE",
+"name": "GE Aerospace",
+"kind": "NIVÅ NÅDD",
+"msg": "GE Aerospace: nådde motståndet 332,03 (3 tidigare vändningar), nu 338,35. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "UNH",
+"name": "UnitedHealth",
+"kind": "NIVÅ NÅDD",
+"msg": "UnitedHealth: nådde stödet 348,00 (3 tidigare vändningar), nu 347,76. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "XYZ",
+"name": "Block",
+"kind": "NIVÅ NÅDD",
+"msg": "Block: nådde stödet 72,45 (4 tidigare vändningar), nu 73,15. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "MCD",
+"name": "McDonald's",
+"kind": "NIVÅ NÅDD",
+"msg": "McDonald's: nådde motståndet 281,37 (3 tidigare vändningar), nu 283,24. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "TSLA",
+"name": "Tesla",
+"kind": "NIVÅ NÅDD",
+"msg": "Tesla: nådde motståndet 386,02 (7 tidigare vändningar), nu 389,26. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "VZ",
+"name": "Verizon",
+"kind": "NIVÅ NÅDD",
+"msg": "Verizon: nådde motståndet 49,30 (4 tidigare vändningar), nu 49,33. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "AMZN",
+"name": "Amazon",
+"kind": "NIVÅ NÅDD",
+"msg": "Amazon: nådde motståndet 266,63 (3 tidigare vändningar), nu 266,15. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-18 18:33",
+"ticker": "T",
+"name": "AT&T",
+"kind": "NIVÅ NÅDD",
+"msg": "AT&T: nådde motståndet 23,29 (4 tidigare vändningar), nu 23,12. Kolla om en vändning bildas."
 }
 ]
