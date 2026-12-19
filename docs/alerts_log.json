@@ -1937,5 +1937,12 @@
 "name": "AT&T",
 "kind": "NIVÅ NÅDD",
 "msg": "AT&T: nådde motståndet 23,29 (4 tidigare vändningar), nu 23,12. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-19 05:00",
+"ticker": "ETH-USD",
+"name": "Ethereum",
+"kind": "OGILTIG",
+"msg": "Ethereum: studs i nedtrend ogiltig, priset nådde 1 538 (nu 1 555)."
 }
 ]
