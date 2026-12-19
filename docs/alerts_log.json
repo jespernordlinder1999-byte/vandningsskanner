@@ -1944,5 +1944,12 @@
 "name": "Ethereum",
 "kind": "OGILTIG",
 "msg": "Ethereum: studs i nedtrend ogiltig, priset nådde 1 538 (nu 1 555)."
+},
+{
+"time": "2026-12-19 11:55",
+"ticker": "ETH-USD",
+"name": "Ethereum",
+"kind": "OGILTIG",
+"msg": "Ethereum: studs i nedtrend ogiltig, priset nådde 1 556 (nu 1 564)."
 }
 ]
