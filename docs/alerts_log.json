@@ -1,104 +1,6 @@
 [
 {
 "time": "2026-12-03 15:59",
-"ticker": "INTC",
-"name": "Intel",
-"kind": "TRIGGER",
-"msg": "Intel: sälj-trigger 59,54 passerad (nu 62,96). Ogiltig över 65,64, mål 1 49,16, vinst/risk 1,7."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "LRCX",
-"name": "Lam Research",
-"kind": "TRIGGER",
-"msg": "Lam Research: sälj-trigger 198,46 passerad (nu 210,90). Ogiltig över 216,75, mål 1 171,53, vinst/risk 1,47."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "WMT",
-"name": "Walmart",
-"kind": "OGILTIG",
-"msg": "Walmart: rekyl i upptrend ogiltig, priset nådde 125,30 (nu 125,85)."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "AMAT",
-"name": "Applied Materials",
-"kind": "TRIGGER",
-"msg": "Applied Materials: sälj-trigger 331,85 passerad (nu 344,90). Ogiltig över 359,08, mål 1 289,47, vinst/risk 1,56."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "LATO-B.ST",
-"name": "Latour B",
-"kind": "TRIGGER",
-"msg": "Latour B: köp-trigger 220,40 passerad (nu 219,40). Ogiltig under 211,31, mål 1 239,90, vinst/risk 2,14."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "LOW",
-"name": "Lowe's",
-"kind": "TRIGGER",
-"msg": "Lowe's: sälj-trigger 234,63 passerad (nu 237,54). Ogiltig över 242,05, mål 1 224,73, vinst/risk 1,33."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "WIHL.ST",
-"name": "Wihlborgs",
-"kind": "TRIGGER",
-"msg": "Wihlborgs: sälj-trigger 75,97 passerad (nu 76,85). Ogiltig över 78,33, mål 1 73,78, vinst/risk 0,93."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "APP",
-"name": "AppLovin",
-"kind": "TRIGGER",
-"msg": "AppLovin: sälj-trigger 408,42 passerad (nu 393,52). Ogiltig över 450,24, mål 1 363,41, vinst/risk 1,08."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "META",
-"name": "Meta",
-"kind": "TRIGGER",
-"msg": "Meta: sälj-trigger 631,29 passerad (nu 634,05). Ogiltig över 664,93, mål 1 608,64, vinst/risk 0,67."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "AZN.ST",
-"name": "AstraZeneca",
-"kind": "OGILTIG",
-"msg": "AstraZeneca: möjlig topp ogiltig, priset nådde 1 924 (nu 1 923)."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "SOBI.ST",
-"name": "Sobi",
-"kind": "OGILTIG",
-"msg": "Sobi: möjlig topp ogiltig, priset nådde 517,81 (nu 534,00)."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "VITR.ST",
-"name": "Vitrolife",
-"kind": "BÄTTRE LÄGE",
-"msg": "Vitrolife: rekyl till 116,83 (nu 116,20). Vinst/risk är nu cirka 2 mot mål 1 122,80, ogiltig 113,84."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "IONQ",
-"name": "IonQ",
-"kind": "BÄTTRE LÄGE",
-"msg": "IonQ: rekyl till 29,79 (nu 33,90). Vinst/risk är nu cirka 2 mot mål 1 20,28, ogiltig 34,54."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "BRK-B",
-"name": "Berkshire Hathaway",
-"kind": "OGILTIG",
-"msg": "Berkshire Hathaway: rekyl i upptrend ogiltig, priset nådde 569,40 (nu 568,90)."
-},
-{
-"time": "2026-12-03 15:59",
 "ticker": "VZ",
 "name": "Verizon",
 "kind": "BÄTTRE LÄGE",
@@ -1951,5 +1853,250 @@
 "name": "Ethereum",
 "kind": "OGILTIG",
 "msg": "Ethereum: studs i nedtrend ogiltig, priset nådde 1 556 (nu 1 564)."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "HOLM-B.ST",
+"name": "Holmen B",
+"kind": "TRIGGER",
+"msg": "Holmen B: köp-trigger 275,89 passerad (nu 274,40). Ogiltig under 270,28, mål 1 295,13, vinst/risk 3,43."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "PLTR",
+"name": "Palantir",
+"kind": "OGILTIG",
+"msg": "Palantir: möjlig topp ogiltig, priset nådde 210,84 (nu 205,32)."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "RBLX",
+"name": "Roblox",
+"kind": "OGILTIG",
+"msg": "Roblox: möjlig topp ogiltig, priset nådde 76,17 (nu 77,86)."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "ERIC-B.ST",
+"name": "Ericsson B",
+"kind": "OGILTIG",
+"msg": "Ericsson B: möjlig topp ogiltig, priset nådde 110,51 (nu 110,45)."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "ORCL",
+"name": "Oracle",
+"kind": "OGILTIG",
+"msg": "Oracle: möjlig topp ogiltig, priset nådde 124,97 (nu 121,24)."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "ARJO-B.ST",
+"name": "Arjo B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Arjo B: rekyl till 37,25 (nu 37,90). Vinst/risk är nu cirka 2 mot mål 1 38,56, ogiltig 36,60."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "TELIA.ST",
+"name": "Telia",
+"kind": "BÄTTRE LÄGE",
+"msg": "Telia: rekyl till 51,52 (nu 51,94). Vinst/risk är nu cirka 2 mot mål 1 53,69, ogiltig 50,43."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "AFRY.ST",
+"name": "AFRY",
+"kind": "OGILTIG",
+"msg": "AFRY: rekyl i upptrend ogiltig, priset nådde 130,15 (nu 133,10)."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "CAST.ST",
+"name": "Castellum",
+"kind": "BÄTTRE LÄGE",
+"msg": "Castellum: rekyl till 138,90 (nu 139,60). Vinst/risk är nu cirka 2 mot mål 1 141,90, ogiltig 137,40."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "TMO",
+"name": "Thermo Fisher",
+"kind": "BÄTTRE LÄGE",
+"msg": "Thermo Fisher: rekyl till 718,05 (nu 725,62). Vinst/risk är nu cirka 2 mot mål 1 690,17, ogiltig 731,99."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "BETS-B.ST",
+"name": "Betsson B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Betsson B: rekyl till 101,67 (nu 102,00). Vinst/risk är nu cirka 2 mot mål 1 97,09, ogiltig 103,97."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "DIS",
+"name": "Disney",
+"kind": "BÄTTRE LÄGE",
+"msg": "Disney: rekyl till 129,51 (nu 131,01). Vinst/risk är nu cirka 2 mot mål 1 118,95, ogiltig 134,79."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "ALIV-SDB.ST",
+"name": "Autoliv SDB",
+"kind": "BÄTTRE LÄGE",
+"msg": "Autoliv SDB: rekyl till 1 207 (nu 1 226). Vinst/risk är nu cirka 2 mot mål 1 1 297, ogiltig 1 162."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "LIFCO-B.ST",
+"name": "Lifco B",
+"kind": "OGILTIG",
+"msg": "Lifco B: möjlig topp ogiltig, priset nådde 308,67 (nu 309,60)."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "HD",
+"name": "Home Depot",
+"kind": "BÄTTRE LÄGE",
+"msg": "Home Depot: rekyl till 328,77 (nu 328,58). Vinst/risk är nu cirka 2 mot mål 1 347,58, ogiltig 319,37."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "WMT",
+"name": "Walmart",
+"kind": "BÄTTRE LÄGE",
+"msg": "Walmart: rekyl till 119,89 (nu 120,79). Vinst/risk är nu cirka 2 mot mål 1 125,69, ogiltig 116,98."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "SAAB-B.ST",
+"name": "Saab B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Saab B: rekyl till 723,35 (nu 735,90). Vinst/risk är nu cirka 2 mot mål 1 682,81, ogiltig 743,62."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "VOLV-B.ST",
+"name": "Volvo B",
+"kind": "NIVÅ NÅDD",
+"msg": "Volvo B: nådde motståndet 335,35 (5 tidigare vändningar), nu 341,80. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "DE",
+"name": "Deere",
+"kind": "NIVÅ NÅDD",
+"msg": "Deere: nådde stödet 621,45 (4 tidigare vändningar), nu 628,33. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "DELL",
+"name": "Dell",
+"kind": "NIVÅ NÅDD",
+"msg": "Dell: nådde motståndet 360,47 (3 tidigare vändningar), nu 348,96. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "NFLX",
+"name": "Netflix",
+"kind": "NIVÅ NÅDD",
+"msg": "Netflix: nådde motståndet 62,00 (3 tidigare vändningar), nu 62,87. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "SKF-B.ST",
+"name": "SKF B",
+"kind": "NIVÅ NÅDD",
+"msg": "SKF B: nådde motståndet 268,83 (3 tidigare vändningar), nu 272,10. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "AMZN",
+"name": "Amazon",
+"kind": "NIVÅ NÅDD",
+"msg": "Amazon: nådde motståndet 266,63 (3 tidigare vändningar), nu 267,43. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "RKLB",
+"name": "Rocket Lab",
+"kind": "NIVÅ NÅDD",
+"msg": "Rocket Lab: nådde motståndet 61,13 (4 tidigare vändningar), nu 61,35. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "WFC",
+"name": "Wells Fargo",
+"kind": "NIVÅ NÅDD",
+"msg": "Wells Fargo: nådde stödet 77,80 (4 tidigare vändningar), nu 78,21. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "RTX",
+"name": "RTX",
+"kind": "NIVÅ NÅDD",
+"msg": "RTX: nådde motståndet 203,08 (7 tidigare vändningar), nu 205,29. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "HON",
+"name": "Honeywell",
+"kind": "NIVÅ NÅDD",
+"msg": "Honeywell: nådde motståndet 229,61 (4 tidigare vändningar), nu 229,07. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "NOLA-B.ST",
+"name": "Nolato B",
+"kind": "NIVÅ NÅDD",
+"msg": "Nolato B: nådde motståndet 53,93 (3 tidigare vändningar), nu 53,90. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "HOOD",
+"name": "Robinhood",
+"kind": "NIVÅ NÅDD",
+"msg": "Robinhood: nådde motståndet 74,97 (4 tidigare vändningar), nu 75,03. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "ELUX-B.ST",
+"name": "Electrolux B",
+"kind": "NIVÅ NÅDD",
+"msg": "Electrolux B: nådde stödet 27,71 (3 tidigare vändningar), nu 27,71. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "ADDT-B.ST",
+"name": "Addtech B",
+"kind": "NIVÅ NÅDD",
+"msg": "Addtech B: nådde motståndet 344,09 (5 tidigare vändningar), nu 341,80. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "GE",
+"name": "GE Aerospace",
+"kind": "NIVÅ NÅDD",
+"msg": "GE Aerospace: nådde motståndet 345,49 (4 tidigare vändningar), nu 348,08. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "DOM.ST",
+"name": "Dometic",
+"kind": "NIVÅ NÅDD",
+"msg": "Dometic: nådde motståndet 24,98 (5 tidigare vändningar), nu 24,88. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "DHR",
+"name": "Danaher",
+"kind": "NIVÅ NÅDD",
+"msg": "Danaher: nådde motståndet 237,82 (3 tidigare vändningar), nu 238,82. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-21 16:29",
+"ticker": "THULE.ST",
+"name": "Thule",
+"kind": "NIVÅ NÅDD",
+"msg": "Thule: nådde motståndet 218,96 (6 tidigare vändningar), nu 218,60. Kolla om en vändning bildas."
 }
 ]
