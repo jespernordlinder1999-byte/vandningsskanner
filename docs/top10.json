@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 05:40 UTC",
+ "generated": "2026-12-21 06:16 UTC",
  "demo": false,
  "setups": [
   {
@@ -16,9 +16,9 @@
    "chg1d": 2.5,
    "entry": 141.22000122070312,
    "entry_mode": "close",
-   "invalid": 146.43753978202406,
+   "invalid": 146.43753978266022,
    "t1": 118.25,
-   "t2": 99.37984575471624,
+   "t2": 99.37984575217159,
    "rr": 4.4,
    "better_entry": null,
    "earn_days": 48,
@@ -39,9 +39,9 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 208,
-    "bull_pct": 47,
-    "bear_pct": 20,
+    "n": 206,
+    "bull_pct": 53,
+    "bear_pct": 17,
     "change_pct": null
    }
   },
@@ -59,9 +59,9 @@
    "chg1d": 0.68,
    "entry": 109.9000015258789,
    "entry_mode": "close",
-   "invalid": 104.99887512184156,
+   "invalid": 104.99887512184618,
    "t1": 121.30000305175781,
-   "t2": 126.66448791595403,
+   "t2": 126.66448791593558,
    "rr": 2.33,
    "better_entry": null,
    "earn_days": 27,
@@ -83,9 +83,9 @@
    ],
    "social_24h": {
     "n": 98,
-    "bull_pct": 41,
-    "bear_pct": 22,
-    "change_pct": 1300
+    "bull_pct": 54,
+    "bear_pct": 21,
+    "change_pct": 4800
    }
   },
   {
@@ -102,9 +102,9 @@
    "chg1d": 1.19,
    "entry": 218.1999969482422,
    "entry_mode": "close",
-   "invalid": 209.5825290933539,
+   "invalid": 209.5825290933529,
    "t1": 243.47999572753906,
-   "t2": 288.043435,
+   "t2": 288.043467,
    "rr": 2.93,
    "better_entry": null,
    "earn_days": 48,
@@ -125,10 +125,10 @@
     "candle"
    ],
    "social_24h": {
-    "n": 98,
-    "bull_pct": 24,
-    "bear_pct": 56,
-    "change_pct": 9700
+    "n": 99,
+    "bull_pct": 10,
+    "bear_pct": 74,
+    "change_pct": null
    }
   },
   {
@@ -145,9 +145,9 @@
    "chg1d": 2.74,
    "entry": 1434.4300537109375,
    "entry_mode": "close",
-   "invalid": 1496.7258744862866,
+   "invalid": 1496.725874486309,
    "t1": 1235.0999755859375,
-   "t2": 1028.843615,
+   "t2": 1028.843859,
    "rr": 3.2,
    "better_entry": null,
    "earn_days": 28,
@@ -168,10 +168,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 47,
-    "bull_pct": 30,
-    "bear_pct": 21,
-    "change_pct": -11
+    "n": 46,
+    "bull_pct": 26,
+    "bear_pct": 9,
+    "change_pct": -2
    }
   },
   {
@@ -188,9 +188,9 @@
    "chg1d": 3.38,
    "entry": 50.11000061035156,
    "entry_mode": "close",
-   "invalid": 50.65516887790532,
+   "invalid": 50.65516887793134,
    "t1": 48.155876,
-   "t2": 46.95589,
+   "t2": 46.955889,
    "rr": 3.58,
    "better_entry": null,
    "earn_days": 29,
@@ -213,10 +213,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 18,
-    "bull_pct": 28,
-    "bear_pct": 11,
-    "change_pct": -54
+    "n": 20,
+    "bull_pct": 25,
+    "bear_pct": 15,
+    "change_pct": 11
    }
   },
   {
@@ -233,7 +233,7 @@
    "chg1d": 3.78,
    "entry": 23.6200008392334,
    "entry_mode": "close",
-   "invalid": 23.94424698358009,
+   "invalid": 23.944246983580086,
    "t1": 22.33379997253418,
    "t2": 22.284342,
    "rr": 3.97,
@@ -258,10 +258,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 97,
-    "bull_pct": 34,
-    "bear_pct": 14,
-    "change_pct": 506
+    "n": 98,
+    "bull_pct": 38,
+    "bear_pct": 17,
+    "change_pct": 3167
    }
   },
   {
@@ -278,9 +278,9 @@
    "chg1d": 0.64,
    "entry": 93.37999725341797,
    "entry_mode": "close",
-   "invalid": 90.8759056589959,
+   "invalid": 90.87590565852138,
    "t1": 100.004478,
-   "t2": 99.89277151270073,
+   "t2": 99.89277151649696,
    "rr": 2.65,
    "better_entry": null,
    "earn_days": 37,
@@ -303,10 +303,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 92,
-    "bull_pct": 52,
-    "bear_pct": 8,
-    "change_pct": 1433
+    "n": 96,
+    "bull_pct": 49,
+    "bear_pct": 10,
+    "change_pct": 4700
    }
   },
   {
@@ -395,8 +395,8 @@
    "social_24h": {
     "n": 146,
     "bull_pct": 49,
-    "bear_pct": 14,
-    "change_pct": 441
+    "bear_pct": 22,
+    "change_pct": 403
    }
   },
   {
@@ -438,56 +438,14 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 109,
-    "bull_pct": 57,
-    "bear_pct": 9,
-    "change_pct": 25
+    "n": 141,
+    "bull_pct": 67,
+    "bear_pct": 6,
+    "change_pct": 236
    }
   }
  ],
  "watch": [
-  {
-   "ticker": "ETH-USD",
-   "name": "Ethereum",
-   "market": "Krypto",
-   "sector": "Krypto",
-   "status": "SVAG_RR",
-   "type": "Studs i nedtrend",
-   "stage": "Bildas",
-   "quality": 81.0,
-   "expR": -0.08,
-   "close": 1514.79,
-   "chg1d": 5.54,
-   "entry": 1514.7930908203125,
-   "entry_mode": "close",
-   "invalid": 1816.9858362619925,
-   "t1": 1245.5218505859375,
-   "t2": 1039.5322653035928,
-   "rr": 0.89,
-   "better_entry": 1626.497841036641,
-   "earn_days": null,
-   "filtered": [],
-   "ok": [
-    "ptrend",
-    "rs",
-    "ma",
-    "rsi2",
-    "dryup",
-    "level",
-    "market",
-    "weekly"
-   ],
-   "missing": [
-    "candle",
-    "trigger"
-   ],
-   "social_24h": {
-    "n": 203,
-    "bull_pct": 48,
-    "bear_pct": 33,
-    "change_pct": null
-   }
-  },
   {
    "ticker": "INTC",
    "name": "Intel",
@@ -525,10 +483,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 34,
-    "bull_pct": 50,
-    "bear_pct": 9,
-    "change_pct": -72
+    "n": 86,
+    "bull_pct": 58,
+    "bear_pct": 15,
+    "change_pct": 161
    }
   },
   {
@@ -540,7 +498,7 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 68.0,
-   "expR": 0.02,
+   "expR": 0.03,
    "close": 37.9,
    "chg1d": 0.37,
    "entry": 37.900001525878906,
@@ -588,11 +546,11 @@
    "chg1d": 0.98,
    "entry": 46.560001373291016,
    "entry_mode": "close",
-   "invalid": 49.53892830740353,
+   "invalid": 49.53892830768843,
    "t1": 43.54999923706055,
-   "t2": 41.28787884191908,
+   "t2": 41.28787884077948,
    "rr": 1.01,
-   "better_entry": 47.5426186172892,
+   "better_entry": 47.54261861747913,
    "earn_days": 20,
    "filtered": [],
    "ok": [
@@ -612,9 +570,51 @@
    ],
    "social_24h": {
     "n": 99,
-    "bull_pct": 20,
-    "bear_pct": 16,
-    "change_pct": 607
+    "bull_pct": 15,
+    "bear_pct": 17,
+    "change_pct": 4850
+   }
+  },
+  {
+   "ticker": "ETH-USD",
+   "name": "Ethereum",
+   "market": "Krypto",
+   "sector": "Krypto",
+   "status": "SVAG_RR",
+   "type": "Studs i nedtrend",
+   "stage": "Bildas",
+   "quality": 59.0,
+   "expR": -0.05,
+   "close": 1563.36,
+   "chg1d": 3.21,
+   "entry": 1563.358154296875,
+   "entry_mode": "close",
+   "invalid": 1802.406156516437,
+   "t1": 1245.5218505859375,
+   "t2": 1043.6352811608137,
+   "rr": 1.33,
+   "better_entry": 1616.7780545396038,
+   "earn_days": null,
+   "filtered": [],
+   "ok": [
+    "ptrend",
+    "rs",
+    "rsi2",
+    "dryup",
+    "market",
+    "weekly"
+   ],
+   "missing": [
+    "ma",
+    "level",
+    "candle",
+    "trigger"
+   ],
+   "social_24h": {
+    "n": 200,
+    "bull_pct": 42,
+    "bear_pct": 31,
+    "change_pct": null
    }
   },
   {
@@ -626,7 +626,7 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 57.0,
-   "expR": -0.08,
+   "expR": -0.07,
    "close": 317.5,
    "chg1d": 0.41,
    "entry": 317.5,
