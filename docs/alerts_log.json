@@ -1,20 +1,6 @@
 [
 {
 "time": "2026-12-03 15:59",
-"ticker": "AZA.ST",
-"name": "Avanza",
-"kind": "NIVÅ NÅDD",
-"msg": "Avanza: nådde motståndet 390,95 (3 tidigare vändningar), nu 382,30. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "LAGR-B.ST",
-"name": "Lagercrantz B",
-"kind": "NIVÅ NÅDD",
-"msg": "Lagercrantz B: nådde motståndet 237,31 (5 tidigare vändningar), nu 237,20. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
 "ticker": "BETS-B.ST",
 "name": "Betsson B",
 "kind": "NIVÅ NÅDD",
@@ -2098,5 +2084,19 @@
 "name": "Apple",
 "kind": "NIVÅ NÅDD",
 "msg": "Apple: nådde motståndet 345,66 (3 tidigare vändningar), nu 343,08. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-22 20:38",
+"ticker": "WFC",
+"name": "Wells Fargo",
+"kind": "NIVÅ NÅDD",
+"msg": "Wells Fargo: nådde stödet 77,80 (4 tidigare vändningar), nu 78,29. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-22 20:38",
+"ticker": "XYZ",
+"name": "Block",
+"kind": "NIVÅ NÅDD",
+"msg": "Block: nådde stödet 72,45 (4 tidigare vändningar), nu 73,72. Kolla om en vändning bildas."
 }
 ]
