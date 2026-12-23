@@ -1,41 +1,6 @@
 [
 {
 "time": "2026-12-04 08:54",
-"ticker": "FABG.ST",
-"name": "Fabege",
-"kind": "OGILTIG",
-"msg": "Fabege: möjlig topp ogiltig, priset nådde 72,06 (nu 72,35)."
-},
-{
-"time": "2026-12-04 08:54",
-"ticker": "ARJO-B.ST",
-"name": "Arjo B",
-"kind": "TRIGGER",
-"msg": "Arjo B: sälj-trigger 37,43 passerad (nu 37,68). Ogiltig över 38,25, mål 1 32,56, vinst/risk 5,94."
-},
-{
-"time": "2026-12-04 08:54",
-"ticker": "EMBRAC-B.ST",
-"name": "Embracer B",
-"kind": "BÄTTRE LÄGE",
-"msg": "Embracer B: rekyl till 99,79 (nu 100,65). Vinst/risk är nu cirka 2 mot mål 1 106,55, ogiltig 96,42."
-},
-{
-"time": "2026-12-04 08:54",
-"ticker": "BILL.ST",
-"name": "Billerud",
-"kind": "BÄTTRE LÄGE",
-"msg": "Billerud: rekyl till 87,29 (nu 86,75). Vinst/risk är nu cirka 2 mot mål 1 92,25, ogiltig 84,81."
-},
-{
-"time": "2026-12-04 08:54",
-"ticker": "TREL-B.ST",
-"name": "Trelleborg B",
-"kind": "BÄTTRE LÄGE",
-"msg": "Trelleborg B: rekyl till 480,38 (nu 480,80). Vinst/risk är nu cirka 2 mot mål 1 459,75, ogiltig 490,70."
-},
-{
-"time": "2026-12-04 08:54",
 "ticker": "WIHL.ST",
 "name": "Wihlborgs",
 "kind": "BÄTTRE LÄGE",
@@ -2098,5 +2063,40 @@
 "name": "Sandvik",
 "kind": "NIVÅ NÅDD",
 "msg": "Sandvik: nådde motståndet 349,47 (6 tidigare vändningar), nu 350,80. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 20:22",
+"ticker": "GE",
+"name": "GE Aerospace",
+"kind": "OGILTIG",
+"msg": "GE Aerospace: möjlig topp ogiltig, priset nådde 354,89 (nu 355,28)."
+},
+{
+"time": "2026-12-23 20:22",
+"ticker": "NFLX",
+"name": "Netflix",
+"kind": "OGILTIG",
+"msg": "Netflix: möjlig topp ogiltig, priset nådde 64,27 (nu 64,48)."
+},
+{
+"time": "2026-12-23 20:22",
+"ticker": "DIS",
+"name": "Disney",
+"kind": "OGILTIG",
+"msg": "Disney: möjlig topp ogiltig, priset nådde 134,78 (nu 134,74)."
+},
+{
+"time": "2026-12-23 20:22",
+"ticker": "CAT",
+"name": "Caterpillar",
+"kind": "BÄTTRE LÄGE",
+"msg": "Caterpillar: rekyl till 585,24 (nu 584,81). Vinst/risk är nu cirka 2 mot mål 1 508,11, ogiltig 623,81."
+},
+{
+"time": "2026-12-23 20:22",
+"ticker": "DELL",
+"name": "Dell",
+"kind": "NIVÅ NÅDD",
+"msg": "Dell: nådde motståndet 360,47 (3 tidigare vändningar), nu 360,29. Kolla om en vändning bildas."
 }
 ]
