@@ -1,117 +1,5 @@
 [
 {
-"time": "2026-12-03 15:59",
-"ticker": "BETS-B.ST",
-"name": "Betsson B",
-"kind": "NIVÅ NÅDD",
-"msg": "Betsson B: nådde motståndet 97,09 (3 tidigare vändningar), nu 94,95. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "JPM",
-"name": "JPMorgan",
-"kind": "NIVÅ NÅDD",
-"msg": "JPMorgan: nådde stödet 323,00 (4 tidigare vändningar), nu 320,00. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "BOL.ST",
-"name": "Boliden",
-"kind": "NIVÅ NÅDD",
-"msg": "Boliden: nådde motståndet 497,78 (4 tidigare vändningar), nu 504,20. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "MYCR.ST",
-"name": "Mycronic",
-"kind": "NIVÅ NÅDD",
-"msg": "Mycronic: nådde motståndet 304,81 (8 tidigare vändningar), nu 308,00. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "BLK",
-"name": "BlackRock",
-"kind": "NIVÅ NÅDD",
-"msg": "BlackRock: nådde motståndet 1 175 (3 tidigare vändningar), nu 1 152. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "SNOW",
-"name": "Snowflake",
-"kind": "NIVÅ NÅDD",
-"msg": "Snowflake: nådde motståndet 305,44 (3 tidigare vändningar), nu 281,68. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "DELL",
-"name": "Dell",
-"kind": "NIVÅ NÅDD",
-"msg": "Dell: nådde motståndet 367,59 (5 tidigare vändningar), nu 379,40. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "DE",
-"name": "Deere",
-"kind": "NIVÅ NÅDD",
-"msg": "Deere: nådde motståndet 663,07 (4 tidigare vändningar), nu 666,90. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "BTC-USD",
-"name": "Bitcoin",
-"kind": "NIVÅ NÅDD",
-"msg": "Bitcoin: nådde stödet 58 311 (3 tidigare vändningar), nu 54 631. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "ATCO-A.ST",
-"name": "Atlas Copco A",
-"kind": "NIVÅ NÅDD",
-"msg": "Atlas Copco A: nådde motståndet 194,83 (7 tidigare vändningar), nu 198,75. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "CSCO",
-"name": "Cisco",
-"kind": "NIVÅ NÅDD",
-"msg": "Cisco: nådde motståndet 103,62 (3 tidigare vändningar), nu 108,41. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "RTX",
-"name": "RTX",
-"kind": "NIVÅ NÅDD",
-"msg": "RTX: nådde motståndet 203,08 (7 tidigare vändningar), nu 204,41. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "CRM",
-"name": "Salesforce",
-"kind": "NIVÅ NÅDD",
-"msg": "Salesforce: nådde stödet 189,22 (5 tidigare vändningar), nu 174,31. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "HOOD",
-"name": "Robinhood",
-"kind": "NIVÅ NÅDD",
-"msg": "Robinhood: nådde stödet 69,86 (3 tidigare vändningar), nu 73,50. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-03 15:59",
-"ticker": "IBM",
-"name": "IBM",
-"kind": "NIVÅ NÅDD",
-"msg": "IBM: nådde motståndet 252,70 (4 tidigare vändningar), nu 271,71. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-04 08:54",
-"ticker": "BALD-B.ST",
-"name": "Balder B",
-"kind": "OGILTIG",
-"msg": "Balder B: möjlig topp ogiltig, priset nådde 55,50 (nu 55,30)."
-},
-{
 "time": "2026-12-04 08:54",
 "ticker": "FABG.ST",
 "name": "Fabege",
@@ -2098,5 +1986,117 @@
 "name": "Block",
 "kind": "NIVÅ NÅDD",
 "msg": "Block: nådde stödet 72,45 (4 tidigare vändningar), nu 73,72. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "HOLM-B.ST",
+"name": "Holmen B",
+"kind": "TRIGGER",
+"msg": "Holmen B: köp-trigger 276,69 passerad (nu 278,40). Ogiltig under 268,23, mål 1 295,13, vinst/risk 2,18."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "TELIA.ST",
+"name": "Telia",
+"kind": "OGILTIG",
+"msg": "Telia: möjlig topp ogiltig, priset nådde 52,51 (nu 53,26)."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "T",
+"name": "AT&T",
+"kind": "OGILTIG",
+"msg": "AT&T: möjlig topp ogiltig, priset nådde 24,02 (nu 24,06)."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "ADDT-B.ST",
+"name": "Addtech B",
+"kind": "OGILTIG",
+"msg": "Addtech B: möjlig topp ogiltig, priset nådde 348,85 (nu 354,60)."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "CAST.ST",
+"name": "Castellum",
+"kind": "BÄTTRE LÄGE",
+"msg": "Castellum: rekyl till 141,04 (nu 141,90). Vinst/risk är nu cirka 2 mot mål 1 137,40, ogiltig 142,86."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "LIFCO-B.ST",
+"name": "Lifco B",
+"kind": "OGILTIG",
+"msg": "Lifco B: möjlig topp ogiltig, priset nådde 313,47 (nu 312,80)."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "THULE.ST",
+"name": "Thule",
+"kind": "BÄTTRE LÄGE",
+"msg": "Thule: rekyl till 218,88 (nu 222,60). Vinst/risk är nu cirka 2 mot mål 1 207,87, ogiltig 224,39."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "ERIC-B.ST",
+"name": "Ericsson B",
+"kind": "BÄTTRE LÄGE",
+"msg": "Ericsson B: rekyl till 110,81 (nu 111,10). Vinst/risk är nu cirka 2 mot mål 1 107,40, ogiltig 112,51."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "AZN.ST",
+"name": "AstraZeneca",
+"kind": "BÄTTRE LÄGE",
+"msg": "AstraZeneca: rekyl till 1 828 (nu 1 858). Vinst/risk är nu cirka 2 mot mål 1 1 896, ogiltig 1 795."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "EQT.ST",
+"name": "EQT",
+"kind": "NIVÅ NÅDD",
+"msg": "EQT: nådde motståndet 298,88 (4 tidigare vändningar), nu 300,00. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "NOLA-B.ST",
+"name": "Nolato B",
+"kind": "NIVÅ NÅDD",
+"msg": "Nolato B: nådde motståndet 53,93 (3 tidigare vändningar), nu 54,10. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "DOM.ST",
+"name": "Dometic",
+"kind": "NIVÅ NÅDD",
+"msg": "Dometic: nådde motståndet 24,98 (5 tidigare vändningar), nu 25,90. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "EVO.ST",
+"name": "Evolution",
+"kind": "NIVÅ NÅDD",
+"msg": "Evolution: nådde motståndet 906,33 (3 tidigare vändningar), nu 906,40. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "WALL-B.ST",
+"name": "Wallenstam B",
+"kind": "NIVÅ NÅDD",
+"msg": "Wallenstam B: nådde motståndet 41,97 (5 tidigare vändningar), nu 42,22. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "SSAB-A.ST",
+"name": "SSAB A",
+"kind": "NIVÅ NÅDD",
+"msg": "SSAB A: nådde motståndet 92,67 (4 tidigare vändningar), nu 95,16. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-23 14:34",
+"ticker": "SAND.ST",
+"name": "Sandvik",
+"kind": "NIVÅ NÅDD",
+"msg": "Sandvik: nådde motståndet 349,47 (6 tidigare vändningar), nu 350,80. Kolla om en vändning bildas."
 }
 ]
