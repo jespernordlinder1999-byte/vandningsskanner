@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 07:07 UTC",
+ "generated": "2026-12-23 06:34 UTC",
  "demo": false,
  "setups": [
   {
@@ -11,14 +11,14 @@
    "type": "Rekyl i upptrend",
    "stage": "Bekräftelse",
    "quality": 62.0,
-   "expR": -0.0,
+   "expR": -0.01,
    "close": 1030.56,
    "chg1d": -1.0,
    "entry": 1030.56005859375,
    "entry_mode": "close",
-   "invalid": 998.705930393253,
+   "invalid": 998.7059306679473,
    "t1": 1118.449951171875,
-   "t2": 1156.9863370207381,
+   "t2": 1156.9863359219607,
    "rr": 2.76,
    "better_entry": null,
    "earn_days": 53,
@@ -39,10 +39,10 @@
     "market"
    ],
    "social_24h": {
-    "n": 105,
-    "bull_pct": 43,
-    "bear_pct": 22,
-    "change_pct": 1650
+    "n": 127,
+    "bull_pct": 45,
+    "bear_pct": 28,
+    "change_pct": 1311
    }
   },
   {
@@ -59,9 +59,9 @@
    "chg1d": 0.16,
    "entry": 141.44000244140625,
    "entry_mode": "close",
-   "invalid": 150.51556384881542,
+   "invalid": 150.51556384882625,
    "t1": 118.25,
-   "t2": 99.90771530786337,
+   "t2": 99.90771530782004,
    "rr": 2.56,
    "better_entry": null,
    "earn_days": 47,
@@ -82,9 +82,9 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 211,
-    "bull_pct": 45,
-    "bear_pct": 29,
+    "n": 213,
+    "bull_pct": 42,
+    "bear_pct": 30,
     "change_pct": null
    }
   },
@@ -102,7 +102,7 @@
    "chg1d": 1.29,
    "entry": 721.5700073242188,
    "entry_mode": "close",
-   "invalid": 736.3779158413261,
+   "invalid": 736.3779158543769,
    "t1": 691.4498205566406,
    "t2": 664.30533,
    "rr": 2.03,
@@ -127,10 +127,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 12,
-    "bull_pct": 58,
-    "bear_pct": 25,
-    "change_pct": 9
+    "n": 8,
+    "bull_pct": 12,
+    "bear_pct": 50,
+    "change_pct": -33
    }
   },
   {
@@ -147,8 +147,8 @@
    "chg1d": 2.88,
    "entry": 349.2200012207031,
    "entry_mode": "close",
-   "invalid": 354.8927662554652,
-   "t1": 332.025865,
+   "invalid": 354.8927662555326,
+   "t1": 332.025855,
    "t2": 321.8930010986328,
    "rr": 3.03,
    "better_entry": null,
@@ -172,55 +172,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 104,
-    "bull_pct": 29,
+    "n": 105,
+    "bull_pct": 39,
     "bear_pct": 14,
-    "change_pct": 10300
-   }
-  },
-  {
-   "ticker": "MSTR",
-   "name": "Strategy",
-   "market": "USA",
-   "sector": "Technology",
-   "status": "SETUP",
-   "type": "Möjlig botten",
-   "stage": "Bekräftelse",
-   "quality": 50.0,
-   "expR": 0.11,
-   "close": 57.98,
-   "chg1d": -1.98,
-   "entry": 57.97999954223633,
-   "entry_mode": "close",
-   "invalid": 48.52633172691688,
-   "t1": 90.299998,
-   "t2": 104.762499,
-   "rr": 3.42,
-   "better_entry": null,
-   "earn_days": 33,
-   "filtered": [],
-   "ok": [
-    "move",
-    "osc",
-    "div",
-    "test",
-    "market",
-    "weekly",
-    "trigger"
-   ],
-   "missing": [
-    "level",
-    "candle",
-    "vol",
-    "trap",
-    "rs",
-    "sector"
-   ],
-   "social_24h": {
-    "n": 172,
-    "bull_pct": 52,
-    "bear_pct": 16,
-    "change_pct": 537
+    "change_pct": 1212
    }
   },
   {
@@ -262,10 +217,55 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 167,
-    "bull_pct": 47,
-    "bear_pct": 19,
-    "change_pct": 8250
+    "n": 110,
+    "bull_pct": 48,
+    "bear_pct": 12,
+    "change_pct": 64
+   }
+  },
+  {
+   "ticker": "MSTR",
+   "name": "Strategy",
+   "market": "USA",
+   "sector": "Technology",
+   "status": "SETUP",
+   "type": "Möjlig botten",
+   "stage": "Bekräftelse",
+   "quality": 50.0,
+   "expR": 0.1,
+   "close": 57.98,
+   "chg1d": -1.98,
+   "entry": 57.97999954223633,
+   "entry_mode": "close",
+   "invalid": 48.52633172691688,
+   "t1": 90.299998,
+   "t2": 104.762499,
+   "rr": 3.42,
+   "better_entry": null,
+   "earn_days": 33,
+   "filtered": [],
+   "ok": [
+    "move",
+    "osc",
+    "div",
+    "test",
+    "market",
+    "weekly",
+    "trigger"
+   ],
+   "missing": [
+    "level",
+    "candle",
+    "vol",
+    "trap",
+    "rs",
+    "sector"
+   ],
+   "social_24h": {
+    "n": 149,
+    "bull_pct": 44,
+    "bear_pct": 26,
+    "change_pct": 176
    }
   },
   {
@@ -277,7 +277,7 @@
    "type": "Möjlig topp",
    "stage": "Bildas",
    "quality": 42.0,
-   "expR": 0.11,
+   "expR": 0.1,
    "close": 238.5,
    "chg1d": 2.29,
    "entry": 238.5,
@@ -307,10 +307,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 12,
-    "bull_pct": 33,
-    "bear_pct": 25,
-    "change_pct": 140
+    "n": 11,
+    "bull_pct": 36,
+    "bear_pct": 18,
+    "change_pct": -8
    }
   },
   {
@@ -321,18 +321,18 @@
    "status": "SETUP",
    "type": "Möjlig botten",
    "stage": "Bekräftelse",
-   "quality": 46.0,
+   "quality": 48.0,
    "expR": 0.09,
-   "close": 274.2,
-   "chg1d": -0.51,
-   "entry": 274.20001220703125,
+   "close": 274.4,
+   "chg1d": 0.07,
+   "entry": 274.3999938964844,
    "entry_mode": "close",
-   "invalid": 270.28249584096227,
+   "invalid": 268.23374657400177,
    "t1": 295.133331,
-   "t2": 297.59600036621094,
-   "rr": 5.34,
+   "t2": 296.7240002441406,
+   "rr": 3.36,
    "better_entry": null,
-   "earn_days": 32,
+   "earn_days": 31,
    "filtered": [],
    "ok": [
     "move",
@@ -397,10 +397,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 132,
-    "bull_pct": 68,
-    "bear_pct": 10,
-    "change_pct": 1367
+    "n": 95,
+    "bull_pct": 57,
+    "bear_pct": 19,
+    "change_pct": 94
    }
   },
   {
@@ -442,54 +442,53 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 6,
-    "bull_pct": 17,
-    "bear_pct": 33,
-    "change_pct": 20
+    "n": 5,
+    "bull_pct": 80,
+    "bear_pct": 20,
+    "change_pct": -17
    }
   }
  ],
  "watch": [
   {
-   "ticker": "ARJO-B.ST",
-   "name": "Arjo B",
-   "market": "Sverige",
-   "sector": "Healthcare",
+   "ticker": "ETH-USD",
+   "name": "Ethereum",
+   "market": "Krypto",
+   "sector": "Krypto",
    "status": "SVAG_RR",
-   "type": "Rekyl i upptrend",
+   "type": "Studs i nedtrend",
    "stage": "Bekräftelse",
-   "quality": 68.0,
-   "expR": 0.03,
-   "close": 37.9,
-   "chg1d": 0.37,
-   "entry": 37.900001525878906,
+   "quality": 78.0,
+   "expR": -0.11,
+   "close": 1485.67,
+   "chg1d": -3.54,
+   "entry": 1485.6739501953125,
    "entry_mode": "close",
-   "invalid": 36.60209287174121,
-   "t1": 38.560001373291016,
-   "t2": 39.91162439316211,
-   "rr": 0.51,
-   "better_entry": 37.25472903892448,
-   "earn_days": 29,
+   "invalid": 1770.484800749405,
+   "t1": 1245.5218505859375,
+   "t2": 1051.323213994568,
+   "rr": 0.84,
+   "better_entry": 1595.4971506949157,
+   "earn_days": null,
    "filtered": [],
    "ok": [
     "ptrend",
     "rs",
     "ma",
+    "rsi2",
+    "dryup",
     "market",
     "weekly",
-    "sector",
-    "candle",
     "trigger"
    ],
    "missing": [
-    "rsi2",
-    "dryup",
-    "level"
+    "level",
+    "candle"
    ],
    "social_24h": {
-    "n": 0,
-    "bull_pct": null,
-    "bear_pct": null,
+    "n": 208,
+    "bull_pct": 42,
+    "bear_pct": 29,
     "change_pct": null
    }
   },
@@ -530,10 +529,53 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 137,
-    "bull_pct": 46,
-    "bear_pct": 21,
-    "change_pct": 879
+    "n": 166,
+    "bull_pct": 45,
+    "bear_pct": 27,
+    "change_pct": 493
+   }
+  },
+  {
+   "ticker": "ARJO-B.ST",
+   "name": "Arjo B",
+   "market": "Sverige",
+   "sector": "Healthcare",
+   "status": "SVAG_RR",
+   "type": "Rekyl i upptrend",
+   "stage": "Bildas",
+   "quality": 64.0,
+   "expR": 0.07,
+   "close": 37.9,
+   "chg1d": 0.0,
+   "entry": 37.900001525878906,
+   "entry_mode": "close",
+   "invalid": 36.854802523750976,
+   "t1": 38.560001373291016,
+   "t2": 39.940794330044916,
+   "rr": 0.63,
+   "better_entry": 37.42320214026432,
+   "earn_days": 28,
+   "filtered": [],
+   "ok": [
+    "ptrend",
+    "rs",
+    "ma",
+    "market",
+    "weekly",
+    "sector",
+    "candle"
+   ],
+   "missing": [
+    "rsi2",
+    "dryup",
+    "level",
+    "trigger"
+   ],
+   "social_24h": {
+    "n": 0,
+    "bull_pct": null,
+    "bear_pct": null,
+    "change_pct": null
    }
   },
   {
@@ -550,11 +592,11 @@
    "chg1d": 0.73,
    "entry": 46.900001525878906,
    "entry_mode": "close",
-   "invalid": 49.37709657091515,
+   "invalid": 49.37709657091521,
    "t1": 43.54999923706055,
-   "t2": 41.370887550567915,
+   "t2": 41.370887550567694,
    "rr": 1.35,
-   "better_entry": 47.43473079296361,
+   "better_entry": 47.43473079296365,
    "earn_days": 19,
    "filtered": [],
    "ok": [
@@ -573,95 +615,53 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 104,
-    "bull_pct": 36,
-    "bear_pct": 17,
-    "change_pct": 2500
+    "n": 115,
+    "bull_pct": 21,
+    "bear_pct": 15,
+    "change_pct": 858
    }
   },
   {
-   "ticker": "ETH-USD",
-   "name": "Ethereum",
-   "market": "Krypto",
-   "sector": "Krypto",
+   "ticker": "SAGA-B.ST",
+   "name": "Sagax B",
+   "market": "Sverige",
+   "sector": "Real Estate",
    "status": "SVAG_RR",
-   "type": "Studs i nedtrend",
-   "stage": "Bekräftelse",
-   "quality": 62.0,
-   "expR": -0.1,
-   "close": 1540.16,
-   "chg1d": -1.48,
-   "entry": 1540.157470703125,
-   "entry_mode": "close",
-   "invalid": 1786.8364814485778,
-   "t1": 1245.5218505859375,
-   "t2": 1048.9067548697512,
-   "rr": 1.19,
-   "better_entry": 1606.3982711610308,
-   "earn_days": null,
-   "filtered": [],
-   "ok": [
-    "ptrend",
-    "rs",
-    "rsi2",
-    "dryup",
-    "market",
-    "weekly",
-    "trigger"
-   ],
-   "missing": [
-    "ma",
-    "level",
-    "candle"
-   ],
-   "social_24h": {
-    "n": 203,
-    "bull_pct": 43,
-    "bear_pct": 35,
-    "change_pct": null
-   }
-  },
-  {
-   "ticker": "MS",
-   "name": "Morgan Stanley",
-   "market": "USA",
-   "sector": "Financial Services",
-   "status": "SVAG_RR",
-   "type": "Studs i nedtrend",
+   "type": "Rekyl i upptrend",
    "stage": "Bildas",
    "quality": 61.0,
-   "expR": -0.0,
-   "close": 168.4,
-   "chg1d": 0.11,
-   "entry": 168.39999389648438,
+   "expR": 0.03,
+   "close": 198.1,
+   "chg1d": -0.15,
+   "entry": 198.10000610351562,
    "entry_mode": "close",
-   "invalid": 179.82142790408474,
-   "t1": 158.0,
-   "t2": 150.236333,
-   "rr": 0.91,
-   "better_entry": 172.5476186027232,
-   "earn_days": 18,
+   "invalid": 193.85470691235824,
+   "t1": 202.39999389648438,
+   "t2": 209.78115404002014,
+   "rr": 1.01,
+   "better_entry": 196.70313590706692,
+   "earn_days": 37,
    "filtered": [],
    "ok": [
     "ptrend",
     "rs",
     "ma",
-    "rsi2",
+    "level",
     "market",
     "weekly",
     "sector"
    ],
    "missing": [
+    "rsi2",
     "dryup",
-    "level",
     "candle",
     "trigger"
    ],
    "social_24h": {
-    "n": 100,
-    "bull_pct": 40,
-    "bear_pct": 17,
-    "change_pct": 3233
+    "n": 0,
+    "bull_pct": null,
+    "bear_pct": null,
+    "change_pct": null
    }
   }
  ]
