@@ -1,81 +1,80 @@
-# Skannerns topp 10, 2026-12-23 06:34 UTC
+# Skannerns topp 10, 2026-12-24 06:48 UTC
 
 ## Setups
-1. **Costco (COST, USA, Consumer Defensive)**: Rekyl i upptrend, bekräftelse, kvalitet 62, historiskt -0.01 R.
-   Kurs 1030.56 (-1.0 %). Entry över 1031 (stängning), ogiltig 998.7, mål 1 1118, mål 2 1157, vinst/risk 2.76.
-   Uppfyllt: ptrend, rs, ma, level, weekly, sector, candle, trigger. Saknas: rsi2, dryup, market.
-   Rapport om 53 handelsdagar.
-   Sociala medier 24 h: 127 inlägg, 45 % positiva, 28 % negativa, +1311 % mot dygnet innan.
-2. **Nvidia (NVDA, USA, Technology)**: Studs i nedtrend, bildas, kvalitet 53, historiskt +0.01 R.
-   Kurs 141.44 (+0.2 %). Entry under 141.4 (stängning), ogiltig 150.5, mål 1 118.2, mål 2 99.91, vinst/risk 2.56.
+1. **Bitcoin (BTC-USD, Krypto, Krypto)**: Studs i nedtrend, bildas, kvalitet 57, historiskt -0.01 R.
+   Kurs 47983.5 (+6.7 %). Entry under 4.798e+04 (stängning), ogiltig 5.095e+04, mål 1 4.086e+04, mål 2 3.498e+04, vinst/risk 2.4.
+   Uppfyllt: ptrend, rs, ma, dryup, weekly. Saknas: rsi2, level, candle, trigger.
+   Sociala medier 24 h: 200 inlägg, 36 % positiva, 36 % negativa.
+2. **Nvidia (NVDA, USA, Technology)**: Studs i nedtrend, bildas, kvalitet 52, historiskt +0.01 R.
+   Kurs 140.81 (+4.4 %). Entry under 140.8 (stängning), ogiltig 150.4, mål 1 118.2, mål 2 100.3, vinst/risk 2.35.
    Uppfyllt: ptrend, rs, rsi2, market, weekly, sector. Saknas: ma, dryup, level, candle, trigger.
-   Rapport om 47 handelsdagar.
-   Sociala medier 24 h: 213 inlägg, 42 % positiva, 30 % negativa.
-3. **Thermo Fisher (TMO, USA, Healthcare)**: Möjlig topp, bildas, kvalitet 43, historiskt +0.12 R.
-   Kurs 721.57 (+1.3 %). Entry under 721.6 (stängning), ogiltig 736.4, mål 1 691.4, mål 2 664.3, vinst/risk 2.03.
+   Rapport om 45 handelsdagar.
+   Sociala medier 24 h: 212 inlägg, 49 % positiva, 19 % negativa.
+3. **Costco (COST, USA, Consumer Defensive)**: Rekyl i upptrend, bekräftelse, kvalitet 52, historiskt +0.02 R.
+   Kurs 1046.57 (-0.1 %). Entry över 1047 (stängning), ogiltig 1015, mål 1 1118, mål 2 1155, vinst/risk 2.26.
+   Uppfyllt: ptrend, rs, ma, weekly, sector, candle, trigger. Saknas: rsi2, dryup, level, market.
+   Rapport om 51 handelsdagar.
+   Sociala medier 24 h: 109 inlägg, 42 % positiva, 18 % negativa, +252 % mot dygnet innan.
+4. **RTX (RTX, USA, Industrials)**: Möjlig topp, bildas, kvalitet 49, historiskt +0.12 R.
+   Kurs 209.39 (+1.2 %). Entry under 209.4 (stängning), ogiltig 211.9, mål 1 203.1, mål 2 197.9, vinst/risk 2.52.
    Uppfyllt: move, level, osc, div, trap, market. Saknas: candle, vol, test, rs, weekly, sector, trigger.
-   Rapport om 28 handelsdagar.
-   Sociala medier 24 h: 8 inlägg, 12 % positiva, 50 % negativa, -33 % mot dygnet innan.
-4. **GE Aerospace (GE, USA, Industrials)**: Möjlig topp, bildas, kvalitet 40, historiskt +0.12 R.
-   Kurs 349.22 (+2.9 %). Entry under 349.2 (stängning), ogiltig 354.9, mål 1 332, mål 2 321.9, vinst/risk 3.03.
-   Uppfyllt: move, level, div, market, weekly. Saknas: osc, candle, vol, trap, test, rs, sector, trigger.
-   Rapport om 23 handelsdagar.
-   Sociala medier 24 h: 105 inlägg, 39 % positiva, 14 % negativa, +1212 % mot dygnet innan.
-5. **Cloudflare (NET, USA, Technology)**: Möjlig topp, bildas, kvalitet 47, historiskt +0.11 R.
-   Kurs 398.0 (+6.2 %). Entry under 398 (stängning), ogiltig 410.7, mål 1 368.9, mål 2 331.9, vinst/risk 2.3.
-   Uppfyllt: move, level, osc, div, candle, market, sector. Saknas: vol, trap, test, rs, weekly, trigger.
-   Rapport om 36 handelsdagar.
-   Sociala medier 24 h: 110 inlägg, 48 % positiva, 12 % negativa, +64 % mot dygnet innan.
-6. **Strategy (MSTR, USA, Technology)**: Möjlig botten, bekräftelse, kvalitet 50, historiskt +0.10 R.
-   Kurs 57.98 (-2.0 %). Entry över 57.98 (stängning), ogiltig 48.53, mål 1 90.3, mål 2 104.8, vinst/risk 3.42.
-   Uppfyllt: move, osc, div, test, market, weekly, trigger. Saknas: level, candle, vol, trap, rs, sector.
-   Rapport om 33 handelsdagar.
-   Sociala medier 24 h: 149 inlägg, 44 % positiva, 26 % negativa, +176 % mot dygnet innan.
-7. **Danaher (DHR, USA, Healthcare)**: Möjlig topp, bildas, kvalitet 42, historiskt +0.10 R.
-   Kurs 238.5 (+2.3 %). Entry under 238.5 (stängning), ogiltig 242.3, mål 1 229.5, mål 2 225.7, vinst/risk 2.34.
+   Rapport om 24 handelsdagar.
+   Sociala medier 24 h: 68 inlägg, 47 % positiva, 4 % negativa, +1033 % mot dygnet innan.
+5. **Disney (DIS, USA, Communication Services)**: Möjlig topp, bildas, kvalitet 42, historiskt +0.11 R.
+   Kurs 134.94 (+2.1 %). Entry under 134.9 (stängning), ogiltig 136.8, mål 1 120.5, mål 2 114.7, vinst/risk 7.62.
    Uppfyllt: move, level, osc, div, market, weekly. Saknas: candle, vol, trap, test, rs, sector, trigger.
-   Rapport om 27 handelsdagar.
-   Sociala medier 24 h: 11 inlägg, 36 % positiva, 18 % negativa, -8 % mot dygnet innan.
-8. **Holmen B (HOLM-B.ST, Sverige, Basic Materials)**: Möjlig botten, bekräftelse, kvalitet 48, historiskt +0.09 R.
-   Kurs 274.4 (+0.1 %). Entry över 274.4 (stängning), ogiltig 268.2, mål 1 295.1, mål 2 296.7, vinst/risk 3.36.
-   Uppfyllt: move, osc, div, vol, market, weekly, trigger. Saknas: level, candle, trap, test, rs, sector.
-   Rapport om 31 handelsdagar.
-9. **Netflix (NFLX, USA, Communication Services)**: Möjlig topp, bildas, kvalitet 67, historiskt +0.08 R.
-   Kurs 63.07 (+2.5 %). Entry under 63.07 (stängning), ogiltig 64.27, mål 1 56.56, mål 2 55.11, vinst/risk 5.4.
-   Uppfyllt: move, level, osc, div, vol, trap, rs, market, weekly. Saknas: candle, test, sector, trigger.
-   Rapport om 23 handelsdagar.
-   Sociala medier 24 h: 95 inlägg, 57 % positiva, 19 % negativa, +94 % mot dygnet innan.
-10. **Datadog (DDOG, USA, Technology)**: Möjlig topp, bildas, kvalitet 64, historiskt +0.08 R.
-   Kurs 204.14 (+0.5 %). Entry under 204.1 (stängning), ogiltig 214.9, mål 1 166.9, mål 2 146.4, vinst/risk 3.46.
-   Uppfyllt: move, level, osc, div, test, rs, market, weekly, sector. Saknas: candle, vol, trap, trigger.
-   Rapport om 38 handelsdagar.
-   Sociala medier 24 h: 5 inlägg, 80 % positiva, 20 % negativa, -17 % mot dygnet innan.
+   Rapport om 28 handelsdagar.
+   Sociala medier 24 h: 219 inlägg, 58 % positiva, 12 % negativa.
+6. **Wihlborgs (WIHL.ST, Sverige, Real Estate)**: Möjlig topp, bekräftelse, kvalitet 54, historiskt +0.10 R.
+   Kurs 84.2 (+1.9 %). Entry under 84.2 (stängning), ogiltig 85.46, mål 1 81.63, mål 2 79.9, vinst/risk 2.03.
+   Uppfyllt: move, level, osc, div, candle, test, weekly, trigger. Saknas: vol, trap, rs, market, sector.
+   Rapport om 40 handelsdagar.
+7. **Holmen B (HOLM-B.ST, Sverige, Basic Materials)**: Möjlig botten, bekräftelse, kvalitet 52, historiskt +0.10 R.
+   Kurs 276.0 (+0.6 %). Entry över 276 (stängning), ogiltig 268.3, mål 1 295.1, mål 2 295.8, vinst/risk 2.48.
+   Uppfyllt: move, osc, div, vol, test, market, weekly, trigger. Saknas: level, candle, trap, rs, sector.
+   Rapport om 30 handelsdagar.
+8. **Datadog (DDOG, USA, Technology)**: Möjlig topp, bekräftelse, kvalitet 81, historiskt +0.09 R.
+   Kurs 195.2 (-0.6 %). Entry under 195.2 (stängning), ogiltig 214.5, mål 1 146.4, mål 2 133.5, vinst/risk 2.53.
+   Uppfyllt: move, level, osc, div, trap, test, rs, market, weekly, sector, trigger. Saknas: candle, vol.
+   Rapport om 36 handelsdagar.
+   Sociala medier 24 h: 4 inlägg, 25 % positiva, 50 % negativa, -20 % mot dygnet innan.
+9. **Shopify (SHOP, USA, Technology)**: Möjlig topp, bekräftelse, kvalitet 53, historiskt +0.09 R.
+   Kurs 178.48 (+1.4 %). Entry under 178.5 (stängning), ogiltig 183.5, mål 1 157.7, mål 2 154.8, vinst/risk 4.18.
+   Uppfyllt: move, level, osc, div, market, weekly, sector, trigger. Saknas: candle, vol, trap, test, rs.
+   Rapport om 35 handelsdagar.
+   Sociala medier 24 h: 110 inlägg, 64 % positiva, 9 % negativa, +255 % mot dygnet innan.
+10. **Camurus (CAMX.ST, Sverige, Healthcare)**: Möjlig topp, bekräftelse, kvalitet 58, historiskt +0.08 R.
+   Kurs 829.5 (+1.2 %). Entry under 829.5 (stängning), ogiltig 865.2, mål 1 748.2, mål 2 701.6, vinst/risk 2.27.
+   Uppfyllt: move, level, osc, div, vol, trap, test, weekly, trigger. Saknas: candle, rs, market, sector.
+   Rapport om 37 handelsdagar.
 
 ## Bevaka (filtrerade eller för dålig vinst/risk just nu)
-1. **Ethereum (ETH-USD, Krypto, Krypto)**: Studs i nedtrend, bekräftelse, kvalitet 78, historiskt -0.11 R.
-   Kurs 1485.67 (-3.5 %). Entry under 1486 (stängning), ogiltig 1770, mål 1 1246, mål 2 1051, vinst/risk 0.84.
-   Bättre läge vid rekyl till 1595.
-   Uppfyllt: ptrend, rs, ma, rsi2, dryup, market, weekly, trigger. Saknas: level, candle.
-   Sociala medier 24 h: 208 inlägg, 42 % positiva, 29 % negativa.
-2. **Intel (INTC, USA, Technology)**: Studs i nedtrend, bildas, kvalitet 68, historiskt -0.01 R.
-   Kurs 59.2 (+0.7 %). Entry under 59.2 (stängning), ogiltig 69.51, mål 1 49.16, mål 2 41.86, vinst/risk 0.97.
-   Bättre läge vid rekyl till 62.72.
-   Uppfyllt: ptrend, rs, ma, rsi2, dryup, market, weekly, sector. Saknas: level, candle, trigger.
-   Rapport om 28 handelsdagar.
-   Sociala medier 24 h: 166 inlägg, 45 % positiva, 27 % negativa, +493 % mot dygnet innan.
-3. **Arjo B (ARJO-B.ST, Sverige, Healthcare)**: Rekyl i upptrend, bildas, kvalitet 64, historiskt +0.07 R.
-   Kurs 37.9 (+0.0 %). Entry över 37.9 (stängning), ogiltig 36.85, mål 1 38.56, mål 2 39.94, vinst/risk 0.63.
-   Bättre läge vid rekyl till 37.42.
-   Uppfyllt: ptrend, rs, ma, market, weekly, sector, candle. Saknas: rsi2, dryup, level, trigger.
-   Rapport om 28 handelsdagar.
-4. **Bank of America (BAC, USA, Financial Services)**: Studs i nedtrend, bildas, kvalitet 64, historiskt -0.00 R.
-   Kurs 46.9 (+0.7 %). Entry under 46.9 (stängning), ogiltig 49.38, mål 1 43.55, mål 2 41.37, vinst/risk 1.35.
-   Bättre läge vid rekyl till 47.43.
+1. **Uber (UBER, USA, Technology)**: Studs i nedtrend, bildas, kvalitet 63, historiskt -0.00 R.
+   Kurs 61.22 (+0.5 %). Entry under 61.22 (stängning), ogiltig 66.64, mål 1 56.13, mål 2 52.36, vinst/risk 0.94.
+   Bättre läge vid rekyl till 63.14.
    Uppfyllt: ptrend, rs, ma, rsi2, market, weekly, sector. Saknas: dryup, level, candle, trigger.
-   Rapport om 19 handelsdagar.
-   Sociala medier 24 h: 115 inlägg, 21 % positiva, 15 % negativa, +858 % mot dygnet innan.
-5. **Sagax B (SAGA-B.ST, Sverige, Real Estate)**: Rekyl i upptrend, bildas, kvalitet 61, historiskt +0.03 R.
-   Kurs 198.1 (-0.1 %). Entry över 198.1 (stängning), ogiltig 193.9, mål 1 202.4, mål 2 209.8, vinst/risk 1.01.
+   Rapport om 30 handelsdagar.
+   Sociala medier 24 h: 167 inlägg, 28 % positiva, 36 % negativa, +328 % mot dygnet innan.
+2. **Sagax B (SAGA-B.ST, Sverige, Real Estate)**: Rekyl i upptrend, bildas, kvalitet 61, historiskt +0.02 R.
+   Kurs 198.2 (+0.1 %). Entry över 198.2 (stängning), ogiltig 193.9, mål 1 202.4, mål 2 209.6, vinst/risk 0.98.
    Bättre läge vid rekyl till 196.7.
    Uppfyllt: ptrend, rs, ma, level, market, weekly, sector. Saknas: rsi2, dryup, candle, trigger.
-   Rapport om 37 handelsdagar.
+   Rapport om 36 handelsdagar.
+3. **Morgan Stanley (MS, USA, Financial Services)**: Studs i nedtrend, bildas, kvalitet 61, historiskt -0.00 R.
+   Kurs 167.72 (+0.3 %). Entry under 167.7 (stängning), ogiltig 178.9, mål 1 158, mål 2 150.2, vinst/risk 0.87.
+   Bättre läge vid rekyl till 171.9.
+   Uppfyllt: ptrend, rs, ma, rsi2, market, weekly, sector. Saknas: dryup, level, candle, trigger.
+   Rapport om 16 handelsdagar.
+   Sociala medier 24 h: 98 inlägg, 26 % positiva, 20 % negativa, +4800 % mot dygnet innan.
+4. **Bank of America (BAC, USA, Financial Services)**: Studs i nedtrend, bildas, kvalitet 59, historiskt +0.04 R.
+   Kurs 46.89 (+0.8 %). Entry under 46.89 (stängning), ogiltig 49.06, mål 1 43.55, mål 2 41.49, vinst/risk 1.54.
+   Bättre läge vid rekyl till 47.22.
+   Uppfyllt: ptrend, rs, rsi2, market, weekly, sector, candle. Saknas: ma, dryup, level, trigger.
+   Rapport om 17 handelsdagar.
+   Sociala medier 24 h: 106 inlägg, 19 % positiva, 16 % negativa, +562 % mot dygnet innan.
+5. **Boeing (BA, USA, Industrials)**: Studs i nedtrend, bildas, kvalitet 56, historiskt -0.05 R.
+   Kurs 161.19 (+0.1 %). Entry under 161.2 (stängning), ogiltig 172.2, mål 1 148, mål 2 138.7, vinst/risk 1.2.
+   Bättre läge vid rekyl till 164.1.
+   Uppfyllt: ptrend, rs, ma, rsi2, market, weekly. Saknas: dryup, level, sector, candle, trigger.
+   Rapport om 24 handelsdagar.
+   Sociala medier 24 h: 132 inlägg, 29 % positiva, 18 % negativa, +277 % mot dygnet innan.
