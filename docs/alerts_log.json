@@ -1,75 +1,5 @@
 [
 {
-"time": "2026-12-04 08:54",
-"ticker": "DOM.ST",
-"name": "Dometic",
-"kind": "NIVÅ NÅDD",
-"msg": "Dometic: nådde motståndet 24,98 (5 tidigare vändningar), nu 24,82. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "CAT",
-"name": "Caterpillar",
-"kind": "TRIGGER",
-"msg": "Caterpillar: sälj-trigger 585,46 passerad (nu 588,42). Ogiltig över 615,58, mål 1 508,11, vinst/risk 2,57."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "HD",
-"name": "Home Depot",
-"kind": "TRIGGER",
-"msg": "Home Depot: sälj-trigger 354,13 passerad (nu 358,87). Ogiltig över 368,15, mål 1 330,41, vinst/risk 1,69."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "VZ",
-"name": "Verizon",
-"kind": "OGILTIG",
-"msg": "Verizon: möjlig topp ogiltig, priset nådde 48,54 (nu 48,42)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "NOC",
-"name": "Northrop Grumman",
-"kind": "OGILTIG",
-"msg": "Northrop Grumman: möjlig topp ogiltig, priset nådde 574,08 (nu 584,49)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "RTX",
-"name": "RTX",
-"kind": "OGILTIG",
-"msg": "RTX: möjlig topp ogiltig, priset nådde 206,98 (nu 206,54)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "SBUX",
-"name": "Starbucks",
-"kind": "TRIGGER",
-"msg": "Starbucks: sälj-trigger 109,37 passerad (nu 110,25). Ogiltig över 113,51, mål 1 101,64, vinst/risk 1,87."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "PG",
-"name": "Procter & Gamble",
-"kind": "OGILTIG",
-"msg": "Procter & Gamble: möjlig topp ogiltig, priset nådde 175,99 (nu 175,97)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "MSFT",
-"name": "Microsoft",
-"kind": "OGILTIG",
-"msg": "Microsoft: möjlig botten ogiltig, priset nådde 460,29 (nu 450,76)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "NET",
-"name": "Cloudflare",
-"kind": "OGILTIG",
-"msg": "Cloudflare: möjlig topp ogiltig, priset nådde 348,60 (nu 366,91)."
-},
-{
 "time": "2026-12-04 17:37",
 "ticker": "BA",
 "name": "Boeing",
@@ -2098,5 +2028,75 @@
 "name": "Alfa Laval",
 "kind": "NIVÅ NÅDD",
 "msg": "Alfa Laval: nådde motståndet 546,64 (5 tidigare vändningar), nu 547,80. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "COST",
+"name": "Costco",
+"kind": "TRIGGER",
+"msg": "Costco: köp-trigger 1 053 passerad (nu 1 052). Ogiltig under 1 015, mål 1 1 118, vinst/risk 1,73."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "SHOP",
+"name": "Shopify",
+"kind": "OGILTIG",
+"msg": "Shopify: möjlig topp ogiltig, priset nådde 183,46 (nu 180,01)."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "V",
+"name": "Visa",
+"kind": "OGILTIG",
+"msg": "Visa: möjlig topp ogiltig, priset nådde 445,66 (nu 446,69)."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "ETH-USD",
+"name": "Ethereum",
+"kind": "BÄTTRE LÄGE",
+"msg": "Ethereum: rekyl till 1 587 (nu 1 539). Vinst/risk är nu cirka 2 mot mål 1 1 246, ogiltig 1 758."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "DHR",
+"name": "Danaher",
+"kind": "BÄTTRE LÄGE",
+"msg": "Danaher: rekyl till 238,42 (nu 239,38). Vinst/risk är nu cirka 2 mot mål 1 229,72, ogiltig 242,77."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "RBLX",
+"name": "Roblox",
+"kind": "BÄTTRE LÄGE",
+"msg": "Roblox: rekyl till 78,21 (nu 77,63). Vinst/risk är nu cirka 2 mot mål 1 71,65, ogiltig 81,49."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "TXN",
+"name": "Texas Instruments",
+"kind": "BÄTTRE LÄGE",
+"msg": "Texas Instruments: rekyl till 295,24 (nu 293,70). Vinst/risk är nu cirka 2 mot mål 1 271,63, ogiltig 307,05."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "AVGO",
+"name": "Broadcom",
+"kind": "BÄTTRE LÄGE",
+"msg": "Broadcom: rekyl till 400,73 (nu 398,35). Vinst/risk är nu cirka 2 mot mål 1 377,68, ogiltig 412,26."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "AAPL",
+"name": "Apple",
+"kind": "NIVÅ NÅDD",
+"msg": "Apple: nådde motståndet 345,66 (3 tidigare vändningar), nu 345,74. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-24 20:25",
+"ticker": "PYPL",
+"name": "PayPal",
+"kind": "NIVÅ NÅDD",
+"msg": "PayPal: nådde motståndet 57,60 (3 tidigare vändningar), nu 57,20. Kolla om en vändning bildas."
 }
 ]
