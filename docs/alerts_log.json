@@ -1,13 +1,6 @@
 [
 {
 "time": "2026-12-04 17:37",
-"ticker": "BA",
-"name": "Boeing",
-"kind": "BÄTTRE LÄGE",
-"msg": "Boeing: rekyl till 173,15 (nu 171,68). Vinst/risk är nu cirka 2 mot mål 1 155,56, ogiltig 181,94."
-},
-{
-"time": "2026-12-04 17:37",
 "ticker": "SPGI",
 "name": "S&P Global",
 "kind": "BÄTTRE LÄGE",
@@ -2098,5 +2091,12 @@
 "name": "PayPal",
 "kind": "NIVÅ NÅDD",
 "msg": "PayPal: nådde motståndet 57,60 (3 tidigare vändningar), nu 57,20. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-25 14:28",
+"ticker": "BTC-USD",
+"name": "Bitcoin",
+"kind": "BÄTTRE LÄGE",
+"msg": "Bitcoin: rekyl till 47 568 (nu 49 630). Vinst/risk är nu cirka 2 mot mål 1 40 864, ogiltig 50 920."
 }
 ]
