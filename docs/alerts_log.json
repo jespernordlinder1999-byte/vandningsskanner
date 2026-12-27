@@ -1,13 +1,6 @@
 [
 {
 "time": "2026-12-04 17:37",
-"ticker": "SPGI",
-"name": "S&P Global",
-"kind": "BÄTTRE LÄGE",
-"msg": "S&P Global: rekyl till 463,71 (nu 471,38). Vinst/risk är nu cirka 2 mot mål 1 484,95, ogiltig 453,09."
-},
-{
-"time": "2026-12-04 17:37",
 "ticker": "LRCX",
 "name": "Lam Research",
 "kind": "BÄTTRE LÄGE",
@@ -2098,5 +2091,12 @@
 "name": "Bitcoin",
 "kind": "BÄTTRE LÄGE",
 "msg": "Bitcoin: rekyl till 47 568 (nu 49 630). Vinst/risk är nu cirka 2 mot mål 1 40 864, ogiltig 50 920."
+},
+{
+"time": "2026-12-27 10:08",
+"ticker": "ETH-USD",
+"name": "Ethereum",
+"kind": "TRIGGER",
+"msg": "Ethereum: sälj-trigger 1 553 passerad (nu 1 589). Ogiltig över 1 671, mål 1 1 246, vinst/risk 2,62."
 }
 ]
