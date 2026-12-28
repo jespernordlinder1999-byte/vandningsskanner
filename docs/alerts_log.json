@@ -1,111 +1,6 @@
 [
 {
 "time": "2026-12-04 17:37",
-"ticker": "LRCX",
-"name": "Lam Research",
-"kind": "BÄTTRE LÄGE",
-"msg": "Lam Research: rekyl till 201,23 (nu 199,26). Vinst/risk är nu cirka 2 mot mål 1 171,26, ogiltig 216,22."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "AMAT",
-"name": "Applied Materials",
-"kind": "BÄTTRE LÄGE",
-"msg": "Applied Materials: rekyl till 335,72 (nu 324,58). Vinst/risk är nu cirka 2 mot mål 1 289,47, ogiltig 358,85."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "ARM",
-"name": "Arm Holdings",
-"kind": "BÄTTRE LÄGE",
-"msg": "Arm Holdings: rekyl till 174,34 (nu 162,53). Vinst/risk är nu cirka 2 mot mål 1 143,55, ogiltig 189,73."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "IONQ",
-"name": "IonQ",
-"kind": "OGILTIG",
-"msg": "IonQ: studs i nedtrend ogiltig, priset nådde 34,29 (nu 35,56)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "BRK-B",
-"name": "Berkshire Hathaway",
-"kind": "BÄTTRE LÄGE",
-"msg": "Berkshire Hathaway: rekyl till 574,12 (nu 579,89). Vinst/risk är nu cirka 2 mot mål 1 596,92, ogiltig 562,72."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "LLY",
-"name": "Eli Lilly",
-"kind": "BÄTTRE LÄGE",
-"msg": "Eli Lilly: rekyl till 1 393 (nu 1 429). Vinst/risk är nu cirka 2 mot mål 1 1 475, ogiltig 1 352."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "LOW",
-"name": "Lowe's",
-"kind": "OGILTIG",
-"msg": "Lowe's: möjlig topp ogiltig, priset nådde 242,44 (nu 240,97)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "COST",
-"name": "Costco",
-"kind": "OGILTIG",
-"msg": "Costco: möjlig topp ogiltig, priset nådde 1 110 (nu 1 110)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "MCD",
-"name": "McDonald's",
-"kind": "BÄTTRE LÄGE",
-"msg": "McDonald's: rekyl till 280,86 (nu 284,25). Vinst/risk är nu cirka 2 mot mål 1 267,34, ogiltig 287,62."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "META",
-"name": "Meta",
-"kind": "BÄTTRE LÄGE",
-"msg": "Meta: rekyl till 648,14 (nu 632,05). Vinst/risk är nu cirka 2 mot mål 1 608,64, ogiltig 667,89."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "MDB",
-"name": "MongoDB",
-"kind": "OGILTIG",
-"msg": "MongoDB: möjlig botten ogiltig, priset nådde 258,64 (nu 261,29)."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "IBM",
-"name": "IBM",
-"kind": "NIVÅ NÅDD",
-"msg": "IBM: nådde motståndet 252,70 (4 tidigare vändningar), nu 275,10. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "PFE",
-"name": "Pfizer",
-"kind": "NIVÅ NÅDD",
-"msg": "Pfizer: nådde motståndet 28,67 (4 tidigare vändningar), nu 28,85. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "MRK",
-"name": "Merck",
-"kind": "NIVÅ NÅDD",
-"msg": "Merck: nådde motståndet 143,34 (3 tidigare vändningar), nu 145,73. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-04 17:37",
-"ticker": "AMD",
-"name": "AMD",
-"kind": "NIVÅ NÅDD",
-"msg": "AMD: nådde stödet 449,34 (7 tidigare vändningar), nu 449,38. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-04 17:37",
 "ticker": "GOOGL",
 "name": "Alphabet",
 "kind": "NIVÅ NÅDD",
@@ -2098,5 +1993,110 @@
 "name": "Ethereum",
 "kind": "TRIGGER",
 "msg": "Ethereum: sälj-trigger 1 553 passerad (nu 1 589). Ogiltig över 1 671, mål 1 1 246, vinst/risk 2,62."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "COIN",
+"name": "Coinbase",
+"kind": "TRIGGER",
+"msg": "Coinbase: sälj-trigger 98,93 passerad (nu 97,70). Ogiltig över 106,30, mål 1 84,70, vinst/risk 1,93."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "COST",
+"name": "Costco",
+"kind": "TRIGGER",
+"msg": "Costco: köp-trigger 1 053 passerad (nu 1 055). Ogiltig under 1 027, mål 1 1 118, vinst/risk 2,5."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "NVDA",
+"name": "Nvidia",
+"kind": "TRIGGER",
+"msg": "Nvidia: sälj-trigger 139,71 passerad (nu 140,20). Ogiltig över 147,86, mål 1 118,25, vinst/risk 2,63."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "SHOP",
+"name": "Shopify",
+"kind": "TRIGGER",
+"msg": "Shopify: sälj-trigger 178,34 passerad (nu 174,63). Ogiltig över 188,72, mål 1 157,68, vinst/risk 1,99."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "PANW",
+"name": "Palo Alto Networks",
+"kind": "TRIGGER",
+"msg": "Palo Alto Networks: sälj-trigger 496,35 passerad (nu 499,12). Ogiltig över 518,06, mål 1 426,41, vinst/risk 3,22."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "AVGO",
+"name": "Broadcom",
+"kind": "TRIGGER",
+"msg": "Broadcom: sälj-trigger 395,97 passerad (nu 398,13). Ogiltig över 411,77, mål 1 369,36, vinst/risk 1,68."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "NFLX",
+"name": "Netflix",
+"kind": "TRIGGER",
+"msg": "Netflix: sälj-trigger 64,78 passerad (nu 64,83). Ogiltig över 66,68, mål 1 62,39, vinst/risk 1,26."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "ISRG",
+"name": "Intuitive Surgical",
+"kind": "TRIGGER",
+"msg": "Intuitive Surgical: sälj-trigger 435,83 passerad (nu 439,50). Ogiltig över 446,11, mål 1 417,12, vinst/risk 1,82."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "LOW",
+"name": "Lowe's",
+"kind": "NIVÅ NÅDD",
+"msg": "Lowe's: nådde stödet 219,30 (4 tidigare vändningar), nu 219,49. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "PFE",
+"name": "Pfizer",
+"kind": "NIVÅ NÅDD",
+"msg": "Pfizer: nådde stödet 26,60 (6 tidigare vändningar), nu 26,75. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "LMT",
+"name": "Lockheed Martin",
+"kind": "NIVÅ NÅDD",
+"msg": "Lockheed Martin: nådde motståndet 628,76 (3 tidigare vändningar), nu 625,40. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "IONQ",
+"name": "IonQ",
+"kind": "NIVÅ NÅDD",
+"msg": "IonQ: nådde stödet 30,06 (3 tidigare vändningar), nu 29,39. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "CMCSA",
+"name": "Comcast",
+"kind": "NIVÅ NÅDD",
+"msg": "Comcast: nådde motståndet 27,64 (3 tidigare vändningar), nu 27,67. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "SBUX",
+"name": "Starbucks",
+"kind": "NIVÅ NÅDD",
+"msg": "Starbucks: nådde motståndet 107,57 (4 tidigare vändningar), nu 107,95. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-28 17:26",
+"ticker": "WMT",
+"name": "Walmart",
+"kind": "NIVÅ NÅDD",
+"msg": "Walmart: nådde motståndet 125,69 (3 tidigare vändningar), nu 124,39. Kolla om en vändning bildas."
 }
 ]
