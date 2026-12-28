@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 06:26 UTC",
+ "generated": "2026-12-28 07:25 UTC",
  "demo": false,
  "setups": [
   {
@@ -39,10 +39,52 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 141,
-    "bull_pct": 46,
-    "bear_pct": 32,
-    "change_pct": 207
+    "n": 151,
+    "bull_pct": 48,
+    "bear_pct": 28,
+    "change_pct": 236
+   }
+  },
+  {
+   "ticker": "ETH-USD",
+   "name": "Ethereum",
+   "market": "Krypto",
+   "sector": "Krypto",
+   "status": "SETUP",
+   "type": "Studs i nedtrend",
+   "stage": "Bildas",
+   "quality": 53.0,
+   "expR": 0.0,
+   "close": 1578.08,
+   "chg1d": -0.61,
+   "entry": 1578.08056640625,
+   "entry_mode": "close",
+   "invalid": 1694.7650301544666,
+   "t1": 1245.5218505859375,
+   "t2": 1064.7283705930718,
+   "rr": 2.85,
+   "better_entry": null,
+   "earn_days": null,
+   "filtered": [],
+   "ok": [
+    "ptrend",
+    "rs",
+    "ma",
+    "dryup",
+    "market",
+    "weekly"
+   ],
+   "missing": [
+    "rsi2",
+    "level",
+    "candle",
+    "trigger"
+   ],
+   "social_24h": {
+    "n": 195,
+    "bull_pct": 43,
+    "bear_pct": 29,
+    "change_pct": null
    }
   },
   {
@@ -61,7 +103,7 @@
    "entry_mode": "close",
    "invalid": 1027.4568982065887,
    "t1": 1118.449951171875,
-   "t2": 1153.5290624470824,
+   "t2": 1153.5290624470827,
    "rr": 2.74,
    "better_entry": null,
    "earn_days": 50,
@@ -82,10 +124,10 @@
     "candle"
    ],
    "social_24h": {
-    "n": 84,
-    "bull_pct": 39,
-    "bear_pct": 27,
-    "change_pct": 2700
+    "n": 103,
+    "bull_pct": 44,
+    "bear_pct": 30,
+    "change_pct": 2475
    }
   },
   {
@@ -97,14 +139,14 @@
    "type": "Studs i nedtrend",
    "stage": "Bildas",
    "quality": 43.0,
-   "expR": 0.04,
+   "expR": 0.05,
    "close": 141.83,
    "chg1d": 0.72,
    "entry": 141.8300018310547,
    "entry_mode": "close",
-   "invalid": 147.8617768123365,
+   "invalid": 147.86177681232823,
    "t1": 118.25,
-   "t2": 101.08292204752898,
+   "t2": 101.08292204756209,
    "rr": 3.91,
    "better_entry": null,
    "earn_days": 44,
@@ -125,10 +167,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 205,
-    "bull_pct": 48,
-    "bear_pct": 19,
-    "change_pct": 1764
+    "n": 213,
+    "bull_pct": 42,
+    "bear_pct": 29,
+    "change_pct": null
    }
   },
   {
@@ -235,8 +277,8 @@
    "chg1d": 0.95,
    "entry": 211.3800048828125,
    "entry_mode": "close",
-   "invalid": 213.60283692975858,
-   "t1": 203.077119,
+   "invalid": 213.60283692975872,
+   "t1": 203.077117,
    "t2": 198.44158752441408,
    "rr": 3.74,
    "better_entry": null,
@@ -260,10 +302,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 96,
-    "bull_pct": 42,
-    "bear_pct": 11,
-    "change_pct": 2300
+    "n": 97,
+    "bull_pct": 26,
+    "bear_pct": 7,
+    "change_pct": 1286
    }
   },
   {
@@ -280,9 +322,9 @@
    "chg1d": 1.2,
    "entry": 239.49000549316406,
    "entry_mode": "close",
-   "invalid": 242.679389190253,
+   "invalid": 242.67938918549447,
    "t1": 230.02248992919922,
-   "t2": 227.072624,
+   "t2": 227.072625,
    "rr": 2.97,
    "better_entry": null,
    "earn_days": 24,
@@ -305,10 +347,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 3,
-    "bull_pct": 33,
+    "n": 4,
+    "bull_pct": 25,
     "bear_pct": 0,
-    "change_pct": -62
+    "change_pct": 33
    }
   },
   {
@@ -400,51 +442,6 @@
     "bear_pct": null,
     "change_pct": null
    }
-  },
-  {
-   "ticker": "LIFCO-B.ST",
-   "name": "Lifco B",
-   "market": "Sverige",
-   "sector": "Industrials",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bildas",
-   "quality": 47.0,
-   "expR": 0.11,
-   "close": 314.0,
-   "chg1d": 0.96,
-   "entry": 314.0,
-   "entry_mode": "close",
-   "invalid": 316.70052370273254,
-   "t1": 305.088161,
-   "t2": 297.899994,
-   "rr": 3.3,
-   "better_entry": null,
-   "earn_days": 27,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "market",
-    "weekly"
-   ],
-   "missing": [
-    "candle",
-    "vol",
-    "trap",
-    "test",
-    "rs",
-    "sector",
-    "trigger"
-   ],
-   "social_24h": {
-    "n": 0,
-    "bull_pct": null,
-    "bear_pct": null,
-    "change_pct": null
-   }
   }
  ],
  "watch": [
@@ -462,11 +459,11 @@
    "chg1d": 0.78,
    "entry": 176.49000549316406,
    "entry_mode": "close",
-   "invalid": 172.31258113847795,
+   "invalid": 172.31258113869973,
    "t1": 178.24000549316406,
-   "t2": 183.30968826347103,
+   "t2": 183.30968826258388,
    "rr": 0.42,
-   "better_entry": 174.28838925670667,
+   "better_entry": 174.28838925685451,
    "earn_days": 21,
    "filtered": [],
    "ok": [
@@ -485,10 +482,10 @@
     "candle"
    ],
    "social_24h": {
-    "n": 95,
-    "bull_pct": 41,
-    "bear_pct": 18,
-    "change_pct": 9400
+    "n": 97,
+    "bull_pct": 30,
+    "bear_pct": 24,
+    "change_pct": null
    }
   },
   {
@@ -528,10 +525,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 108,
-    "bull_pct": 18,
-    "bear_pct": 31,
-    "change_pct": 671
+    "n": 115,
+    "bull_pct": 17,
+    "bear_pct": 49,
+    "change_pct": 1178
    }
   },
   {
@@ -571,10 +568,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 98,
-    "bull_pct": 27,
-    "bear_pct": 17,
-    "change_pct": 880
+    "n": 106,
+    "bull_pct": 25,
+    "bear_pct": 16,
+    "change_pct": 1414
    }
   },
   {
@@ -591,11 +588,11 @@
    "chg1d": 0.95,
    "entry": 42.31999969482422,
    "entry_mode": "close",
-   "invalid": 41.17789363421946,
+   "invalid": 41.17789363422051,
    "t1": 43.119998931884766,
    "t2": 45.15521,
    "rr": 0.7,
-   "better_entry": 41.82526206677456,
+   "better_entry": 41.82526206677526,
    "earn_days": 32,
    "filtered": [],
    "ok": [
@@ -621,43 +618,45 @@
    }
   },
   {
-   "ticker": "BTC-USD",
-   "name": "Bitcoin",
-   "market": "Krypto",
-   "sector": "Krypto",
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "market": "USA",
+   "sector": "Financial Services",
    "status": "SVAG_RR",
    "type": "Studs i nedtrend",
    "stage": "Bildas",
    "quality": 40.0,
-   "expR": 0.0,
-   "close": 49856.1,
-   "chg1d": 1.36,
-   "entry": 49856.12890625,
+   "expR": 0.05,
+   "close": 168.66,
+   "chg1d": 0.56,
+   "entry": 168.66000366210938,
    "entry_mode": "close",
-   "invalid": 57999.8541468615,
-   "t1": 40863.9296875,
-   "t2": 35282.999975054,
-   "rr": 1.1,
-   "better_entry": 52287.87932707433,
-   "earn_days": null,
+   "invalid": 178.5421216935317,
+   "t1": 158.0,
+   "t2": 150.236333,
+   "rr": 1.08,
+   "better_entry": 171.69474779568782,
+   "earn_days": 15,
    "filtered": [],
    "ok": [
     "ptrend",
     "rs",
-    "dryup",
-    "weekly"
+    "ma",
+    "weekly",
+    "sector"
    ],
    "missing": [
-    "ma",
     "rsi2",
+    "dryup",
     "level",
+    "market",
     "candle",
     "trigger"
    ],
    "social_24h": {
-    "n": 203,
-    "bull_pct": 34,
-    "bear_pct": 38,
+    "n": 97,
+    "bull_pct": 30,
+    "bear_pct": 18,
     "change_pct": null
    }
   }
