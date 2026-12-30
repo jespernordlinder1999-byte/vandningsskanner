@@ -1,83 +1,6 @@
 [
 {
 "time": "2026-12-16 17:42",
-"ticker": "MA",
-"name": "Mastercard",
-"kind": "BÄTTRE LÄGE",
-"msg": "Mastercard: rekyl till 647,87 (nu 646,39). Vinst/risk är nu cirka 2 mot mål 1 682,16, ogiltig 630,72."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "META",
-"name": "Meta",
-"kind": "BÄTTRE LÄGE",
-"msg": "Meta: rekyl till 676,11 (nu 667,70). Vinst/risk är nu cirka 2 mot mål 1 616,46, ogiltig 705,94."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "MU",
-"name": "Micron",
-"kind": "BÄTTRE LÄGE",
-"msg": "Micron: rekyl till 775,87 (nu 784,74). Vinst/risk är nu cirka 2 mot mål 1 651,96, ogiltig 837,82."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "MCD",
-"name": "McDonald's",
-"kind": "BÄTTRE LÄGE",
-"msg": "McDonald's: rekyl till 288,12 (nu 282,07). Vinst/risk är nu cirka 2 mot mål 1 281,37, ogiltig 291,49."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "MDB",
-"name": "MongoDB",
-"kind": "BÄTTRE LÄGE",
-"msg": "MongoDB: rekyl till 256,76 (nu 257,57). Vinst/risk är nu cirka 2 mot mål 1 287,43, ogiltig 241,43."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "SBUX",
-"name": "Starbucks",
-"kind": "OGILTIG",
-"msg": "Starbucks: möjlig botten ogiltig, priset nådde 101,15 (nu 102,01)."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "ISRG",
-"name": "Intuitive Surgical",
-"kind": "BÄTTRE LÄGE",
-"msg": "Intuitive Surgical: rekyl till 401,68 (nu 409,41). Vinst/risk är nu cirka 2 mot mål 1 430,12, ogiltig 387,46."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "RBLX",
-"name": "Roblox",
-"kind": "BÄTTRE LÄGE",
-"msg": "Roblox: rekyl till 70,70 (nu 69,21). Vinst/risk är nu cirka 2 mot mål 1 59,72, ogiltig 76,19."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "WMT",
-"name": "Walmart",
-"kind": "OGILTIG",
-"msg": "Walmart: möjlig botten ogiltig, priset nådde 120,67 (nu 120,43)."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "CMCSA",
-"name": "Comcast",
-"kind": "NIVÅ NÅDD",
-"msg": "Comcast: nådde motståndet 26,11 (5 tidigare vändningar), nu 25,22. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-16 17:42",
-"ticker": "LOW",
-"name": "Lowe's",
-"kind": "NIVÅ NÅDD",
-"msg": "Lowe's: nådde stödet 224,73 (4 tidigare vändningar), nu 217,12. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-16 17:42",
 "ticker": "DE",
 "name": "Deere",
 "kind": "NIVÅ NÅDD",
@@ -2098,5 +2021,82 @@
 "name": "Abbott",
 "kind": "NIVÅ NÅDD",
 "msg": "Abbott: nådde motståndet 109,16 (4 tidigare vändningar), nu 111,76. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "DHR",
+"name": "Danaher",
+"kind": "TRIGGER",
+"msg": "Danaher: sälj-trigger 238,00 passerad (nu 237,22). Ogiltig över 242,59, mål 1 230,40, vinst/risk 1,66."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "TMO",
+"name": "Thermo Fisher",
+"kind": "TRIGGER",
+"msg": "Thermo Fisher: sälj-trigger 722,95 passerad (nu 724,44). Ogiltig över 738,30, mål 1 696,26, vinst/risk 1,74."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "DIS",
+"name": "Disney",
+"kind": "TRIGGER",
+"msg": "Disney: sälj-trigger 134,83 passerad (nu 134,84). Ogiltig över 137,89, mål 1 122,04, vinst/risk 4,18."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "RBLX",
+"name": "Roblox",
+"kind": "TRIGGER",
+"msg": "Roblox: sälj-trigger 77,97 passerad (nu 79,06). Ogiltig över 81,40, mål 1 71,65, vinst/risk 1,84."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "MA",
+"name": "Mastercard",
+"kind": "TRIGGER",
+"msg": "Mastercard: sälj-trigger 681,17 passerad (nu 676,36). Ogiltig över 691,54, mål 1 651,81, vinst/risk 2,83."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "PG",
+"name": "Procter & Gamble",
+"kind": "BÄTTRE LÄGE",
+"msg": "Procter & Gamble: rekyl till 174,78 (nu 173,97). Vinst/risk är nu cirka 2 mot mål 1 178,24, ogiltig 173,05."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "CRM",
+"name": "Salesforce",
+"kind": "BÄTTRE LÄGE",
+"msg": "Salesforce: rekyl till 154,03 (nu 153,01). Vinst/risk är nu cirka 2 mot mål 1 162,76, ogiltig 149,66."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "XYZ",
+"name": "Block",
+"kind": "NIVÅ NÅDD",
+"msg": "Block: nådde stödet 71,90 (3 tidigare vändningar), nu 72,57. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "AMAT",
+"name": "Applied Materials",
+"kind": "NIVÅ NÅDD",
+"msg": "Applied Materials: nådde stödet 288,49 (3 tidigare vändningar), nu 291,10. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "HOOD",
+"name": "Robinhood",
+"kind": "NIVÅ NÅDD",
+"msg": "Robinhood: nådde stödet 69,86 (3 tidigare vändningar), nu 70,29. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-30 20:59",
+"ticker": "HD",
+"name": "Home Depot",
+"kind": "NIVÅ NÅDD",
+"msg": "Home Depot: nådde stödet 325,90 (4 tidigare vändningar), nu 324,46. Kolla om en vändning bildas."
 }
 ]
