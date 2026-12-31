@@ -1,13 +1,6 @@
 [
 {
 "time": "2026-12-16 17:42",
-"ticker": "DE",
-"name": "Deere",
-"kind": "NIVÅ NÅDD",
-"msg": "Deere: nådde stödet 621,45 (4 tidigare vändningar), nu 609,57. Kolla om en vändning bildas."
-},
-{
-"time": "2026-12-16 17:42",
 "ticker": "ABT",
 "name": "Abbott",
 "kind": "NIVÅ NÅDD",
@@ -2098,5 +2091,12 @@
 "name": "Home Depot",
 "kind": "NIVÅ NÅDD",
 "msg": "Home Depot: nådde stödet 325,90 (4 tidigare vändningar), nu 324,46. Kolla om en vändning bildas."
+},
+{
+"time": "2026-12-31 01:33",
+"ticker": "BTC-USD",
+"name": "Bitcoin",
+"kind": "BÄTTRE LÄGE",
+"msg": "Bitcoin: rekyl till 51 155 (nu 51 086). Vinst/risk är nu cirka 2 mot mål 1 40 864, ogiltig 56 300."
 }
 ]
