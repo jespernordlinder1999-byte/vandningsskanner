@@ -1,13 +1,6 @@
 [
 {
 "time": "2026-12-17 13:55",
-"ticker": "NIBE-B.ST",
-"name": "Nibe B",
-"kind": "BÄTTRE LÄGE",
-"msg": "Nibe B: rekyl till 42,50 (nu 42,06). Vinst/risk är nu cirka 2 mot mål 1 43,90, ogiltig 41,80."
-},
-{
-"time": "2026-12-17 13:55",
 "ticker": "PEAB-B.ST",
 "name": "Peab B",
 "kind": "OGILTIG",
@@ -2098,5 +2091,12 @@
 "name": "Lowe's",
 "kind": "NIVÅ NÅDD",
 "msg": "Lowe's: nådde stödet 211,00 (3 tidigare vändningar), nu 211,74. Kolla om en vändning bildas."
+},
+{
+"time": "2027-01-01 15:30",
+"ticker": "BTC-USD",
+"name": "Bitcoin",
+"kind": "TRIGGER",
+"msg": "Bitcoin: sälj-trigger 48 819 passerad (nu 48 910). Ogiltig över 52 871, mål 1 40 864, vinst/risk 1,96."
 }
 ]
