@@ -1,13 +1,6 @@
 [
 {
 "time": "2026-12-17 13:55",
-"ticker": "PEAB-B.ST",
-"name": "Peab B",
-"kind": "OGILTIG",
-"msg": "Peab B: möjlig topp ogiltig, priset nådde 102,50 (nu 103,20)."
-},
-{
-"time": "2026-12-17 13:55",
 "ticker": "STOR-B.ST",
 "name": "Storskogen B",
 "kind": "NIVÅ NÅDD",
@@ -2098,5 +2091,12 @@
 "name": "Bitcoin",
 "kind": "TRIGGER",
 "msg": "Bitcoin: sälj-trigger 48 819 passerad (nu 48 910). Ogiltig över 52 871, mål 1 40 864, vinst/risk 1,96."
+},
+{
+"time": "2027-01-01 21:54",
+"ticker": "ETH-USD",
+"name": "Ethereum",
+"kind": "TRIGGER",
+"msg": "Ethereum: sälj-trigger 1 574 passerad (nu 1 568). Ogiltig över 1 697, mål 1 1 246, vinst/risk 2,68."
 }
 ]
