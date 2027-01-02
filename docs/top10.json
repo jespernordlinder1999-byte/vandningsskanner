@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 07:38 UTC",
+ "generated": "2027-01-02 07:07 UTC",
  "demo": false,
  "setups": [
   {
@@ -11,7 +11,7 @@
    "type": "Studs i nedtrend",
    "stage": "Bildas",
    "quality": 75.0,
-   "expR": -0.02,
+   "expR": -0.01,
    "close": 81.63,
    "chg1d": 0.75,
    "entry": 81.62999725341797,
@@ -39,10 +39,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 170,
-    "bull_pct": 57,
-    "bear_pct": 18,
-    "change_pct": 305
+    "n": 107,
+    "bull_pct": 50,
+    "bear_pct": 23,
+    "change_pct": 45
    }
   },
   {
@@ -80,51 +80,6 @@
     "level",
     "market",
     "trigger"
-   ],
-   "social_24h": {
-    "n": 0,
-    "bull_pct": null,
-    "bear_pct": null,
-    "change_pct": null
-   }
-  },
-  {
-   "ticker": "VITR.ST",
-   "name": "Vitrolife",
-   "market": "Sverige",
-   "sector": "Healthcare",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bekräftelse",
-   "quality": 49.0,
-   "expR": 0.13,
-   "close": 134.8,
-   "chg1d": -1.46,
-   "entry": 134.8000030517578,
-   "entry_mode": "close",
-   "invalid": 139.21025434203125,
-   "t1": 119.93300018310546,
-   "t2": 110.699999,
-   "rr": 3.37,
-   "better_entry": null,
-   "earn_days": 21,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "market",
-    "weekly",
-    "trigger"
-   ],
-   "missing": [
-    "candle",
-    "vol",
-    "trap",
-    "test",
-    "rs",
-    "sector"
    ],
    "social_24h": {
     "n": 0,
@@ -179,6 +134,51 @@
    }
   },
   {
+   "ticker": "VITR.ST",
+   "name": "Vitrolife",
+   "market": "Sverige",
+   "sector": "Healthcare",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bekräftelse",
+   "quality": 49.0,
+   "expR": 0.12,
+   "close": 134.8,
+   "chg1d": -1.46,
+   "entry": 134.8000030517578,
+   "entry_mode": "close",
+   "invalid": 139.21025434203125,
+   "t1": 119.93300018310546,
+   "t2": 110.699999,
+   "rr": 3.37,
+   "better_entry": null,
+   "earn_days": 21,
+   "filtered": [],
+   "ok": [
+    "move",
+    "level",
+    "osc",
+    "div",
+    "market",
+    "weekly",
+    "trigger"
+   ],
+   "missing": [
+    "candle",
+    "vol",
+    "trap",
+    "test",
+    "rs",
+    "sector"
+   ],
+   "social_24h": {
+    "n": 0,
+    "bull_pct": null,
+    "bear_pct": null,
+    "change_pct": null
+   }
+  },
+  {
    "ticker": "ETH-USD",
    "name": "Ethereum",
    "market": "Krypto",
@@ -216,100 +216,10 @@
     "test"
    ],
    "social_24h": {
-    "n": 212,
-    "bull_pct": 39,
-    "bear_pct": 34,
+    "n": 217,
+    "bull_pct": 30,
+    "bear_pct": 47,
     "change_pct": null
-   }
-  },
-  {
-   "ticker": "CAMX.ST",
-   "name": "Camurus",
-   "market": "Sverige",
-   "sector": "Healthcare",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bildas",
-   "quality": 65.0,
-   "expR": 0.11,
-   "close": 847.5,
-   "chg1d": -0.76,
-   "entry": 847.5,
-   "entry_mode": "close",
-   "invalid": 869.5941437874548,
-   "t1": 764.68,
-   "t2": 701.625,
-   "rr": 3.75,
-   "better_entry": null,
-   "earn_days": 31,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "candle",
-    "trap",
-    "market",
-    "weekly"
-   ],
-   "missing": [
-    "vol",
-    "test",
-    "rs",
-    "sector",
-    "trigger"
-   ],
-   "social_24h": {
-    "n": 0,
-    "bull_pct": null,
-    "bear_pct": null,
-    "change_pct": null
-   }
-  },
-  {
-   "ticker": "GD",
-   "name": "General Dynamics",
-   "market": "USA",
-   "sector": "Industrials",
-   "status": "SETUP",
-   "type": "Möjlig topp",
-   "stage": "Bildas",
-   "quality": 62.0,
-   "expR": 0.11,
-   "close": 380.81,
-   "chg1d": -0.54,
-   "entry": 380.80999755859375,
-   "entry_mode": "close",
-   "invalid": 387.94453789618814,
-   "t1": 365.40379943847654,
-   "t2": 360.769155,
-   "rr": 2.16,
-   "better_entry": null,
-   "earn_days": 19,
-   "filtered": [],
-   "ok": [
-    "move",
-    "level",
-    "osc",
-    "div",
-    "candle",
-    "trap",
-    "market",
-    "weekly"
-   ],
-   "missing": [
-    "vol",
-    "test",
-    "rs",
-    "sector",
-    "trigger"
-   ],
-   "social_24h": {
-    "n": 97,
-    "bull_pct": 48,
-    "bear_pct": 29,
-    "change_pct": 4750
    }
   },
   {
@@ -396,55 +306,145 @@
     "rs"
    ],
    "social_24h": {
-    "n": 136,
-    "bull_pct": 54,
-    "bear_pct": 27,
-    "change_pct": 232
+    "n": 122,
+    "bull_pct": 45,
+    "bear_pct": 34,
+    "change_pct": 388
    }
   },
   {
-   "ticker": "DIS",
-   "name": "Disney",
+   "ticker": "CAMX.ST",
+   "name": "Camurus",
+   "market": "Sverige",
+   "sector": "Healthcare",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bildas",
+   "quality": 65.0,
+   "expR": 0.1,
+   "close": 847.5,
+   "chg1d": -0.76,
+   "entry": 847.5,
+   "entry_mode": "close",
+   "invalid": 869.5941437874548,
+   "t1": 764.68,
+   "t2": 701.625,
+   "rr": 3.75,
+   "better_entry": null,
+   "earn_days": 31,
+   "filtered": [],
+   "ok": [
+    "move",
+    "level",
+    "osc",
+    "div",
+    "candle",
+    "trap",
+    "market",
+    "weekly"
+   ],
+   "missing": [
+    "vol",
+    "test",
+    "rs",
+    "sector",
+    "trigger"
+   ],
+   "social_24h": {
+    "n": 0,
+    "bull_pct": null,
+    "bear_pct": null,
+    "change_pct": null
+   }
+  },
+  {
+   "ticker": "GD",
+   "name": "General Dynamics",
    "market": "USA",
-   "sector": "Communication Services",
+   "sector": "Industrials",
+   "status": "SETUP",
+   "type": "Möjlig topp",
+   "stage": "Bildas",
+   "quality": 62.0,
+   "expR": 0.1,
+   "close": 380.81,
+   "chg1d": -0.54,
+   "entry": 380.80999755859375,
+   "entry_mode": "close",
+   "invalid": 387.9445378961887,
+   "t1": 365.40379943847654,
+   "t2": 360.769155,
+   "rr": 2.16,
+   "better_entry": null,
+   "earn_days": 19,
+   "filtered": [],
+   "ok": [
+    "move",
+    "level",
+    "osc",
+    "div",
+    "candle",
+    "trap",
+    "market",
+    "weekly"
+   ],
+   "missing": [
+    "vol",
+    "test",
+    "rs",
+    "sector",
+    "trigger"
+   ],
+   "social_24h": {
+    "n": 93,
+    "bull_pct": 29,
+    "bear_pct": 31,
+    "change_pct": 4550
+   }
+  },
+  {
+   "ticker": "GETI-B.ST",
+   "name": "Getinge B",
+   "market": "Sverige",
+   "sector": "Healthcare",
    "status": "SETUP",
    "type": "Möjlig topp",
    "stage": "Bekräftelse",
-   "quality": 56.0,
+   "quality": 52.0,
    "expR": 0.1,
-   "close": 133.12,
-   "chg1d": -1.29,
-   "entry": 133.1199951171875,
+   "close": 296.1,
+   "chg1d": -0.7,
+   "entry": 296.1000061035156,
    "entry_mode": "close",
-   "invalid": 137.87707869797939,
-   "t1": 123.00957382202148,
-   "t2": 112.526264,
-   "rr": 2.13,
+   "invalid": 301.17346883311257,
+   "t1": 283.399994,
+   "t2": 280.78799926757813,
+   "rr": 2.5,
    "better_entry": null,
-   "earn_days": 22,
+   "earn_days": 19,
    "filtered": [],
    "ok": [
     "move",
     "osc",
     "div",
-    "trap",
-    "test",
+    "candle",
     "market",
     "weekly",
     "trigger"
    ],
    "missing": [
     "level",
-    "candle",
     "vol",
+    "trap",
+    "test",
     "rs",
     "sector"
    ],
    "social_24h": {
-    "n": 119,
-    "bull_pct": 34,
-    "bear_pct": 18,
-    "change_pct": 250
+    "n": 0,
+    "bull_pct": null,
+    "bear_pct": null,
+    "change_pct": null
    }
   }
  ],
@@ -465,7 +465,7 @@
    "entry_mode": "close",
    "invalid": 146.86172479564075,
    "t1": 118.25,
-   "t2": 103.40307640337453,
+   "t2": 103.40307640337451,
    "rr": 1.38,
    "better_entry": 137.32448319709383,
    "earn_days": 39,
@@ -486,10 +486,10 @@
     "level"
    ],
    "social_24h": {
-    "n": 209,
-    "bull_pct": 46,
-    "bear_pct": 26,
-    "change_pct": null
+    "n": 203,
+    "bull_pct": 34,
+    "bear_pct": 33,
+    "change_pct": 1462
    }
   },
   {
@@ -506,11 +506,11 @@
    "chg1d": -0.45,
    "entry": 46.4900016784668,
    "entry_mode": "close",
-   "invalid": 48.60411950348915,
+   "invalid": 48.60411950348877,
    "t1": 43.54999923706055,
-   "t2": 41.8261539745688,
+   "t2": 41.82615397457034,
    "rr": 1.39,
-   "better_entry": 46.91941274801295,
+   "better_entry": 46.91941274801269,
    "earn_days": 11,
    "filtered": [],
    "ok": [
@@ -529,10 +529,10 @@
     "level"
    ],
    "social_24h": {
-    "n": 116,
-    "bull_pct": 29,
-    "bear_pct": 15,
-    "change_pct": 1833
+    "n": 97,
+    "bull_pct": 20,
+    "bear_pct": 9,
+    "change_pct": 593
    }
   },
   {
@@ -572,10 +572,10 @@
     "level"
    ],
    "social_24h": {
-    "n": 171,
-    "bull_pct": 49,
-    "bear_pct": 24,
-    "change_pct": 264
+    "n": 128,
+    "bull_pct": 48,
+    "bear_pct": 25,
+    "change_pct": 86
    }
   },
   {
@@ -615,10 +615,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 153,
-    "bull_pct": 39,
-    "bear_pct": 29,
-    "change_pct": 2450
+    "n": 140,
+    "bull_pct": 25,
+    "bear_pct": 41,
+    "change_pct": 268
    }
   },
   {
@@ -635,11 +635,11 @@
    "chg1d": -0.7,
    "entry": 172.6300048828125,
    "entry_mode": "close",
-   "invalid": 168.75252394581432,
+   "invalid": 168.75252394581236,
    "t1": 178.24000549316406,
-   "t2": 182.91067631146927,
+   "t2": 182.9106763114771,
    "rr": 1.45,
-   "better_entry": 171.91501779493092,
+   "better_entry": 171.91501779492958,
    "earn_days": 16,
    "filtered": [],
    "ok": [
@@ -658,10 +658,10 @@
     "trigger"
    ],
    "social_24h": {
-    "n": 91,
-    "bull_pct": 37,
-    "bear_pct": 22,
-    "change_pct": 1720
+    "n": 103,
+    "bull_pct": 39,
+    "bear_pct": 21,
+    "change_pct": 10200
    }
   }
  ]
